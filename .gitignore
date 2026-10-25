@@ -1,0 +1,16 @@
+node_modules/
+dist/
+data/
+.env
+.env.*
+!.env.example
+tests/.tmp/
+playwright-report/
+test-results/
+qa/
+deliverables/
+*.sqlite*
+
+# Local research captures and interrupted editor artifacts are not source.
+docs/research/
+.hermes-tmp.*

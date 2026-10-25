@@ -1,0 +1,23 @@
+{
+  "release": "1.5.0",
+  "sourceArchiveSha256": "1362b783cbe7a08230b76d85f484961563132df10c98d47622a9fe3423f3d05d",
+  "files": {
+    "content/exams/catalog.json": "8d09f8cdf74330cccb9d8decae47076bb94e9948f5f96c91b196a12e54277803",
+    "content/exams/competencies.json": "9178a5490b3f830b35c25b7aab0400ecbfc039cd8ed45c1aba44d637f54ea38c",
+    "content/exams/packs/ibt-current-2026.json": "958712735606134fa156172b39916159be346417dbb4ba43bc5b4ec3dc1809ac",
+    "content/exams/packs/ielts-academic.json": "4671eddb9b85393a951847afb02ed8ac82a2d137352c00870dd80e8bc3b8ec26",
+    "content/exams/packs/ielts-general-training.json": "f55599c774de5715b53d974ce5db2948b151096f4595c39a56933311f84b9d31",
+    "content/exams/packs/itp-level-1.json": "f2f959c8f1558b212994a00cd3138b8c8d173bf75c706778bc513d02b05646d2",
+    "content/exams/packs/itp-level-2.json": "ae5b530046e906eddfd7564ed628a94de636179bb1dc97a508a8d349297e287c",
+    "content/exams/packs/toeic-lr.json": "431e9495289d7b02e630f2a88a40de8c7c30bb4a157427f3beedc236c9313f24",
+    "server/app.js": "3b52a0bed4aad21b08bc88c7c88e13f2f60462e370df0968589e224199474177",
+    "server/auth.js": "13081c674fe04c7d46492a0ce505dbea522b00ffd867a110977f5454fd0770bf",
+    "server/catalog.js": "1b6ba632f1a1471f531a042c891fe42dcffce34baed569020525754ef44cb7c9",
+    "server/content-validation.js": "ef33a415fe02f44903e42bb6e419ad2128540b57050b5f60b5a51a1004dabe48",
+    "server/content.js": "3c308eaae5c89eab8beaaa72589b1918a4fc8c3d1ef87d161a35bd40c95cd398",
+    "server/db.js": "3743fea716c923e17a7fc0c60b272b23c4108511738ce30f9437c9bbc176f3e5",
+    "server/grading.js": "e5050371d7ae387a1f681554f837043beb57b406b87cce73e0450b61851bfd83",
+    "server/index.js": "f6a18555787dff3e1e811ea37c49b0cca615e155209da2f8f859994638599c6a",
+    "server/learning.js": "5e33f98cd92ac21e787ff551ccb560945321f2e3e3c1d31f8568a83bb3982d64"
+  }
+}

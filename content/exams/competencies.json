@@ -1,0 +1,98 @@
+[
+  {
+    "id": "LEX-01",
+    "name": "Makna kata dalam konteks"
+  },
+  {
+    "id": "LEX-02",
+    "name": "Inti kalimat dan hubungan subjek-verba"
+  },
+  {
+    "id": "LEX-03",
+    "name": "Relasi gramatikal dan bentuk kompleks"
+  },
+  {
+    "id": "LEX-04",
+    "name": "Parafrasa, referensi dan kohesi"
+  },
+  {
+    "id": "READ-01",
+    "name": "Informasi eksplisit dan bukti"
+  },
+  {
+    "id": "READ-02",
+    "name": "Inferensi, kontradiksi dan ketidaktersediaan informasi"
+  },
+  {
+    "id": "READ-03",
+    "name": "Tujuan, struktur dan sikap penulis"
+  },
+  {
+    "id": "READ-04",
+    "name": "Integrasi lintas dokumen dan informasi visual"
+  },
+  {
+    "id": "LIST-01",
+    "name": "Segmentasi bunyi dan kata"
+  },
+  {
+    "id": "LIST-02",
+    "name": "Detail, koreksi dan urutan"
+  },
+  {
+    "id": "LIST-03",
+    "name": "Maksud, pragmatik dan respons"
+  },
+  {
+    "id": "LIST-04",
+    "name": "Struktur penjelasan dan hubungan gagasan"
+  },
+  {
+    "id": "WRITE-01",
+    "name": "Kalimat lengkap sesuai konteks"
+  },
+  {
+    "id": "WRITE-02",
+    "name": "Pesan fungsional dan register"
+  },
+  {
+    "id": "WRITE-03",
+    "name": "Argumen, alasan dan pengembangan"
+  },
+  {
+    "id": "WRITE-04",
+    "name": "Pelaporan informasi visual"
+  },
+  {
+    "id": "SPEAK-01",
+    "name": "Keterpahaman ujaran dan chunking"
+  },
+  {
+    "id": "SPEAK-02",
+    "name": "Deskripsi terorganisasi"
+  },
+  {
+    "id": "SPEAK-03",
+    "name": "Respons berbasis informasi yang tersedia"
+  },
+  {
+    "id": "SPEAK-04",
+    "name": "Pengembangan jawaban dan diskusi"
+  },
+  {
+    "id": "EXAM-01",
+    "name": "Instruksi dan aturan respons"
+  },
+  {
+    "id": "EXAM-02",
+    "name": "Pacing dan pengelolaan perhatian"
+  },
+  {
+    "id": "EXAM-03",
+    "name": "Diagnosis dan koreksi kesalahan"
+  },
+  {
+    "id": "EXAM-04",
+    "name": "Transfer ke konteks belum pernah dilihat"
+  }
+]

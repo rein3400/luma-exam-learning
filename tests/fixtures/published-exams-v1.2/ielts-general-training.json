@@ -1,0 +1,194 @@
+{
+  "courseId": "ielts-general-training",
+  "revision": "v1",
+  "availability": "preview",
+  "coverageNote": "Pratinjau starter: General Training Reading, notices dan instruksi respons. Listening, surat/essay, Speaking dan prediksi band belum tersedia.",
+  "provenance": "Original Luma authoring; self-checked preview, not official items or independently calibrated course.",
+  "stimuli": [
+    {
+      "id": "ielts-general-training-v1-volunteer",
+      "title": "Community kitchen: volunteer notice",
+      "body": "Community kitchen volunteers begin at 8:30 a.m. on Saturdays. New volunteers must attend a safety briefing at 8:00 on their first visit. Aprons are provided, but everyone must wear closed shoes. Book a place by emailing Sam before Thursday. Cancellations should be sent to the same email address. The notice does not say whether travel costs are reimbursed."
+    },
+    {
+      "id": "ielts-general-training-v1-courtyard",
+      "title": "Shared courtyard: residents' notice",
+      "body": "Residents may reserve the shared courtyard for small gatherings between noon and 8 p.m. Each booking is limited to two hours. Requests must be submitted online at least three days in advance. Guests are allowed if the resident remains on site. After an event, furniture must be returned to its original positions. The notice does not state a fee. Requests are subject to approval."
+    }
+  ],
+  "units": [
+    {
+      "id": "ielts-general-training-v1-u1",
+      "title": "Informasi untuk bertindak",
+      "subtitle": "Baca aturan sebelum memutuskan langkah.",
+      "guide": "Pada notice praktis, cari siapa yang terkena aturan, kapan aturan berlaku dan tindakan yang diminta. True, False dan Not Given bergantung pada bukti di teks, bukan dugaan. Permintaan belum tentu sama dengan persetujuan.",
+      "color": "violet"
+    }
+  ],
+  "lessons": [
+    {
+      "title": "Hari pertama relawan",
+      "description": "Kenali aturan untuk peserta baru.",
+      "objective": "Mengambil instruksi yang relevan dan membedakan aturan dari informasi yang tidak tersedia.",
+      "competencyIds": ["READ-01", "READ-02", "EXAM-01"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "True, False, atau Not Given?",
+          "source": "First-time volunteers attend their safety briefing at 8:30 a.m.",
+          "options": ["True", "False", "Not Given"],
+          "accepted": ["False"],
+          "explanation": "Untuk kunjungan pertama, briefing dimulai pukul 8.00. Waktu 8.30 adalah awal kegiatan reguler, bukan briefing peserta baru.",
+          "stimulusIds": ["ielts-general-training-v1-volunteer"],
+          "id": "ielts-general-training-v1-u1-l1-q1"
+        },
+        {
+          "kind": "choice",
+          "prompt": "True, False, atau Not Given?",
+          "source": "Volunteers do not have to bring their own aprons.",
+          "options": ["True", "False", "Not Given"],
+          "accepted": ["True"],
+          "explanation": "Aprons are provided berarti celemek disediakan. Kewajiban memakai closed shoes adalah aturan berbeda.",
+          "stimulusIds": ["ielts-general-training-v1-volunteer"],
+          "id": "ielts-general-training-v1-u1-l1-q2"
+        },
+        {
+          "kind": "choice",
+          "prompt": "True, False, atau Not Given?",
+          "source": "The organisers reimburse travel costs.",
+          "options": ["True", "False", "Not Given"],
+          "accepted": ["Not Given"],
+          "explanation": "Notice tidak menyatakan kebijakan biaya perjalanan, sehingga penggantian biaya belum dapat dipastikan.",
+          "stimulusIds": ["ielts-general-training-v1-volunteer"],
+          "id": "ielts-general-training-v1-u1-l1-q3"
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "Before which day must a booking email be sent? Use one word.",
+          "accepted": ["thursday"],
+          "explanation": "Instruksi reservasi memakai before Thursday. Jawaban yang diminta adalah nama hari tersebut.",
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "stimulusIds": ["ielts-general-training-v1-volunteer"],
+          "id": "ielts-general-training-v1-u1-l1-q4"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "How should a cancellation be sent?",
+          "options": [
+            "By leaving a note at the library",
+            "To the same email address used for bookings",
+            "By calling a travel company",
+            "Only by visiting the kitchen on Saturday"
+          ],
+          "accepted": ["To the same email address used for bookings"],
+          "explanation": "Teks menyatakan pembatalan dikirim ke alamat email yang sama dengan reservasi.",
+          "stimulusIds": ["ielts-general-training-v1-volunteer"],
+          "id": "ielts-general-training-v1-u1-l1-q5"
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "What must volunteers wear on their feet? Use no more than two words from the passage.",
+          "accepted": ["closed shoes"],
+          "explanation": "Aturan menyebut everyone must wear closed shoes. Dua kata tersebut memenuhi instruksi.",
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 2
+          },
+          "stimulusIds": ["ielts-general-training-v1-volunteer"],
+          "id": "ielts-general-training-v1-u1-l1-q6"
+        }
+      ],
+      "id": "ielts-general-training-v1-u1-l1",
+      "unitId": "ielts-general-training-v1-u1"
+    },
+    {
+      "title": "Halaman bersama",
+      "description": "Bedakan izin, syarat dan konfirmasi.",
+      "objective": "Membaca batas pemakaian fasilitas dan menilai klaim sesuai aturan.",
+      "competencyIds": ["READ-01", "READ-02", "EXAM-01"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "True, False, atau Not Given?",
+          "source": "A single booking may last three hours.",
+          "options": ["True", "False", "Not Given"],
+          "accepted": ["False"],
+          "explanation": "Each booking is limited to two hours membatasi satu reservasi. Tiga jam melampaui batas yang dinyatakan.",
+          "stimulusIds": ["ielts-general-training-v1-courtyard"],
+          "id": "ielts-general-training-v1-u1-l2-q1"
+        },
+        {
+          "kind": "choice",
+          "prompt": "True, False, atau Not Given?",
+          "source": "Guests may use the courtyard while their resident host remains there.",
+          "options": ["True", "False", "Not Given"],
+          "accepted": ["True"],
+          "explanation": "Guests are allowed if the resident remains on site. Pernyataan mempertahankan syarat kehadiran resident.",
+          "stimulusIds": ["ielts-general-training-v1-courtyard"],
+          "id": "ielts-general-training-v1-u1-l2-q2"
+        },
+        {
+          "kind": "choice",
+          "prompt": "True, False, atau Not Given?",
+          "source": "Each booking costs five pounds.",
+          "options": ["True", "False", "Not Given"],
+          "accepted": ["Not Given"],
+          "explanation": "Teks tidak memberikan biaya reservasi. Jangan menyimpulkan gratis atau berbayar dari ketiadaan informasi.",
+          "stimulusIds": ["ielts-general-training-v1-courtyard"],
+          "id": "ielts-general-training-v1-u1-l2-q3"
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "How must requests be submitted? Use one word from the passage.",
+          "accepted": ["online"],
+          "explanation": "Cara pengajuan yang tertulis adalah online; tidak ada instruksi mengirim surat atau menelepon.",
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "stimulusIds": ["ielts-general-training-v1-courtyard"],
+          "id": "ielts-general-training-v1-u1-l2-q4"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "What must happen to the furniture after an event?",
+          "options": [
+            "It must be returned to its original positions",
+            "It must be removed from the courtyard",
+            "It must be painted",
+            "It must be left wherever guests used it"
+          ],
+          "accepted": ["It must be returned to its original positions"],
+          "explanation": "Aturan setelah acara menyebut pengembalian furniture ke posisi asalnya.",
+          "stimulusIds": ["ielts-general-training-v1-courtyard"],
+          "id": "ielts-general-training-v1-u1-l2-q5"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "What does subject to approval mean for a request?",
+          "options": [
+            "It is automatically confirmed when submitted",
+            "It is always refused",
+            "It still needs approval before it is confirmed",
+            "It can only be submitted after an event"
+          ],
+          "accepted": ["It still needs approval before it is confirmed"],
+          "explanation": "Subject to approval berarti permintaan masih memerlukan persetujuan. Mengirim request belum otomatis menghasilkan konfirmasi.",
+          "stimulusIds": ["ielts-general-training-v1-courtyard"],
+          "id": "ielts-general-training-v1-u1-l2-q6"
+        }
+      ],
+      "id": "ielts-general-training-v1-u1-l2",
+      "unitId": "ielts-general-training-v1-u1"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+.challenge.has-stimuli {
+  max-width: 880px;
+  margin-top: 30px;
+}
+.has-stimuli > h1 {
+  font-size: 27px;
+  margin-bottom: 22px;
+}
+.stimulus-stack {
+  display: grid;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+.stimulus {
+  background: #fcfdf9;
+  border: 2px solid #e4ebdb;
+  border-radius: 16px;
+  padding: 20px 24px;
+  min-width: 0;
+}
+.stimulus h2 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 14px;
+  letter-spacing: 0;
+  color: #657e52;
+  margin-bottom: 13px;
+  line-height: 1.4;
+}
+.stimulus h2 svg {
+  flex-shrink: 0;
+}
+.stimulus-body {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.8;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+  color: #3f4e37;
+  max-width: 76ch;
+}
+.prompt-scene.reading-question {
+  margin-top: 16px;
+  gap: 0;
+}
+.reading-question .prompt-bubble {
+  width: 100%;
+  max-width: 100%;
+  border: 0;
+  background: #f0f6e8;
+  border-radius: 13px;
+  padding: 17px 20px;
+  font-size: 19px;
+  line-height: 1.5;
+}
+.reading-question .prompt-bubble:before {
+  display: none;
+}
+.typing-label.constrained-answer textarea {
+  min-height: 87px;
+  resize: vertical;
+}
+.typing-label > span.over-word-limit {
+  color: #b64049;
+  font-weight: 800;
+}
+.has-stimuli .choices .choice {
+  font-size: 16px;
+  line-height: 1.5;
+}
+.completion > .muted-note {
+  font-size: 11px;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+@media (max-width: 600px) {
+  .challenge.has-stimuli {
+    margin-top: 22px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 270px;
+  }
+  .has-stimuli > h1 {
+    font-size: 23px;
+    margin-bottom: 19px;
+  }
+  .stimulus-stack {
+    gap: 13px;
+    margin-bottom: 19px;
+  }
+  .stimulus {
+    padding: 16px 17px;
+    border-radius: 14px;
+  }
+  .stimulus h2 {
+    font-size: 12px;
+    align-items: flex-start;
+    gap: 7px;
+  }
+  .stimulus h2 svg {
+    width: 16px;
+    height: 16px;
+    margin-top: 1px;
+  }
+  .stimulus-body {
+    font-size: 16px;
+    line-height: 1.75;
+  }
+  .reading-question .prompt-bubble {
+    font-size: 17px;
+    padding: 14px 16px;
+  }
+  .has-stimuli .choices .choice {
+    font-size: 14px;
+  }
+  .typing-label.constrained-answer textarea {
+    min-height: 85px;
+  }
+  .typing-label > span {
+    line-height: 1.6;
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "id": "ibt-current-2026-v1-u3-l1-q1-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "Could you save me a seat near the front of the room?"
+        }
+      ],
+      "sha256": "7246ae900576a6c97e7010255569ba22d2369b761d187dfc19220f8e6b4e7dc8",
+      "durationMs": 3504,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "ibt-current-2026-v1-u3-l1-q2-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft Zira Desktop",
+          "text": "Someone has left a blue notebook on the reception desk."
+        }
+      ],
+      "sha256": "0aa7b2331014ec5ffc872f67893dd2f419f20586c3f4de4467075a57ba50ed92",
+      "durationMs": 3998,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "ibt-current-2026-v1-u3-l1-q3-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "Do you need the projector for the morning session or the afternoon one?"
+        }
+      ],
+      "sha256": "dc91a0273a4b5fbf17e475dac618155cc0f9f22d3f93d115e72c7541d01bf52c",
+      "durationMs": 4499,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "ibt-current-2026-v1-u3-l1-q4-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft Zira Desktop",
+          "text": "The printer near the entrance has run out of paper."
+        }
+      ],
+      "sha256": "36a89370e230a81bc9eaac625f0af3b10a476b7dfc60d80f1e2190a534f0c554",
+      "durationMs": 3428,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "ibt-current-2026-v1-u3-l1-q5-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "Would you mind moving your bag so I can sit here?"
+        }
+      ],
+      "sha256": "3987f26f8197655dbe80d5da524f5587a56d8769f4af96f9593f54c5c6aef60d",
+      "durationMs": 3564,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "ibt-current-2026-v1-u3-l1-q6-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft Zira Desktop",
+          "text": "Did the bookshop say whether your order has arrived?"
+        }
+      ],
+      "sha256": "be72ab77cd01122eeeda07209d97432d28c90f86eeb0d01aab094997aebd6fb6",
+      "durationMs": 3628,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "ibt-current-2026-v1-u3-l2-q1-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "Are we still meeting in the study room at two?"
+        },
+        {
+          "speaker": "Speaker 2",
+          "voice": "Microsoft Zira Desktop",
+          "text": "The room is being cleaned then. Let's use the courtyard at the same time."
+        }
+      ],
+      "sha256": "ab680383bbdadb186ac63d127a11893d6dbf16007c376ad7eca7246ba1365d10",
+      "durationMs": 8802,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "ibt-current-2026-v1-u3-l2-q2-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "I can't upload my report. The portal keeps showing an error."
+        },
+        {
+          "speaker": "Speaker 2",
+          "voice": "Microsoft Zira Desktop",
+          "text": "Email the file to me before noon. I'll confirm when I receive it."
+        }
+      ],
+      "sha256": "94110b2f219c3fc8d2b0bdd55a0cc24c54005773854f591e46b796a76f1756d3",
+      "durationMs": 10477,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "ibt-current-2026-v1-u3-l2-q3-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "I thought the guest lecture started at three."
+        },
+        {
+          "speaker": "Speaker 2",
+          "voice": "Microsoft Zira Desktop",
+          "text": "Registration opens at two thirty in the afternoon. The lecture still begins at three."
+        }
+      ],
+      "sha256": "187367ebe4e1413282cc3c4ed72f47787ccb667cfd4bbb36722171b181cdf5ca",
+      "durationMs": 9582,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "ibt-current-2026-v1-u3-l2-q4-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "Can I take this dictionary home?"
+        },
+        {
+          "speaker": "Speaker 2",
+          "voice": "Microsoft Zira Desktop",
+          "text": "This copy stays in the library, but there's another one on the ground floor that you can borrow."
+        }
+      ],
+      "sha256": "c4c25b6efca451e375e0451fd85ffae2c7e68dfe8aee0ae68d03b3aba746b7eb",
+      "durationMs": 8792,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "ibt-current-2026-v1-u3-l2-q5-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "Did you buy a ticket for Saturday's concert?"
+        },
+        {
+          "speaker": "Speaker 2",
+          "voice": "Microsoft Zira Desktop",
+          "text": "Not yet. I'm waiting for my work schedule before I decide."
+        }
+      ],
+      "sha256": "ba040cbdecedef83cf66ad9154fd16d3c504325f2129c8b61bdd8d8a6e626a16",
+      "durationMs": 8442,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "ibt-current-2026-v1-u3-l2-q6-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "How was your group presentation in class?"
+        },
+        {
+          "speaker": "Speaker 2",
+          "voice": "Microsoft Zira Desktop",
+          "text": "We finished on time, but next time I'd rehearse the handovers between speakers more."
+        }
+      ],
+      "sha256": "609c7bb80ef28b63ffbf6588d98290490c0966ac3c905fc18753c7f9b6cc01bc",
+      "durationMs": 9342,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    }
+  ]
+}

@@ -1,0 +1,1022 @@
+{
+  "courseId": "ielts-general-training",
+  "revision": "v1",
+  "availability": "preview",
+  "coverageNote": "Pratinjau General Training Reading: notices, syarat, perubahan aturan dan integrasi pesan; ditambah dua lesson Listening dengan jawaban ketik satu kata. Listening resmi sama untuk kedua varian; contoh Luma berbeda. Audio sintetis/replay adalah scaffold, bukan section lengkap. Writing, Speaking dan prediksi band belum tersedia.",
+  "provenance": "Original Luma authoring; self-checked preview, not official items or independently calibrated course.",
+  "stimuli": [
+    {
+      "id": "ielts-general-training-v1-volunteer",
+      "title": "Community kitchen: volunteer notice",
+      "body": "Community kitchen volunteers begin at 8:30 a.m. on Saturdays. New volunteers must attend a safety briefing at 8:00 on their first visit. Aprons are provided, but everyone must wear closed shoes. Book a place by emailing Sam before Thursday. Cancellations should be sent to the same email address. The notice does not say whether travel costs are reimbursed."
+    },
+    {
+      "id": "ielts-general-training-v1-courtyard",
+      "title": "Shared courtyard: residents' notice",
+      "body": "Residents may reserve the shared courtyard for small gatherings between noon and 8 p.m. Each booking is limited to two hours. Requests must be submitted online at least three days in advance. Guests are allowed if the resident remains on site. After an event, furniture must be returned to its original positions. The notice does not state a fee. Requests are subject to approval."
+    },
+    {
+      "id": "ielts-general-training-v1-game-loans",
+      "title": "Community game library: loan notice",
+      "body": "Members may borrow up to two board games at a time for seven days. A loan can be renewed once if nobody else has reserved the game. Renewal requests must reach the library before closing time on the due date. The library opens from 10:00 to 18:00 on Tuesday to Saturday and is closed on Sunday and Monday. Use the indoor return desk during opening hours; there is no outside returns box. Report any damage to staff as soon as you notice it.",
+      "sentences": [
+        {
+          "id": "ielts-general-training-v1-game-loans-s1",
+          "text": "Members may borrow up to two board games at a time for seven days."
+        },
+        {
+          "id": "ielts-general-training-v1-game-loans-s2",
+          "text": "A loan can be renewed once if nobody else has reserved the game."
+        },
+        {
+          "id": "ielts-general-training-v1-game-loans-s3",
+          "text": "Renewal requests must reach the library before closing time on the due date."
+        },
+        {
+          "id": "ielts-general-training-v1-game-loans-s4",
+          "text": "The library opens from 10:00 to 18:00 on Tuesday to Saturday and is closed on Sunday and Monday."
+        },
+        {
+          "id": "ielts-general-training-v1-game-loans-s5",
+          "text": "Use the indoor return desk during opening hours; there is no outside returns box."
+        },
+        {
+          "id": "ielts-general-training-v1-game-loans-s6",
+          "text": "Report any damage to staff as soon as you notice it."
+        }
+      ]
+    },
+    {
+      "id": "ielts-general-training-v1-collection-original",
+      "title": "District collection: original notice",
+      "body": "Paper collection for all streets in the district is scheduled for Tuesday at 07:00. Glass collection is scheduled for Friday at 07:00. Bins must be placed outside by 06:30 and brought back inside by 18:00 on the collection day.",
+      "sentences": [
+        {
+          "id": "ielts-general-training-v1-collection-original-s1",
+          "text": "Paper collection for all streets in the district is scheduled for Tuesday at 07:00."
+        },
+        {
+          "id": "ielts-general-training-v1-collection-original-s2",
+          "text": "Glass collection is scheduled for Friday at 07:00."
+        },
+        {
+          "id": "ielts-general-training-v1-collection-original-s3",
+          "text": "Bins must be placed outside by 06:30 and brought back inside by 18:00 on the collection day."
+        }
+      ]
+    },
+    {
+      "id": "ielts-general-training-v1-collection-update",
+      "title": "District collection: one-week update",
+      "body": "This week's paper collection moves to Wednesday at 07:00 for all streets except Hill Lane. Paper collection on Hill Lane is scheduled for Thursday at 07:00 this week. Glass collection days and bin-placement rules remain unchanged.",
+      "sentences": [
+        {
+          "id": "ielts-general-training-v1-collection-update-s1",
+          "text": "This week's paper collection moves to Wednesday at 07:00 for all streets except Hill Lane."
+        },
+        {
+          "id": "ielts-general-training-v1-collection-update-s2",
+          "text": "Paper collection on Hill Lane is scheduled for Thursday at 07:00 this week."
+        },
+        {
+          "id": "ielts-general-training-v1-collection-update-s3",
+          "text": "Glass collection days and bin-placement rules remain unchanged."
+        }
+      ]
+    },
+    {
+      "id": "ielts-general-training-v1-leave-request",
+      "title": "Employee: leave request",
+      "body": "I am requesting leave for Monday and Tuesday next week. If necessary, I can move my Tuesday training to another day.",
+      "sentences": [
+        {
+          "id": "ielts-general-training-v1-leave-request-s1",
+          "text": "I am requesting leave for Monday and Tuesday next week."
+        },
+        {
+          "id": "ielts-general-training-v1-leave-request-s2",
+          "text": "If necessary, I can move my Tuesday training to another day."
+        }
+      ]
+    },
+    {
+      "id": "ielts-general-training-v1-leave-receipt",
+      "title": "Automatic receipt",
+      "body": "Your leave form has been received. This receipt confirms delivery of your request and does not approve any days off.",
+      "sentences": [
+        {
+          "id": "ielts-general-training-v1-leave-receipt-s1",
+          "text": "Your leave form has been received."
+        },
+        {
+          "id": "ielts-general-training-v1-leave-receipt-s2",
+          "text": "This receipt confirms delivery of your request and does not approve any days off."
+        }
+      ]
+    },
+    {
+      "id": "ielts-general-training-v1-leave-manager",
+      "title": "Manager: current decision",
+      "body": "Leave for Monday is approved, but Tuesday is still pending until replacement cover has been arranged. Keep your Tuesday training appointment for now and wait for a separate written decision about Tuesday.",
+      "sentences": [
+        {
+          "id": "ielts-general-training-v1-leave-manager-s1",
+          "text": "Leave for Monday is approved, but Tuesday is still pending until replacement cover has been arranged."
+        },
+        {
+          "id": "ielts-general-training-v1-leave-manager-s2",
+          "text": "Keep your Tuesday training appointment for now and wait for a separate written decision about Tuesday."
+        }
+      ]
+    },
+    {
+      "id": "ielts-general-training-v1-tour-booking",
+      "title": "Original walking-tour confirmation",
+      "body": "Your place on this Sunday's outdoor walking tour is confirmed for 10:00 at the North Gate. Your ticket covers the walk only; glasshouse entry is a separate booking.",
+      "sentences": [
+        {
+          "id": "ielts-general-training-v1-tour-booking-s1",
+          "text": "Your place on this Sunday's outdoor walking tour is confirmed for 10:00 at the North Gate."
+        },
+        {
+          "id": "ielts-general-training-v1-tour-booking-s2",
+          "text": "Your ticket covers the walk only; glasshouse entry is a separate booking."
+        }
+      ]
+    },
+    {
+      "id": "ielts-general-training-v1-tour-update",
+      "title": "Change notice: optional replacement",
+      "body": "The outdoor walk is cancelled because the path is closed; ticket holders are offered an indoor plant workshop at 11:00 in the Visitor Centre instead. The workshop is optional, and you must accept it by 17:00 on Friday if you want to transfer your booking.",
+      "sentences": [
+        {
+          "id": "ielts-general-training-v1-tour-update-s1",
+          "text": "The outdoor walk is cancelled because the path is closed; ticket holders are offered an indoor plant workshop at 11:00 in the Visitor Centre instead."
+        },
+        {
+          "id": "ielts-general-training-v1-tour-update-s2",
+          "text": "The workshop is optional, and you must accept it by 17:00 on Friday if you want to transfer your booking."
+        }
+      ]
+    },
+    {
+      "id": "ielts-general-training-v1-tour-response",
+      "title": "Response instructions",
+      "body": "Reply WORKSHOP before or at that deadline to transfer without an additional charge; glasshouse entry remains separate. If you do not accept the replacement by the deadline, your walking-tour payment will be refunded automatically by the following Wednesday.",
+      "sentences": [
+        {
+          "id": "ielts-general-training-v1-tour-response-s1",
+          "text": "Reply WORKSHOP before or at that deadline to transfer without an additional charge; glasshouse entry remains separate."
+        },
+        {
+          "id": "ielts-general-training-v1-tour-response-s2",
+          "text": "If you do not accept the replacement by the deadline, your walking-tour payment will be refunded automatically by the following Wednesday."
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "ielts-general-training-v1-u1",
+      "title": "Informasi untuk bertindak",
+      "subtitle": "Baca aturan sebelum memutuskan langkah.",
+      "guide": "Pada notice praktis, cari siapa yang terkena aturan, kapan aturan berlaku dan tindakan yang diminta. True, False dan Not Given bergantung pada bukti di teks, bukan dugaan. Permintaan belum tentu sama dengan persetujuan.",
+      "color": "violet"
+    },
+    {
+      "id": "ielts-general-training-v1-u2",
+      "title": "Aturan berubah, keputusan tepat",
+      "subtitle": "Baca syarat, bagian yang berubah, dan langkah yang masih diperlukan.",
+      "guide": "Cari siapa yang terkena aturan, kapan aturan berlaku, dan kata pembatas seperti if, only, pending, serta by. Pembaruan bisa mengganti satu bagian tanpa menghapus aturan lain. Receipt berarti permintaan diterima, bukan selalu disetujui. Pisahkan hasil jika kamu merespons tepat waktu dari hasil jika tidak merespons. Untuk jawaban singkat, salin kata yang diminta dalam batasnya. Semua notice di unit ini original dan fiktif; bukan layanan nyata, simulasi lengkap, atau prediksi band.",
+      "color": "violet"
+    },
+    {
+      "id": "ielts-general-training-v1-u3",
+      "title": "Catatan untuk kegiatan sehari-hari",
+      "subtitle": "Dari detail langsung ke koreksi dan syarat: dengar, lalu tulis satu kata.",
+      "guide": "Baca label catatan dahulu: apakah yang diminta tempat, benda, peran, hari, atau langkah? Jika terdengar \"The session is on Monday\", isi Day: Monday, bukan on Monday. Pada unit ini tulis SATU kata alfabetis yang terdengar, tanpa menambah artikel yang sudah ada; ejaan dan bentuk kata tetap penting. Untuk frasa yang dikutip, ikuti kata persis setelah frasa itu. Dengarkan sampai selesai: originally, but, instead, before dan if dapat mengubah informasi mana yang berlaku. Kamu boleh mengulang audio dan membaca transkrip setelah menjawab. Listening IELTS Academic dan General Training sama; contoh pada kedua jalur Luma berbeda untuk variasi latihan, bukan dua format Listening resmi yang berbeda. Audio sintetis Inggris AS, satu pertanyaan per klip dan replay adalah scaffold, bukan section lengkap, cakupan semua aksen atau prediksi band.",
+      "color": "violet"
+    }
+  ],
+  "lessons": [
+    {
+      "title": "Hari pertama relawan",
+      "description": "Kenali aturan untuk peserta baru.",
+      "objective": "Mengambil instruksi yang relevan dan membedakan aturan dari informasi yang tidak tersedia.",
+      "competencyIds": ["READ-01", "READ-02", "EXAM-01"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "True, False, atau Not Given?",
+          "source": "First-time volunteers attend their safety briefing at 8:30 a.m.",
+          "options": ["True", "False", "Not Given"],
+          "accepted": ["False"],
+          "explanation": "Untuk kunjungan pertama, briefing dimulai pukul 8.00. Waktu 8.30 adalah awal kegiatan reguler, bukan briefing peserta baru.",
+          "stimulusIds": ["ielts-general-training-v1-volunteer"],
+          "id": "ielts-general-training-v1-u1-l1-q1"
+        },
+        {
+          "kind": "choice",
+          "prompt": "True, False, atau Not Given?",
+          "source": "Volunteers do not have to bring their own aprons.",
+          "options": ["True", "False", "Not Given"],
+          "accepted": ["True"],
+          "explanation": "Aprons are provided berarti celemek disediakan. Kewajiban memakai closed shoes adalah aturan berbeda.",
+          "stimulusIds": ["ielts-general-training-v1-volunteer"],
+          "id": "ielts-general-training-v1-u1-l1-q2"
+        },
+        {
+          "kind": "choice",
+          "prompt": "True, False, atau Not Given?",
+          "source": "The organisers reimburse travel costs.",
+          "options": ["True", "False", "Not Given"],
+          "accepted": ["Not Given"],
+          "explanation": "Notice tidak menyatakan kebijakan biaya perjalanan, sehingga penggantian biaya belum dapat dipastikan.",
+          "stimulusIds": ["ielts-general-training-v1-volunteer"],
+          "id": "ielts-general-training-v1-u1-l1-q3"
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "Before which day must a booking email be sent? Use one word.",
+          "accepted": ["thursday"],
+          "explanation": "Instruksi reservasi memakai before Thursday. Jawaban yang diminta adalah nama hari tersebut.",
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "stimulusIds": ["ielts-general-training-v1-volunteer"],
+          "id": "ielts-general-training-v1-u1-l1-q4"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "How should a cancellation be sent?",
+          "options": [
+            "By leaving a note at the library",
+            "To the same email address used for bookings",
+            "By calling a travel company",
+            "Only by visiting the kitchen on Saturday"
+          ],
+          "accepted": ["To the same email address used for bookings"],
+          "explanation": "Teks menyatakan pembatalan dikirim ke alamat email yang sama dengan reservasi.",
+          "stimulusIds": ["ielts-general-training-v1-volunteer"],
+          "id": "ielts-general-training-v1-u1-l1-q5"
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "What must volunteers wear on their feet? Use no more than two words from the passage.",
+          "accepted": ["closed shoes"],
+          "explanation": "Aturan menyebut everyone must wear closed shoes. Dua kata tersebut memenuhi instruksi.",
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 2
+          },
+          "stimulusIds": ["ielts-general-training-v1-volunteer"],
+          "id": "ielts-general-training-v1-u1-l1-q6"
+        }
+      ],
+      "id": "ielts-general-training-v1-u1-l1",
+      "unitId": "ielts-general-training-v1-u1"
+    },
+    {
+      "title": "Halaman bersama",
+      "description": "Bedakan izin, syarat dan konfirmasi.",
+      "objective": "Membaca batas pemakaian fasilitas dan menilai klaim sesuai aturan.",
+      "competencyIds": ["READ-01", "READ-02", "EXAM-01"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "True, False, atau Not Given?",
+          "source": "A single booking may last three hours.",
+          "options": ["True", "False", "Not Given"],
+          "accepted": ["False"],
+          "explanation": "Each booking is limited to two hours membatasi satu reservasi. Tiga jam melampaui batas yang dinyatakan.",
+          "stimulusIds": ["ielts-general-training-v1-courtyard"],
+          "id": "ielts-general-training-v1-u1-l2-q1"
+        },
+        {
+          "kind": "choice",
+          "prompt": "True, False, atau Not Given?",
+          "source": "Guests may use the courtyard while their resident host remains there.",
+          "options": ["True", "False", "Not Given"],
+          "accepted": ["True"],
+          "explanation": "Guests are allowed if the resident remains on site. Pernyataan mempertahankan syarat kehadiran resident.",
+          "stimulusIds": ["ielts-general-training-v1-courtyard"],
+          "id": "ielts-general-training-v1-u1-l2-q2"
+        },
+        {
+          "kind": "choice",
+          "prompt": "True, False, atau Not Given?",
+          "source": "Each booking costs five pounds.",
+          "options": ["True", "False", "Not Given"],
+          "accepted": ["Not Given"],
+          "explanation": "Teks tidak memberikan biaya reservasi. Jangan menyimpulkan gratis atau berbayar dari ketiadaan informasi.",
+          "stimulusIds": ["ielts-general-training-v1-courtyard"],
+          "id": "ielts-general-training-v1-u1-l2-q3"
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "How must requests be submitted? Use one word from the passage.",
+          "accepted": ["online"],
+          "explanation": "Cara pengajuan yang tertulis adalah online; tidak ada instruksi mengirim surat atau menelepon.",
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "stimulusIds": ["ielts-general-training-v1-courtyard"],
+          "id": "ielts-general-training-v1-u1-l2-q4"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "What must happen to the furniture after an event?",
+          "options": [
+            "It must be returned to its original positions",
+            "It must be removed from the courtyard",
+            "It must be painted",
+            "It must be left wherever guests used it"
+          ],
+          "accepted": ["It must be returned to its original positions"],
+          "explanation": "Aturan setelah acara menyebut pengembalian furniture ke posisi asalnya.",
+          "stimulusIds": ["ielts-general-training-v1-courtyard"],
+          "id": "ielts-general-training-v1-u1-l2-q5"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "What does subject to approval mean for a request?",
+          "options": [
+            "It is automatically confirmed when submitted",
+            "It is always refused",
+            "It still needs approval before it is confirmed",
+            "It can only be submitted after an event"
+          ],
+          "accepted": ["It still needs approval before it is confirmed"],
+          "explanation": "Subject to approval berarti permintaan masih memerlukan persetujuan. Mengirim request belum otomatis menghasilkan konfirmasi.",
+          "stimulusIds": ["ielts-general-training-v1-courtyard"],
+          "id": "ielts-general-training-v1-u1-l2-q6"
+        }
+      ],
+      "id": "ielts-general-training-v1-u1-l2",
+      "unitId": "ielts-general-training-v1-u1"
+    },
+    {
+      "id": "ielts-general-training-v1-u2-l1",
+      "unitId": "ielts-general-training-v1-u2",
+      "title": "Meminjam bukan tanpa syarat",
+      "description": "Temukan syarat di balik sebuah izin.",
+      "objective": "Menerapkan batas peminjaman dan kondisi perpanjangan dari sebuah notice.",
+      "competencyIds": ["READ-01", "READ-02", "EXAM-01"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "True, False, atau Not Given?",
+          "source": "Every loan can be renewed regardless of reservations by other members.",
+          "options": ["True", "False", "Not Given"],
+          "accepted": ["False"],
+          "explanation": "Perpanjangan bergantung pada if nobody else has reserved the game. Regardless menghapus syarat yang justru disebut.",
+          "id": "ielts-general-training-v1-u2-l1-q1",
+          "stimulusIds": ["ielts-general-training-v1-game-loans"]
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "A member already has two games on loan and wants a different third game. Which action would keep the number of loans within the stated limit?",
+          "options": [
+            "Return one of the two games before borrowing the third",
+            "Keep both games and borrow the third immediately",
+            "Renew both games so that the limit no longer applies",
+            "Ignore the limit because the third game is different"
+          ],
+          "accepted": [
+            "Return one of the two games before borrowing the third"
+          ],
+          "explanation": "Up to two berlaku pada jumlah yang dipinjam bersamaan. Mengembalikan satu lebih dulu menjaga jumlah tidak melebihi dua.",
+          "id": "ielts-general-training-v1-u2-l1-q2",
+          "stimulusIds": ["ielts-general-training-v1-game-loans"]
+        },
+        {
+          "kind": "evidence",
+          "prompt": "Temukan kalimat buktinya",
+          "source": "Which sentence makes renewal conditional on another borrower not reserving the game?",
+          "accepted": ["ielts-general-training-v1-game-loans-s2"],
+          "explanation": "If nobody else has reserved the game membatasi izin perpanjangan; bukan hak otomatis untuk semua pinjaman.",
+          "id": "ielts-general-training-v1-u2-l1-q3",
+          "stimulusIds": ["ielts-general-training-v1-game-loans"],
+          "options": [
+            "ielts-general-training-v1-game-loans-s1",
+            "ielts-general-training-v1-game-loans-s2",
+            "ielts-general-training-v1-game-loans-s3",
+            "ielts-general-training-v1-game-loans-s4",
+            "ielts-general-training-v1-game-loans-s5",
+            "ielts-general-training-v1-game-loans-s6"
+          ]
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "Renewal requests must reach the library before _____ on the due date. Use no more than two words from the notice, or copy the closing time exactly as shown.",
+          "accepted": ["closing time", "18:00"],
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 2
+          },
+          "explanation": "Closing time melengkapi kalimat. 18:00 juga diterima karena notice menyebut jam tutup itu secara eksplisit; 10:00 adalah jam buka.",
+          "id": "ielts-general-training-v1-u2-l1-q4",
+          "stimulusIds": ["ielts-general-training-v1-game-loans"]
+        },
+        {
+          "kind": "choice",
+          "prompt": "True, False, atau Not Given?",
+          "source": "Games should be returned at the indoor desk while the library is open.",
+          "options": ["True", "False", "Not Given"],
+          "accepted": ["True"],
+          "explanation": "Instruksi memakai indoor return desk during opening hours. Tidak ada kotak pengembalian di luar.",
+          "id": "ielts-general-training-v1-u2-l1-q5",
+          "stimulusIds": ["ielts-general-training-v1-game-loans"]
+        },
+        {
+          "kind": "evidence",
+          "prompt": "Temukan kalimat buktinya",
+          "source": "Which sentence specifies what to do when damage is noticed?",
+          "accepted": ["ielts-general-training-v1-game-loans-s6"],
+          "explanation": "Damage harus dilaporkan kepada staf as soon as you notice it, bukan ditunda sampai masa pinjam berakhir.",
+          "id": "ielts-general-training-v1-u2-l1-q6",
+          "stimulusIds": ["ielts-general-training-v1-game-loans"],
+          "options": [
+            "ielts-general-training-v1-game-loans-s1",
+            "ielts-general-training-v1-game-loans-s2",
+            "ielts-general-training-v1-game-loans-s3",
+            "ielts-general-training-v1-game-loans-s4",
+            "ielts-general-training-v1-game-loans-s5",
+            "ielts-general-training-v1-game-loans-s6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ielts-general-training-v1-u2-l2",
+      "unitId": "ielts-general-training-v1-u2",
+      "title": "Perubahan yang hanya sebagian",
+      "description": "Jadwal baru tidak menghapus semua aturan lama.",
+      "objective": "Menggabungkan notice awal dan pembaruan terbatas sambil menerapkan pengecualian.",
+      "competencyIds": ["READ-01", "READ-02", "READ-04"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Which paper-collection schedule applies to a River Road address in this district this week?",
+          "options": [
+            "Wednesday at 07:00",
+            "Tuesday at 07:00",
+            "Thursday at 07:00",
+            "Friday at 07:00"
+          ],
+          "accepted": ["Wednesday at 07:00"],
+          "explanation": "Pembaruan memindahkan paper collection ke Rabu untuk semua jalan kecuali Hill Lane. River Road bukan pengecualian itu.",
+          "id": "ielts-general-training-v1-u2-l2-q1",
+          "stimulusIds": [
+            "ielts-general-training-v1-collection-original",
+            "ielts-general-training-v1-collection-update"
+          ]
+        },
+        {
+          "kind": "evidence",
+          "prompt": "Temukan kalimat buktinya",
+          "source": "Which sentence gives the paper-collection day assigned specifically to Hill Lane?",
+          "accepted": ["ielts-general-training-v1-collection-update-s2"],
+          "explanation": "Hill Lane secara khusus dijadwalkan Kamis. Jangan memakai jadwal Rabu yang mengecualikan jalan itu.",
+          "id": "ielts-general-training-v1-u2-l2-q2",
+          "stimulusIds": [
+            "ielts-general-training-v1-collection-original",
+            "ielts-general-training-v1-collection-update"
+          ],
+          "options": [
+            "ielts-general-training-v1-collection-original-s1",
+            "ielts-general-training-v1-collection-original-s2",
+            "ielts-general-training-v1-collection-original-s3",
+            "ielts-general-training-v1-collection-update-s1",
+            "ielts-general-training-v1-collection-update-s2",
+            "ielts-general-training-v1-collection-update-s3"
+          ]
+        },
+        {
+          "kind": "choice",
+          "prompt": "True, False, atau Not Given?",
+          "source": "Glass collection also moves to Wednesday this week.",
+          "options": ["True", "False", "Not Given"],
+          "accepted": ["False"],
+          "explanation": "Jadwal glass tetap unchanged, sehingga masih Jumat sebagaimana notice awal. Perubahan Rabu berlaku untuk paper.",
+          "id": "ielts-general-training-v1-u2-l2-q3",
+          "stimulusIds": [
+            "ielts-general-training-v1-collection-original",
+            "ielts-general-training-v1-collection-update"
+          ]
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "On which day will paper collection on Hill Lane take place this week? Use one word from the update.",
+          "accepted": ["Thursday"],
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "explanation": "Kalimat khusus Hill Lane menyebut Thursday. Jawaban satu kata mempertahankan pengecualian yang diberikan.",
+          "id": "ielts-general-training-v1-u2-l2-q4",
+          "stimulusIds": [
+            "ielts-general-training-v1-collection-original",
+            "ielts-general-training-v1-collection-update"
+          ]
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "A River Road resident puts the paper bin outside at 06:45 on Wednesday. Which stated requirement has not been met?",
+          "options": [
+            "The bin must be outside by 06:30",
+            "Glass must be collected on Wednesday",
+            "Every paper bin must stay outside overnight after collection",
+            "Hill Lane must follow the River Road schedule"
+          ],
+          "accepted": ["The bin must be outside by 06:30"],
+          "explanation": "Aturan penempatan tidak berubah. 06:45 sudah melewati batas 06:30, meskipun jadwal pengambilan dimulai pukul 07:00.",
+          "id": "ielts-general-training-v1-u2-l2-q5",
+          "stimulusIds": [
+            "ielts-general-training-v1-collection-original",
+            "ielts-general-training-v1-collection-update"
+          ]
+        },
+        {
+          "kind": "evidence",
+          "prompt": "Temukan kalimat buktinya",
+          "source": "Which sentence tells residents to keep using the original bin-placement rules?",
+          "accepted": ["ielts-general-training-v1-collection-update-s3"],
+          "explanation": "Remain unchanged mempertahankan aturan penempatan awal. Pembaruan hanya mengganti bagian jadwal yang disebut.",
+          "id": "ielts-general-training-v1-u2-l2-q6",
+          "stimulusIds": [
+            "ielts-general-training-v1-collection-original",
+            "ielts-general-training-v1-collection-update"
+          ],
+          "options": [
+            "ielts-general-training-v1-collection-original-s1",
+            "ielts-general-training-v1-collection-original-s2",
+            "ielts-general-training-v1-collection-original-s3",
+            "ielts-general-training-v1-collection-update-s1",
+            "ielts-general-training-v1-collection-update-s2",
+            "ielts-general-training-v1-collection-update-s3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ielts-general-training-v1-u2-l3",
+      "unitId": "ielts-general-training-v1-u2",
+      "title": "Diterima belum berarti disetujui",
+      "description": "Bedakan permintaan, tanda terima, dan keputusan.",
+      "objective": "Menentukan cakupan persetujuan serta tindakan yang masih menunggu keputusan.",
+      "competencyIds": ["READ-01", "READ-02", "READ-04", "LEX-04"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Which requested day has been approved at the time of the manager's reply?",
+          "options": [
+            "Monday only",
+            "Tuesday only",
+            "Both Monday and Tuesday",
+            "Neither day"
+          ],
+          "accepted": ["Monday only"],
+          "explanation": "Manager menyetujui Monday. Tuesday masih pending; permintaan dua hari tidak berarti persetujuan dua hari.",
+          "id": "ielts-general-training-v1-u2-l3-q1",
+          "stimulusIds": [
+            "ielts-general-training-v1-leave-request",
+            "ielts-general-training-v1-leave-receipt",
+            "ielts-general-training-v1-leave-manager"
+          ]
+        },
+        {
+          "kind": "evidence",
+          "prompt": "Temukan kalimat buktinya",
+          "source": "Which sentence explicitly limits what the automatic receipt confirms?",
+          "accepted": ["ielts-general-training-v1-leave-receipt-s2"],
+          "explanation": "Receipt hanya mengonfirmasi pengiriman permintaan dan secara eksplisit tidak menyetujui hari libur.",
+          "id": "ielts-general-training-v1-u2-l3-q2",
+          "stimulusIds": [
+            "ielts-general-training-v1-leave-request",
+            "ielts-general-training-v1-leave-receipt",
+            "ielts-general-training-v1-leave-manager"
+          ],
+          "options": [
+            "ielts-general-training-v1-leave-request-s1",
+            "ielts-general-training-v1-leave-request-s2",
+            "ielts-general-training-v1-leave-receipt-s1",
+            "ielts-general-training-v1-leave-receipt-s2",
+            "ielts-general-training-v1-leave-manager-s1",
+            "ielts-general-training-v1-leave-manager-s2"
+          ]
+        },
+        {
+          "kind": "choice",
+          "prompt": "True, False, atau Not Given?",
+          "source": "The employee has already received approval for Tuesday.",
+          "options": ["True", "False", "Not Given"],
+          "accepted": ["False"],
+          "explanation": "Tuesday masih pending. Itu bertentangan dengan already received approval, bukan penolakan permanen untuk masa depan.",
+          "id": "ielts-general-training-v1-u2-l3-q3",
+          "stimulusIds": [
+            "ielts-general-training-v1-leave-request",
+            "ielts-general-training-v1-leave-receipt",
+            "ielts-general-training-v1-leave-manager"
+          ]
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "Tuesday remains _____ until replacement cover has been arranged. Use one word from the manager's reply.",
+          "accepted": ["pending"],
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "explanation": "Pending berarti keputusan belum tuntas. Jangan menggantinya dengan approved atau rejected.",
+          "id": "ielts-general-training-v1-u2-l3-q4",
+          "stimulusIds": [
+            "ielts-general-training-v1-leave-request",
+            "ielts-general-training-v1-leave-receipt",
+            "ielts-general-training-v1-leave-manager"
+          ]
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "What should happen to the Tuesday training appointment at this stage?",
+          "options": [
+            "Keep the existing appointment while waiting for a separate decision",
+            "Cancel it immediately because the employee offered to move it",
+            "Move it automatically because Monday leave was approved",
+            "Treat the automatic receipt as permission to miss it"
+          ],
+          "accepted": [
+            "Keep the existing appointment while waiting for a separate decision"
+          ],
+          "explanation": "Manager meminta keep your Tuesday training appointment for now. Kesediaan memindahkan dalam request bukan izin memindahkannya.",
+          "id": "ielts-general-training-v1-u2-l3-q5",
+          "stimulusIds": [
+            "ielts-general-training-v1-leave-request",
+            "ielts-general-training-v1-leave-receipt",
+            "ielts-general-training-v1-leave-manager"
+          ]
+        },
+        {
+          "kind": "evidence",
+          "prompt": "Temukan kalimat buktinya",
+          "source": "Which sentence specifies how the employee should wait for the next decision about Tuesday?",
+          "accepted": ["ielts-general-training-v1-leave-manager-s2"],
+          "explanation": "Instruksi meminta menunggu separate written decision sambil mempertahankan appointment, bukan bertindak dari tanda terima otomatis.",
+          "id": "ielts-general-training-v1-u2-l3-q6",
+          "stimulusIds": [
+            "ielts-general-training-v1-leave-request",
+            "ielts-general-training-v1-leave-receipt",
+            "ielts-general-training-v1-leave-manager"
+          ],
+          "options": [
+            "ielts-general-training-v1-leave-request-s1",
+            "ielts-general-training-v1-leave-request-s2",
+            "ielts-general-training-v1-leave-receipt-s1",
+            "ielts-general-training-v1-leave-receipt-s2",
+            "ielts-general-training-v1-leave-manager-s1",
+            "ielts-general-training-v1-leave-manager-s2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ielts-general-training-v1-u2-l4",
+      "unitId": "ielts-general-training-v1-u2",
+      "title": "Pilihan baru, tindakan berbeda",
+      "description": "Gabungkan konfirmasi, perubahan, dan dua hasil yang berbeda.",
+      "objective": "Menerapkan instruksi bersyarat ke kasus baru tanpa menganggap tawaran sebagai penerimaan.",
+      "competencyIds": ["READ-01", "READ-02", "READ-04", "EXAM-04"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "What happens if a ticket holder does not accept the workshop by the stated deadline?",
+          "options": [
+            "Automatic refund of the walking-tour payment by the following Wednesday",
+            "Automatic transfer to the workshop with no reply needed",
+            "Automatic inclusion of glasshouse entry",
+            "The original outdoor walk proceeds at 10:00"
+          ],
+          "accepted": [
+            "Automatic refund of the walking-tour payment by the following Wednesday"
+          ],
+          "explanation": "Tanpa penerimaan tepat waktu, pembayaran walking tour dikembalikan otomatis. Tawaran workshop tidak otomatis diterima.",
+          "id": "ielts-general-training-v1-u2-l4-q1",
+          "stimulusIds": [
+            "ielts-general-training-v1-tour-booking",
+            "ielts-general-training-v1-tour-update",
+            "ielts-general-training-v1-tour-response"
+          ]
+        },
+        {
+          "kind": "evidence",
+          "prompt": "Temukan kalimat buktinya",
+          "source": "Which sentence explicitly makes the replacement optional rather than automatic?",
+          "accepted": ["ielts-general-training-v1-tour-update-s2"],
+          "explanation": "Optional dan if you want to transfer mengharuskan pilihan peserta. Konfirmasi tur awal bukan persetujuan workshop.",
+          "id": "ielts-general-training-v1-u2-l4-q2",
+          "stimulusIds": [
+            "ielts-general-training-v1-tour-booking",
+            "ielts-general-training-v1-tour-update",
+            "ielts-general-training-v1-tour-response"
+          ],
+          "options": [
+            "ielts-general-training-v1-tour-booking-s1",
+            "ielts-general-training-v1-tour-booking-s2",
+            "ielts-general-training-v1-tour-update-s1",
+            "ielts-general-training-v1-tour-update-s2",
+            "ielts-general-training-v1-tour-response-s1",
+            "ielts-general-training-v1-tour-response-s2"
+          ]
+        },
+        {
+          "kind": "choice",
+          "prompt": "True, False, atau Not Given?",
+          "source": "Accepting the workshop also includes glasshouse entry.",
+          "options": ["True", "False", "Not Given"],
+          "accepted": ["False"],
+          "explanation": "Response instructions menegaskan glasshouse entry remains separate. Tanpa biaya tambahan untuk transfer bukan berarti semua aktivitas termasuk.",
+          "id": "ielts-general-training-v1-u2-l4-q3",
+          "stimulusIds": [
+            "ielts-general-training-v1-tour-booking",
+            "ielts-general-training-v1-tour-update",
+            "ielts-general-training-v1-tour-response"
+          ]
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "To accept the replacement, reply with _____. Use one word from the response instructions.",
+          "accepted": ["WORKSHOP"],
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "explanation": "Kata respons yang diminta adalah WORKSHOP. Huruf besar/kecil tidak mengubah penilaian pada jawaban ini.",
+          "id": "ielts-general-training-v1-u2-l4-q4",
+          "stimulusIds": [
+            "ielts-general-training-v1-tour-booking",
+            "ielts-general-training-v1-tour-update",
+            "ielts-general-training-v1-tour-response"
+          ]
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "If a ticket holder accepts in time, which arrangement applies?",
+          "options": [
+            "An indoor workshop at 11:00 in the Visitor Centre",
+            "An outdoor walk at 10:00 from the North Gate",
+            "An indoor workshop at 11:00 at the North Gate",
+            "An indoor workshop at 10:00 in the Visitor Centre"
+          ],
+          "accepted": ["An indoor workshop at 11:00 in the Visitor Centre"],
+          "explanation": "Pembaruan mengganti jenis kegiatan, jam, dan lokasi. Jangan mencampurkan lokasi atau jam konfirmasi tur lama.",
+          "id": "ielts-general-training-v1-u2-l4-q5",
+          "stimulusIds": [
+            "ielts-general-training-v1-tour-booking",
+            "ielts-general-training-v1-tour-update",
+            "ielts-general-training-v1-tour-response"
+          ]
+        },
+        {
+          "kind": "evidence",
+          "prompt": "Temukan kalimat buktinya",
+          "source": "Which sentence states the outcome when no timely acceptance is received?",
+          "accepted": ["ielts-general-training-v1-tour-response-s2"],
+          "explanation": "Kalimat if you do not accept menetapkan cabang tanpa penerimaan: refund otomatis paling lambat Rabu berikutnya.",
+          "id": "ielts-general-training-v1-u2-l4-q6",
+          "stimulusIds": [
+            "ielts-general-training-v1-tour-booking",
+            "ielts-general-training-v1-tour-update",
+            "ielts-general-training-v1-tour-response"
+          ],
+          "options": [
+            "ielts-general-training-v1-tour-booking-s1",
+            "ielts-general-training-v1-tour-booking-s2",
+            "ielts-general-training-v1-tour-update-s1",
+            "ielts-general-training-v1-tour-update-s2",
+            "ielts-general-training-v1-tour-response-s1",
+            "ielts-general-training-v1-tour-response-s2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ielts-general-training-v1-u3-l1",
+      "unitId": "ielts-general-training-v1-u3",
+      "title": "Satu kolom, satu informasi",
+      "description": "Temukan detail yang diminta dan tulis satu kata dari rekaman.",
+      "objective": "Mengisi label atau frasa dengan kata yang tepat, menjaga ejaan dan batas kata.",
+      "competencyIds": ["LIST-01", "LIST-02", "EXAM-01"],
+      "questions": [
+        {
+          "id": "ielts-general-training-v1-u3-l1-q1",
+          "kind": "text",
+          "prompt": "Lengkapi catatan dari audio. Write ONE WORD ONLY.",
+          "source": "Collect a walking-club form from: ______",
+          "audio": {
+            "assetId": "ielts-general-training-v1-u3-l1-q1-audio"
+          },
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "accepted": ["reception"],
+          "explanation": "Reception adalah tempat mengambil formulir. Club leader berada di hall, tetapi pertemuan itu dilakukan setelah formulir diisi."
+        },
+        {
+          "id": "ielts-general-training-v1-u3-l1-q2",
+          "kind": "text",
+          "prompt": "Lengkapi catatan dari audio. Write ONE WORD ONLY.",
+          "source": "Laundry — product residents must bring: ______",
+          "audio": {
+            "assetId": "ielts-general-training-v1-u3-l1-q2-audio"
+          },
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "accepted": ["detergent"],
+          "explanation": "Detergent harus dibawa sendiri. Machines tersedia di tempat, sedangkan clothes adalah barang yang dicuci, bukan produk yang diminta."
+        },
+        {
+          "id": "ielts-general-training-v1-u3-l1-q3",
+          "kind": "text",
+          "prompt": "Lengkapi catatan dari audio. Write ONE WORD ONLY.",
+          "source": "Jacket repair — damaged part: ______",
+          "audio": {
+            "assetId": "ielts-general-training-v1-u3-l1-q3-audio"
+          },
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "accepted": ["zipper"],
+          "explanation": "Zipper adalah bagian yang rusak. Buttons dan sleeves disebut untuk menjelaskan bahwa keduanya tidak memerlukan perbaikan."
+        },
+        {
+          "id": "ielts-general-training-v1-u3-l1-q4",
+          "kind": "text",
+          "prompt": "Lengkapi catatan dari audio. Write ONE WORD ONLY.",
+          "source": "Beginners' swimming class — day: ______",
+          "audio": {
+            "assetId": "ielts-general-training-v1-u3-l1-q4-audio"
+          },
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "accepted": ["Sunday"],
+          "explanation": "Sunday adalah jadwal beginners. Saturday milik kelompok experienced; weekend terlalu umum dan bukan jawaban hari yang diminta."
+        },
+        {
+          "id": "ielts-general-training-v1-u3-l1-q5",
+          "kind": "text",
+          "prompt": "Lengkapi catatan dari audio. Write ONE WORD ONLY.",
+          "source": "Role of the person holding the spare key: the ______",
+          "audio": {
+            "assetId": "ielts-general-training-v1-u3-l1-q5-audio"
+          },
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "accepted": ["caretaker"],
+          "explanation": "Caretaker adalah orang yang menyimpan kunci. Office dan lift membantu menemukan orang itu, bukan nama perannya."
+        },
+        {
+          "id": "ielts-general-training-v1-u3-l1-q6",
+          "kind": "text",
+          "prompt": "Lengkapi catatan dari audio. Write ONE WORD ONLY.",
+          "source": "Meal option requested: ______",
+          "audio": {
+            "assetId": "ielts-general-training-v1-u3-l1-q6-audio"
+          },
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "accepted": ["vegetarian"],
+          "explanation": "Pembicara meminta vegetarian. Ia tetap makan eggs dan dairy, jadi vegan bukan kata atau pilihan yang diminta. Tulis kata dari rekaman."
+        }
+      ]
+    },
+    {
+      "id": "ielts-general-training-v1-u3-l2",
+      "unitId": "ielts-general-training-v1-u3",
+      "title": "Syarat berubah, catatan tepat",
+      "description": "Ikuti koreksi, kondisi dan urutan sebelum mengisi catatan.",
+      "objective": "Memilih detail yang berlaku setelah membedakan informasi lama, alternatif dan prasyarat.",
+      "competencyIds": ["LIST-02", "LEX-04", "EXAM-01", "EXAM-04"],
+      "questions": [
+        {
+          "id": "ielts-general-training-v1-u3-l2-q1",
+          "kind": "text",
+          "prompt": "Lengkapi catatan dari audio. Write ONE WORD ONLY.",
+          "source": "Entrance visitors should use during repairs: ______",
+          "audio": {
+            "assetId": "ielts-general-training-v1-u3-l2-q1-audio"
+          },
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "accepted": ["east"],
+          "explanation": "East adalah pintu pengunjung selama perbaikan. West ditutup, sedangkan south tetap khusus staf; jangan memakai pintu yang hanya disebut sebagai pembanding."
+        },
+        {
+          "id": "ielts-general-training-v1-u3-l2-q2",
+          "kind": "text",
+          "prompt": "Lengkapi catatan dari audio. Write ONE WORD ONLY.",
+          "source": "Document required for a deposit refund: ______",
+          "audio": {
+            "assetId": "ielts-general-training-v1-u3-l2-q2-audio"
+          },
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "accepted": ["receipt"],
+          "explanation": "Receipt diperlukan untuk refund deposit. Membership card hanya membuktikan identitas dan secara eksplisit tidak menggantikannya."
+        },
+        {
+          "id": "ielts-general-training-v1-u3-l2-q3",
+          "kind": "text",
+          "prompt": "Lengkapi catatan dari audio. Write ONE WORD ONLY.",
+          "source": "Repair to be completed first: the ______",
+          "audio": {
+            "assetId": "ielts-general-training-v1-u3-l2-q3-audio"
+          },
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "accepted": ["roof"],
+          "explanation": "Roof diprioritaskan lebih dahulu karena air hujan masuk. Windows dikerjakan bulan berikutnya; first adalah pembatas penting pada catatan."
+        },
+        {
+          "id": "ielts-general-training-v1-u3-l2-q4",
+          "kind": "text",
+          "prompt": "Lengkapi catatan dari audio. Write ONE WORD ONLY.",
+          "source": "Requested place for the parcel: the ______",
+          "audio": {
+            "assetId": "ielts-general-training-v1-u3-l2-q4-audio"
+          },
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "accepted": ["garage"],
+          "explanation": "Garage adalah tempat yang diminta untuk paket. Porch secara jelas ditolak; workshop menjelaskan tujuan supplies, bukan lokasi penyerahan."
+        },
+        {
+          "id": "ielts-general-training-v1-u3-l2-q5",
+          "kind": "text",
+          "prompt": "Lengkapi catatan dari audio. Write ONE WORD ONLY.",
+          "source": "Rainy-weather meeting place: the ______",
+          "audio": {
+            "assetId": "ielts-general-training-v1-u3-l2-q5-audio"
+          },
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "accepted": ["shelter"],
+          "explanation": "Catatan khusus menanyakan kondisi hujan, jadi shelter yang berlaku. Fountain adalah titik biasa; gate hanya penunjuk lokasi shelter. Tidak perlu menebak cuaca saat ini."
+        },
+        {
+          "id": "ielts-general-training-v1-u3-l2-q6",
+          "kind": "text",
+          "prompt": "Lengkapi catatan dari audio. Write ONE WORD ONLY.",
+          "source": "Complete before borrowing an electric bicycle: a ______",
+          "audio": {
+            "assetId": "ielts-general-training-v1-u3-l2-q6-audio"
+          },
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "accepted": ["briefing"],
+          "explanation": "Briefing harus diikuti sebelum meminjam. Membership sudah dibayar dan helmets disediakan saat pengambilan; keduanya bukan sesi prasyarat yang diminta."
+        }
+      ]
+    }
+  ]
+}

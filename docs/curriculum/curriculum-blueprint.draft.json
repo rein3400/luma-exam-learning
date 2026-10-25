@@ -1,0 +1,62 @@
+{
+  "status": "design_draft_not_published_curriculum",
+  "owner": "Ren",
+  "scope_decisions_pending": [],
+  "selected_profiles": {"itp": ["itp-level-1", "itp-level-2", "itp-speaking-digital"], "ibt": ["ibt-current-2026"], "toeic": ["toeic-lr", "toeic-speaking", "toeic-writing"], "ielts": ["ielts-academic", "ielts-general-training"]},
+  "selection_basis": {"itp":"explicit_user_clarification","ibt":"working_default_current_format","toeic":"explicit_user_clarification","ielts":"explicit_user_correction_after_clarification"},
+  "selection_note": "IELTS Academic dan General Training menggantikan pilihan awal Academic saja. Scope terpilih bukan status implementasi.",
+  "source_ledger": "../research/exam-blueprint/sources-ledger.json",
+  "tracks": [
+    {"id":"itp","candidate_profiles":["itp-level-1","itp-level-2","itp-speaking-digital"],"source_ids":[27]},
+    {"id":"ibt","candidate_profiles":["ibt-current-2026"],"source_ids":[26,34]},
+    {"id":"toeic","candidate_profiles":["toeic-lr","toeic-speaking","toeic-writing"],"source_ids":[9,11]},
+    {"id":"ielts","candidate_profiles":["ielts-academic","ielts-general-training"],"source_ids":[16,25,14]}
+  ],
+  "competencies": [
+    {"id":"LEX-01","name":"Makna kata dalam konteks","evidence":"Memilih parafrasa yang mempertahankan makna dalam konteks baru, bukan hanya sinonim kamus.","prerequisites":[]},
+    {"id":"LEX-02","name":"Inti kalimat dan hubungan subjek-verba","evidence":"Menunjuk head subject dan finite verb saat ada modifier atau distractor dekat verba.","prerequisites":[]},
+    {"id":"LEX-03","name":"Relasi gramatikal dan bentuk kompleks","evidence":"Memperbaiki bentuk yang salah sambil menjelaskan hubungan waktu, jumlah atau klausa.","prerequisites":["LEX-02"]},
+    {"id":"LEX-04","name":"Parafrasa, referensi dan kohesi","evidence":"Menentukan referent atau connector yang menjaga hubungan logis antarkalimat.","prerequisites":["LEX-01","LEX-02"]},
+    {"id":"READ-01","name":"Informasi eksplisit dan bukti","evidence":"Menunjuk bukti yang benar-benar mendukung jawaban, tanpa menambah pengetahuan luar.","prerequisites":["LEX-01","LEX-02"]},
+    {"id":"READ-02","name":"Inferensi, kontradiksi dan ketidaktersediaan informasi","evidence":"Membedakan kesimpulan yang didukung, yang dibantah dan yang belum dapat ditentukan.","prerequisites":["READ-01","LEX-04"]},
+    {"id":"READ-03","name":"Tujuan, struktur dan sikap penulis","evidence":"Menjelaskan fungsi paragraf atau sikap penulis menggunakan penanda dalam teks.","prerequisites":["READ-01","LEX-04"]},
+    {"id":"READ-04","name":"Integrasi lintas dokumen dan informasi visual","evidence":"Menggabungkan dua sumber yang diperlukan untuk keputusan tanpa melewatkan syarat atau perubahan.","prerequisites":["READ-01","READ-02"]},
+    {"id":"LIST-01","name":"Segmentasi bunyi dan kata","evidence":"Mengenali frasa yang didengar tanpa transkrip; salah dengar ditangani sebagai kesulitan audio, bukan grammar.","prerequisites":["LEX-01"]},
+    {"id":"LIST-02","name":"Detail, koreksi dan urutan","evidence":"Menangkap detail final setelah pembicara memperbaiki atau mengubah informasi sebelumnya.","prerequisites":["LIST-01"]},
+    {"id":"LIST-03","name":"Maksud, pragmatik dan respons","evidence":"Memilih respons sesuai niat pembicara, bukan kemiripan kata dengan rekaman.","prerequisites":["LIST-01","LEX-04"]},
+    {"id":"LIST-04","name":"Struktur penjelasan dan hubungan gagasan","evidence":"Membuat outline ide utama dan hubungan contoh/alasan dalam rekaman baru.","prerequisites":["LIST-02","LIST-03"]},
+    {"id":"WRITE-01","name":"Kalimat lengkap sesuai konteks","evidence":"Menghasilkan kalimat yang gramatikal sekaligus menjawab maksud situasi.","prerequisites":["LEX-02","LEX-03"]},
+    {"id":"WRITE-02","name":"Pesan fungsional dan register","evidence":"Menulis respons yang memenuhi seluruh tujuan komunikasi dengan tone yang sesuai.","prerequisites":["WRITE-01","READ-01"]},
+    {"id":"WRITE-03","name":"Argumen, alasan dan pengembangan","evidence":"Mengembangkan posisi dengan dukungan yang relevan, koheren dan tidak kontradiktif.","prerequisites":["WRITE-01","LEX-04","READ-03"]},
+    {"id":"WRITE-04","name":"Pelaporan informasi visual","evidence":"Menyatakan overview dan perbandingan akurat tanpa mengarang penyebab yang tidak ada pada data.","prerequisites":["WRITE-01","READ-04"]},
+    {"id":"SPEAK-01","name":"Keterpahaman ujaran dan chunking","evidence":"Respons audio dapat dipahami dan mempertahankan pesan; tidak ditentukan oleh transkrip ketikan.","prerequisites":["LIST-01","LEX-02"]},
+    {"id":"SPEAK-02","name":"Deskripsi terorganisasi","evidence":"Menghasilkan deskripsi relevan dengan urutan yang mudah diikuti dan tanpa inventing detail.","prerequisites":["SPEAK-01","READ-01"]},
+    {"id":"SPEAK-03","name":"Respons berbasis informasi yang tersedia","evidence":"Menjawab pertanyaan secara lengkap menggunakan jadwal atau data yang diberikan.","prerequisites":["SPEAK-01","READ-04","LIST-02"]},
+    {"id":"SPEAK-04","name":"Pengembangan jawaban dan diskusi","evidence":"Mengembangkan jawaban, alasan dan contoh secara relevan pada follow-up baru.","prerequisites":["SPEAK-01","LEX-04","LIST-03"]},
+    {"id":"EXAM-01","name":"Instruksi dan aturan respons","evidence":"Memenuhi cara memilih jawaban, batas kata atau format respons item yang sedang dikerjakan.","prerequisites":[]},
+    {"id":"EXAM-02","name":"Pacing dan pengelolaan perhatian","evidence":"Menyelesaikan set sesuai kebijakan waktu tanpa mengorbankan pemahaman instruksi.","prerequisites":["EXAM-01"]},
+    {"id":"EXAM-03","name":"Diagnosis dan koreksi kesalahan","evidence":"Membedakan salah konsep, salah memahami bukti, salah dengar dan salah mengikuti instruksi.","prerequisites":["EXAM-01","READ-01"]},
+    {"id":"EXAM-04","name":"Transfer ke konteks belum pernah dilihat","evidence":"Menerapkan kemampuan pada stimulus baru dan delayed review; bukan sekadar mengenali item lama.","prerequisites":["EXAM-02","EXAM-03"]}
+  ],
+  "activity_families": [
+    {"id":"choice","prototype_status":"implemented_basic","extensions_needed":["stimulus_group","evidence_feedback"]},
+    {"id":"multi_select","prototype_status":"not_implemented","extensions_needed":["set_grading","selection_policy"]},
+    {"id":"token_arrangement","prototype_status":"implemented_basic","extensions_needed":["task_specific_token_policy"]},
+    {"id":"constrained_text","prototype_status":"implemented_basic","extensions_needed":["per_item_normalization","word_limit","multiple_fields"]},
+    {"id":"partial_word_completion","prototype_status":"not_implemented","extensions_needed":["character_slots","context_grading"]},
+    {"id":"matching_and_labelling","prototype_status":"not_implemented","extensions_needed":["accessible_keyboard_mapping","stimulus_coordinates_or_lists"]},
+    {"id":"error_identification","prototype_status":"not_implemented","extensions_needed":["selectable_spans","correction_feedback"]},
+    {"id":"audio_comprehension","prototype_status":"not_implemented","extensions_needed":["real_audio","playback_policy","decode_failure_recovery"]},
+    {"id":"grouped_document_tasks","prototype_status":"not_implemented","extensions_needed":["stable_stimulus_group","multiple_documents","shared_context_navigation"]},
+    {"id":"open_writing","prototype_status":"not_implemented","extensions_needed":["draft_persistence","rubric","feedback_status_not_fake_score"]},
+    {"id":"recorded_speaking","prototype_status":"not_implemented","extensions_needed":["microphone_permission","record_upload_playback","rubric","privacy_and_retention_policy"]}
+  ],
+  "representative_units": [
+    {"id":"ITP-DEMO-01","track":"itp","title":"Jebakan kata paling dekat","competency_ids":["LEX-02","LEX-03","EXAM-03"],"activity_ids":["choice","error_identification"],"status":"authored_design_example_not_published"},
+    {"id":"IBT-DEMO-01","track":"ibt","title":"Misi kartu mahasiswa","competency_ids":["READ-01","WRITE-01","WRITE-02","EXAM-01"],"activity_ids":["choice","token_arrangement","open_writing"],"status":"authored_design_example_not_published"},
+    {"id":"TOEIC-DEMO-01","track":"toeic","title":"Rapat pindah, jangan salah ruangan","competency_ids":["READ-01","READ-02","READ-04"],"activity_ids":["choice","grouped_document_tasks"],"status":"authored_design_example_not_published"},
+    {"id":"IELTS-DEMO-01","track":"ielts","title":"Detektif bukti perpustakaan","competency_ids":["READ-01","READ-02","EXAM-01"],"activity_ids":["choice","constrained_text"],"status":"authored_design_example_not_published"}
+  ],
+  "publication_gates": ["approved_exam_variant_and_version","objective_and_prerequisite_review","answer_and_distractor_review","original_or_licensed_stimuli","media_presence_and_decode","accessible_ui","novelty_and_group_aware_dedup","versioned_content_and_history","actual_persistence_and_grading_tests","pedagogical_review_not_agent_self_certification"],
+  "non_claims": ["No full course is authored by this map", "No official score conversion is validated", "No writing or speaking scorer has been implemented", "No media is fabricated as available", "No third-party question bank has been imported"]
+}

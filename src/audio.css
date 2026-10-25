@@ -1,0 +1,146 @@
+.has-audio .choice.is-incorrect {
+  background: #fff1ea;
+  border-color: #dfa18c;
+  color: #994b38;
+}
+.has-audio .choice.is-incorrect kbd {
+  border-color: #e0aa98;
+  color: #994b38;
+}
+.audio-player {
+  width: 100%;
+  min-width: 0;
+  padding: 18px;
+  border: 2px solid #e3d9f4;
+  border-radius: 20px;
+  background: #faf7ff;
+  margin: 18px 0 22px;
+  color: #35443e;
+  box-sizing: border-box;
+}
+.audio-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+.audio-label {
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  color: #664793;
+}
+.audio-badge {
+  font-size: 12px;
+  font-weight: 700;
+  color: #665879;
+}
+.audio-controls {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.audio-controls .btn {
+  flex: 1 1 120px;
+  min-width: 0;
+  min-height: 46px;
+  white-space: normal;
+  padding: 9px 12px;
+  font-size: 14px;
+  line-height: 1.25;
+}
+.audio-controls .btn span {
+  margin-right: 7px;
+}
+.audio-timeline {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 16px;
+}
+.audio-timeline progress {
+  appearance: none;
+  width: 100%;
+  min-width: 0;
+  height: 8px;
+  border: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #e7dfef;
+  flex: 1;
+}
+.audio-timeline progress::-webkit-progress-bar {
+  background: #e7dfef;
+}
+.audio-timeline progress::-webkit-progress-value {
+  background: #9271bc;
+  border-radius: 8px;
+}
+.audio-timeline progress::-moz-progress-bar {
+  background: #9271bc;
+}
+.audio-timeline span {
+  font-size: 12px;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.audio-status,
+.audio-error p {
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 13px 0 0;
+}
+.audio-error {
+  color: #9d3e3c;
+}
+.audio-error .btn {
+  margin-top: 10px;
+  width: 100%;
+  white-space: normal;
+}
+.audio-transcript {
+  padding: 17px 20px;
+  margin-top: 24px;
+  border: 1px solid #dce7e1;
+  border-radius: 16px;
+  background: #f6faf7;
+  overflow-wrap: anywhere;
+}
+.audio-transcript h2 {
+  font-size: 16px;
+  line-height: 1.4;
+  margin: 0 0 12px;
+}
+.audio-transcript p {
+  font-size: 16px;
+  line-height: 1.65;
+  margin: 10px 0;
+  white-space: normal;
+}
+.audio-transcript strong {
+  font-size: 13px;
+  color: #65796f;
+}
+.has-audio .prompt-scene {
+  margin-top: 10px;
+}
+.has-audio .prompt-bubble {
+  font-size: 19px;
+  line-height: 1.5;
+}
+.has-audio .choices {
+  margin-top: 18px;
+}
+@media (max-width: 480px) {
+  .audio-player {
+    padding: 14px;
+  }
+  .audio-transcript {
+    padding: 14px;
+  }
+  .has-audio .prompt-bubble {
+    font-size: 18px;
+  }
+}

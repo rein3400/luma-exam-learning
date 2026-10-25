@@ -1,0 +1,190 @@
+{
+  "courseId": "toeic-lr",
+  "revision": "v1",
+  "availability": "preview",
+  "coverageNote": "Pratinjau starter: sentence practice dan Reading lintas dokumen. Bagian Listening belum tersedia; ini bukan latihan audio atau course Part 1–7 lengkap.",
+  "provenance": "Original Luma authoring; self-checked preview, not official items or independently calibrated course.",
+  "stimuli": [
+    {
+      "id": "toeic-lr-v1-briefing",
+      "title": "Email dari koordinator",
+      "body": "Our twelve-person briefing was booked for Room A at 10:00 on Friday. We must start at 9:00 instead. Please follow the room-allocation notice for the new time."
+    },
+    {
+      "id": "toeic-lr-v1-rooms",
+      "title": "Notice alokasi ruangan",
+      "body": "Friday, 9:00: Room A is unavailable. Room B seats up to 10 people. Room C seats up to 16 people and is available. Teams must book a room that seats all participants."
+    }
+  ],
+  "units": [
+    {
+      "id": "toeic-lr-v1-u1",
+      "title": "Satu tim, satu keputusan",
+      "subtitle": "Pahami pesan kerja tanpa melewatkan perubahan kecil.",
+      "guide": "Baca fungsi kata dalam kalimat dan hubungan antaride. Saat dua dokumen dipakai bersama, gabungkan informasi dari keduanya: perubahan terbaru, jumlah orang dan syarat. Jangan otomatis memakai jadwal lama.",
+      "color": "orange"
+    }
+  ],
+  "lessons": [
+    {
+      "title": "Pesan kerja yang jelas",
+      "description": "Bentuk kata dan hubungan waktu.",
+      "objective": "Melengkapi kalimat kerja berdasarkan struktur dan maksudnya.",
+      "competencyIds": ["LEX-01", "LEX-03", "LEX-04"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Choose the deadline preposition: Please submit the report ___ Friday.",
+          "options": ["until", "during", "by", "while"],
+          "accepted": ["by"],
+          "explanation": "By Friday memberi batas paling lambat. Until biasanya menjelaskan keberlangsungan tindakan, bukan satu tenggat penyerahan.",
+          "id": "toeic-lr-v1-u1-l1-q1"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "The new printer is more ___ than the old one.",
+          "options": ["reliable", "reliability", "reliably", "rely"],
+          "accepted": ["reliable"],
+          "explanation": "Setelah more pada perbandingan ini dibutuhkan adjective reliable, bukan noun reliability atau adverb reliably.",
+          "id": "toeic-lr-v1-u1-l1-q2"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Because the manager is away, Lina will ___ the meeting.",
+          "options": ["leads", "led", "leading", "lead"],
+          "accepted": ["lead"],
+          "explanation": "Setelah will gunakan bentuk dasar verb: lead. Subject Lina tidak menambahkan -s setelah will.",
+          "id": "toeic-lr-v1-u1-l1-q3"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Sign-in is required first. All visitors must sign in ___ entering the office.",
+          "options": ["although", "before", "despite", "because"],
+          "accepted": ["before"],
+          "explanation": "Instruksi first menetapkan urutan: sign in dahulu, kemudian masuk. Before menyatakan hubungan waktu itu.",
+          "id": "toeic-lr-v1-u1-l1-q4"
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "Use the indefinite article: We have ___ updated schedule.",
+          "accepted": ["an"],
+          "explanation": "Updated diawali bunyi vokal. Indefinite article yang sesuai adalah an.",
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "id": "toeic-lr-v1-u1-l1-q5"
+        },
+        {
+          "kind": "arrange",
+          "prompt": "Susun respons yang tepat",
+          "source": "Ask a colleague to confirm a booking by email. Start with Please.",
+          "tokens": ["confirm", "your", "booking", "by", "email.", "Please"],
+          "accepted": ["Please confirm your booking by email."],
+          "explanation": "Please melembutkan instruksi. Confirm menyatakan tindakan dan by email menjelaskan caranya.",
+          "id": "toeic-lr-v1-u1-l1-q6"
+        }
+      ],
+      "id": "toeic-lr-v1-u1-l1",
+      "unitId": "toeic-lr-v1-u1"
+    },
+    {
+      "title": "Rapat pindah ruangan",
+      "description": "Satukan informasi email dan notice.",
+      "objective": "Memilih tindakan dengan menggabungkan waktu, jumlah peserta dan ketersediaan ruang.",
+      "competencyIds": ["READ-01", "READ-02", "READ-04"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Which room and time should the team book now?",
+          "options": [
+            "Room A at 10:00",
+            "Room B at 9:00",
+            "Room C at 9:00",
+            "Room A at 9:00"
+          ],
+          "accepted": ["Room C at 9:00"],
+          "explanation": "Email mengubah waktu menjadi 9.00 untuk dua belas peserta. Notice menyatakan C tersedia dan cukup besar; A tidak tersedia dan B terlalu kecil.",
+          "stimulusIds": ["toeic-lr-v1-briefing", "toeic-lr-v1-rooms"],
+          "id": "toeic-lr-v1-u1-l2-q1"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Why is Room B unsuitable for this team?",
+          "options": [
+            "It does not seat all twelve participants",
+            "The notice says it has no chairs",
+            "It is reserved for the manager",
+            "It is only open after lunch"
+          ],
+          "accepted": ["It does not seat all twelve participants"],
+          "explanation": "Email menyebut dua belas peserta, sementara kapasitas B hanya sampai sepuluh. Alasannya memerlukan kedua dokumen.",
+          "stimulusIds": ["toeic-lr-v1-briefing", "toeic-lr-v1-rooms"],
+          "id": "toeic-lr-v1-u1-l2-q2"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "What time had originally been booked?",
+          "options": ["8:00", "9:00", "11:00", "10:00"],
+          "accepted": ["10:00"],
+          "explanation": "Email membedakan pemesanan lama pukul 10.00 dari waktu baru pukul 9.00.",
+          "stimulusIds": ["toeic-lr-v1-briefing", "toeic-lr-v1-rooms"],
+          "id": "toeic-lr-v1-u1-l2-q3"
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "How many participants are in the team? Use one word or a number.",
+          "accepted": ["twelve", "12"],
+          "explanation": "Twelve-person briefing berarti ada dua belas peserta dalam tim.",
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "stimulusIds": ["toeic-lr-v1-briefing", "toeic-lr-v1-rooms"],
+          "id": "toeic-lr-v1-u1-l2-q4"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "What does the notice say about Room A at 9:00 on Friday?",
+          "options": [
+            "It is available for any team",
+            "It is unavailable",
+            "It seats sixteen people",
+            "It requires a special payment"
+          ],
+          "accepted": ["It is unavailable"],
+          "explanation": "Keterangan langsung untuk Room A pada waktu tersebut adalah unavailable. Kapasitas enam belas berlaku untuk C.",
+          "stimulusIds": ["toeic-lr-v1-briefing", "toeic-lr-v1-rooms"],
+          "id": "toeic-lr-v1-u1-l2-q5"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Which detail is not supplied in either document?",
+          "options": [
+            "The number of participants",
+            "The new starting time",
+            "The price of booking Room C",
+            "The maximum capacity of Room B"
+          ],
+          "accepted": ["The price of booking Room C"],
+          "explanation": "Tidak ada harga ruangan dalam email atau notice. Detail jumlah orang, jam dan kapasitas memang diberikan.",
+          "stimulusIds": ["toeic-lr-v1-briefing", "toeic-lr-v1-rooms"],
+          "id": "toeic-lr-v1-u1-l2-q6"
+        }
+      ],
+      "id": "toeic-lr-v1-u1-l2",
+      "unitId": "toeic-lr-v1-u1"
+    }
+  ]
+}

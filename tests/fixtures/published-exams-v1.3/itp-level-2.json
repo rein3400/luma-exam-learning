@@ -1,0 +1,190 @@
+{
+  "courseId": "itp-level-2",
+  "revision": "v1",
+  "availability": "preview",
+  "coverageNote": "Pratinjau starter: struktur kalimat dasar dan Reading & Vocabulary. Listening dan rangkaian Level 2 lengkap belum tersedia.",
+  "provenance": "Original Luma authoring; self-checked preview, not official items or independently calibrated course.",
+  "stimuli": [
+    {
+      "id": "itp-level-2-v1-club",
+      "title": "Notice: Book Circle",
+      "body": "Join the Book Circle this Saturday at 10:30 a.m. in Library Room 2. All students are welcome. Bring one book to discuss; you may borrow a library book if you do not have one. Admission is free. To reserve a seat, email Mira by Friday at 5 p.m."
+    }
+  ],
+  "units": [
+    {
+      "id": "itp-level-2-v1-u1",
+      "title": "Mulai dari yang jelas",
+      "subtitle": "Kalimat sederhana, informasi yang bisa ditemukan.",
+      "guide": "Temukan siapa atau apa yang melakukan tindakan. Subject tunggal seperti Lina memakai is; dua nama yang digabung and memakai are. Dalam notice, cari tujuan, waktu, tempat dan tindakan yang diminta.",
+      "color": "green"
+    }
+  ],
+  "lessons": [
+    {
+      "title": "Siapa melakukan apa?",
+      "description": "Kenali subject dan verb dasar.",
+      "objective": "Membentuk kalimat sederhana dengan subject dan agreement yang benar.",
+      "competencyIds": ["LEX-02", "LEX-03"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Lina ___ a student.",
+          "options": ["are", "is", "am", "be"],
+          "accepted": ["is"],
+          "explanation": "Lina adalah satu orang. Untuk subject orang ketiga singular, kalimat ini memakai is.",
+          "id": "itp-level-2-v1-u1-l1-q1"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Lina and Bayu ___ classmates.",
+          "options": ["is", "am", "are", "be"],
+          "accepted": ["are"],
+          "explanation": "Dua orang digabung dengan and, sehingga subject plural dan memakai are.",
+          "id": "itp-level-2-v1-u1-l1-q2"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "The class ___ at nine every morning.",
+          "options": ["start", "starting", "starts", "to start"],
+          "accepted": ["starts"],
+          "explanation": "Class adalah subject singular. Kebiasaan every morning dinyatakan dengan starts.",
+          "id": "itp-level-2-v1-u1-l1-q3"
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "She carries two books. Copy the word that identifies the person doing the action.",
+          "accepted": ["she"],
+          "explanation": "She menunjukkan pelaku. Carries adalah tindakannya, sedangkan two books adalah benda yang dibawa.",
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "id": "itp-level-2-v1-u1-l1-q4"
+        },
+        {
+          "kind": "arrange",
+          "prompt": "Susun respons yang tepat",
+          "source": "Where does your friend study? Start with My.",
+          "tokens": ["friend", "studies", "in", "the", "library.", "My"],
+          "accepted": ["My friend studies in the library."],
+          "explanation": "My friend adalah subject singular, sehingga verb-nya studies. In the library menerangkan tempat.",
+          "id": "itp-level-2-v1-u1-l1-q5"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "There ___ three chairs in the room.",
+          "options": ["is", "being", "be", "are"],
+          "accepted": ["are"],
+          "explanation": "Three chairs menunjukkan lebih dari satu kursi. Gunakan there are untuk bentuk plural.",
+          "id": "itp-level-2-v1-u1-l1-q6"
+        }
+      ],
+      "id": "itp-level-2-v1-u1-l1",
+      "unitId": "itp-level-2-v1-u1"
+    },
+    {
+      "title": "Undangan klub buku",
+      "description": "Temukan detail sebuah kegiatan.",
+      "objective": "Mengambil informasi praktis dan memilih tindakan yang sesuai notice.",
+      "competencyIds": ["READ-01", "LEX-01"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Why was this notice written?",
+          "options": [
+            "To invite students to a book meeting",
+            "To announce that the library will close",
+            "To sell library furniture",
+            "To ask students to return every book"
+          ],
+          "accepted": ["To invite students to a book meeting"],
+          "explanation": "Notice mengundang mahasiswa mengikuti pertemuan buku dan menjelaskan cara hadir.",
+          "stimulusIds": ["itp-level-2-v1-club"],
+          "id": "itp-level-2-v1-u1-l2-q1"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "When is the meeting?",
+          "options": [
+            "Friday at 5 p.m.",
+            "Sunday at noon",
+            "Saturday at 10:30 a.m.",
+            "Monday at 9 a.m."
+          ],
+          "accepted": ["Saturday at 10:30 a.m."],
+          "explanation": "Jadwal pertemuan adalah Saturday at 10:30 a.m.; Friday at 5 p.m. adalah tenggat reservasi.",
+          "stimulusIds": ["itp-level-2-v1-club"],
+          "id": "itp-level-2-v1-u1-l2-q2"
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "Which room will the group use? Use no more than two words.",
+          "accepted": ["room 2", "2"],
+          "explanation": "Lokasinya adalah Room 2 di perpustakaan. Nomor ruangan dinyatakan langsung dalam notice.",
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 2
+          },
+          "stimulusIds": ["itp-level-2-v1-club"],
+          "id": "itp-level-2-v1-u1-l2-q3"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "What should a participant bring?",
+          "options": [
+            "A payment receipt",
+            "One book to discuss",
+            "A packed lunch for everyone",
+            "A new membership card"
+          ],
+          "accepted": ["One book to discuss"],
+          "explanation": "Peserta diminta membawa satu buku untuk dibahas. Tidak ada instruksi membawa makanan atau bukti pembayaran.",
+          "stimulusIds": ["itp-level-2-v1-club"],
+          "id": "itp-level-2-v1-u1-l2-q4"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "How can a student reserve a seat?",
+          "options": [
+            "Visit after the meeting",
+            "Pay an admission fee",
+            "Call the bookshop on Saturday",
+            "Email Mira by Friday at 5 p.m."
+          ],
+          "accepted": ["Email Mira by Friday at 5 p.m."],
+          "explanation": "Cara reservasi adalah mengirim email kepada Mira sebelum tenggat yang ditulis.",
+          "stimulusIds": ["itp-level-2-v1-club"],
+          "id": "itp-level-2-v1-u1-l2-q5"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Which statement is supported by the notice?",
+          "options": [
+            "Only existing club members may attend",
+            "Lunch is included in the meeting",
+            "A student without a book may borrow one",
+            "Every participant receives a free book"
+          ],
+          "accepted": ["A student without a book may borrow one"],
+          "explanation": "Notice memperbolehkan peserta meminjam buku perpustakaan bila tidak memiliki buku untuk dibawa.",
+          "stimulusIds": ["itp-level-2-v1-club"],
+          "id": "itp-level-2-v1-u1-l2-q6"
+        }
+      ],
+      "id": "itp-level-2-v1-u1-l2",
+      "unitId": "itp-level-2-v1-u1"
+    }
+  ]
+}

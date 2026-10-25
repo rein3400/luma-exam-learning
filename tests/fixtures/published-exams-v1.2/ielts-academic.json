@@ -1,0 +1,191 @@
+{
+  "courseId": "ielts-academic",
+  "revision": "v1",
+  "availability": "preview",
+  "coverageNote": "Pratinjau starter: Reading berbasis bukti dan short answers. Listening, Writing Task 1/2, Speaking dan prediksi band belum tersedia.",
+  "provenance": "Original Luma authoring; self-checked preview, not official items or independently calibrated course.",
+  "stimuli": [
+    {
+      "id": "ielts-academic-v1-library",
+      "title": "Harbor Library: pilot report",
+      "body": "During a six-week pilot, Harbor Library stayed open until 9 p.m. on Wednesdays and Fridays only. It closed at 6 p.m. on the other weekdays. Visitors could return books through an outside box at any time. The report counted evening visits but did not measure visitor preferences."
+    },
+    {
+      "id": "ielts-academic-v1-roofs",
+      "title": "Mini research passage: roof trial",
+      "body": "Across eight weeks, researchers compared two test roofs on the same building. One was covered with plants and the other remained bare. Sensors recorded surface temperature only at noon. The planted roof had a lower average noon temperature during the trial. The study did not measure indoor temperatures or electricity use. Both roofs received the same amount of irrigation each evening. The team said longer monitoring would be needed before recommending the design for all buildings."
+    }
+  ],
+  "units": [
+    {
+      "id": "ielts-academic-v1-u1",
+      "title": "Buktinya ada di mana?",
+      "subtitle": "Pisahkan dukungan, bantahan, dan informasi yang belum tersedia.",
+      "guide": "True berarti pernyataan didukung bacaan; False berarti dibantah; Not Given berarti bacaan belum cukup untuk memutuskannya. Jangan memakai pengetahuan dari luar teks. Untuk jawaban singkat, perhatikan batas kata dan salin bentuk yang diminta.",
+      "color": "violet"
+    }
+  ],
+  "lessons": [
+    {
+      "title": "Detektif perpustakaan",
+      "description": "Baca batas sebuah kesimpulan.",
+      "objective": "Membedakan informasi yang didukung, dibantah dan tidak diberikan.",
+      "competencyIds": ["READ-01", "READ-02", "EXAM-01"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "True, False, atau Not Given?",
+          "source": "The library stayed open until 9 p.m. every weekday.",
+          "options": ["True", "False", "Not Given"],
+          "accepted": ["False"],
+          "explanation": "Teks membatasi jam panjang hanya pada Rabu dan Jumat. Hari kerja lainnya tutup pukul 6, sehingga every weekday dibantah.",
+          "stimulusIds": ["ielts-academic-v1-library"],
+          "id": "ielts-academic-v1-u1-l1-q1"
+        },
+        {
+          "kind": "choice",
+          "prompt": "True, False, atau Not Given?",
+          "source": "Books could be returned while the library building was closed.",
+          "options": ["True", "False", "Not Given"],
+          "accepted": ["True"],
+          "explanation": "Kotak pengembalian berada di luar dan dapat dipakai at any time. Pengembalian buku tidak harus menunggu gedung buka.",
+          "stimulusIds": ["ielts-academic-v1-library"],
+          "id": "ielts-academic-v1-u1-l1-q2"
+        },
+        {
+          "kind": "choice",
+          "prompt": "True, False, atau Not Given?",
+          "source": "Most visitors wanted the pilot to continue.",
+          "options": ["True", "False", "Not Given"],
+          "accepted": ["Not Given"],
+          "explanation": "Tidak ada data preferensi pengunjung. Kita tidak dapat menyatakan mayoritas setuju maupun tidak setuju.",
+          "stimulusIds": ["ielts-academic-v1-library"],
+          "id": "ielts-academic-v1-u1-l1-q3"
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "On which days were the opening hours extended? Use no more than three words from the passage.",
+          "accepted": ["wednesdays and fridays"],
+          "explanation": "Frasa Wednesdays and Fridays menyebut kedua hari. Tiga kata ini memenuhi batas respons.",
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 3
+          },
+          "stimulusIds": ["ielts-academic-v1-library"],
+          "id": "ielts-academic-v1-u1-l1-q4"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Which description best captures the passage?",
+          "options": [
+            "A claim that all visitors liked the new hours",
+            "Instructions for applying to work at the library",
+            "A description of a limited opening-hours pilot",
+            "A comparison of book prices"
+          ],
+          "accepted": ["A description of a limited opening-hours pilot"],
+          "explanation": "Teks memberi aturan dan informasi terbatas tentang pilot jam buka, bukan preferensi semua orang atau harga buku.",
+          "stimulusIds": ["ielts-academic-v1-library"],
+          "id": "ielts-academic-v1-u1-l1-q5"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "When did the building close on the other weekdays?",
+          "options": ["6 p.m.", "8 p.m.", "9 p.m.", "The time is not given"],
+          "accepted": ["6 p.m."],
+          "explanation": "Other weekdays dijelaskan secara eksplisit: gedung tutup pukul 6 sore.",
+          "stimulusIds": ["ielts-academic-v1-library"],
+          "id": "ielts-academic-v1-u1-l1-q6"
+        }
+      ],
+      "id": "ielts-academic-v1-u1-l1",
+      "unitId": "ielts-academic-v1-u1"
+    },
+    {
+      "title": "Temuan bukan janji",
+      "description": "Baca hasil dan batas studi.",
+      "objective": "Memisahkan hasil pengukuran, informasi yang tidak diukur dan rekomendasi.",
+      "competencyIds": ["READ-01", "READ-02", "LEX-01"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "True, False, atau Not Given?",
+          "source": "The planted roof had a lower average noon temperature during the trial.",
+          "options": ["True", "False", "Not Given"],
+          "accepted": ["True"],
+          "explanation": "Kalimat hasil menyatakan suhu rata-rata pada siang hari lebih rendah pada atap yang ditanami.",
+          "stimulusIds": ["ielts-academic-v1-roofs"],
+          "id": "ielts-academic-v1-u1-l2-q1"
+        },
+        {
+          "kind": "choice",
+          "prompt": "True, False, atau Not Given?",
+          "source": "The planted roof reduced the building's electricity use.",
+          "options": ["True", "False", "Not Given"],
+          "accepted": ["Not Given"],
+          "explanation": "Electricity use tidak diukur. Suhu permukaan yang lebih rendah tidak cukup untuk menetapkan perubahan penggunaan listrik.",
+          "stimulusIds": ["ielts-academic-v1-roofs"],
+          "id": "ielts-academic-v1-u1-l2-q2"
+        },
+        {
+          "kind": "choice",
+          "prompt": "True, False, atau Not Given?",
+          "source": "The sensors recorded temperature at midnight.",
+          "options": ["True", "False", "Not Given"],
+          "accepted": ["False"],
+          "explanation": "Teks menyatakan pengukuran dilakukan only at noon, sehingga pengukuran pada tengah malam dibantah.",
+          "stimulusIds": ["ielts-academic-v1-roofs"],
+          "id": "ielts-academic-v1-u1-l2-q3"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "In this context, bare describes a roof that…",
+          "options": [
+            "was removed from the building",
+            "had no plant covering",
+            "received no irrigation",
+            "was inside the building"
+          ],
+          "accepted": ["had no plant covering"],
+          "explanation": "Bare dikontraskan dengan atap covered with plants. Kedua atap tetap mendapat irigasi yang sama.",
+          "stimulusIds": ["ielts-academic-v1-roofs"],
+          "id": "ielts-academic-v1-u1-l2-q4"
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "What did the sensors record? Use no more than two words from the passage.",
+          "accepted": ["surface temperature"],
+          "explanation": "Yang direkam sensor adalah surface temperature, bukan indoor temperatures atau electricity use.",
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 2
+          },
+          "stimulusIds": ["ielts-academic-v1-roofs"],
+          "id": "ielts-academic-v1-u1-l2-q5"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "What did the team say was needed before recommending the design for all buildings?",
+          "options": [
+            "A guarantee that electricity use would fall",
+            "Removal of both roofs",
+            "Less frequent irrigation",
+            "Longer monitoring"
+          ],
+          "accepted": ["Longer monitoring"],
+          "explanation": "Penutup menyebut longer monitoring sebelum rekomendasi luas. Jangan mengubah temuan terbatas menjadi janji universal.",
+          "stimulusIds": ["ielts-academic-v1-roofs"],
+          "id": "ielts-academic-v1-u1-l2-q6"
+        }
+      ],
+      "id": "ielts-academic-v1-u1-l2",
+      "unitId": "ielts-academic-v1-u1"
+    }
+  ]
+}

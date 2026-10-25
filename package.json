@@ -1,0 +1,33 @@
+{
+  "name": "luma-learning",
+  "version": "1.10.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "test": "node --test --test-concurrency=1 tests/*.test.js",
+    "test:e2e": "playwright test",
+    "validate:content": "node scripts/validate-content.mjs",
+    "check": "npm run validate:content && npm test && npm run build && npm run test:e2e"
+  },
+  "dependencies": {
+    "@fontsource/nunito": "5.3.0",
+    "express": "5.3.0",
+    "express-rate-limit": "8.7.1",
+    "helmet": "8.3.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.64.1",
+    "@vitejs/plugin-react": "6.1.2",
+    "prettier": "3.9.10",
+    "supertest": "7.3.1",
+    "vite": "8.3.5"
+  }
+}

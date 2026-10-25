@@ -1,0 +1,1008 @@
+{
+  "courseId": "ielts-academic",
+  "revision": "v1",
+  "availability": "preview",
+  "coverageNote": "Pratinjau Academic Reading: bukti, fungsi paragraf, pandangan penulis dan transfer; ditambah dua lesson Listening dengan jawaban ketik satu kata. Listening resmi sama untuk kedua varian; contoh Luma berbeda. Audio sintetis/replay adalah scaffold, bukan section lengkap. Writing, Speaking dan prediksi band belum tersedia.",
+  "provenance": "Original Luma authoring; self-checked preview, not official items or independently calibrated course.",
+  "stimuli": [
+    {
+      "id": "ielts-academic-v1-library",
+      "title": "Harbor Library: pilot report",
+      "body": "During a six-week pilot, Harbor Library stayed open until 9 p.m. on Wednesdays and Fridays only. It closed at 6 p.m. on the other weekdays. Visitors could return books through an outside box at any time. The report counted evening visits but did not measure visitor preferences."
+    },
+    {
+      "id": "ielts-academic-v1-roofs",
+      "title": "Mini research passage: roof trial",
+      "body": "Across eight weeks, researchers compared two test roofs on the same building. One was covered with plants and the other remained bare. Sensors recorded surface temperature only at noon. The planted roof had a lower average noon temperature during the trial. The study did not measure indoor temperatures or electricity use. Both roofs received the same amount of irrigation each evening. The team said longer monitoring would be needed before recommending the design for all buildings."
+    },
+    {
+      "id": "ielts-academic-v1-cycle-observation",
+      "title": "Original practice passage: cycle-lane observation",
+      "body": "For a four-week observation project, researchers recruited forty volunteers who already cycled regularly. Each volunteer recorded weekday journeys for two weeks before and two weeks after a new cycle lane opened. Across the group, the recorded number of cycling journeys increased after the opening. Weather records also showed drier conditions during the second period. The project included no comparison group of people who did not already cycle. The authors described the result as an association rather than proof that the lane alone caused the increase.",
+      "sentences": [
+        {
+          "id": "ielts-academic-v1-cycle-observation-s1",
+          "text": "For a four-week observation project, researchers recruited forty volunteers who already cycled regularly."
+        },
+        {
+          "id": "ielts-academic-v1-cycle-observation-s2",
+          "text": "Each volunteer recorded weekday journeys for two weeks before and two weeks after a new cycle lane opened."
+        },
+        {
+          "id": "ielts-academic-v1-cycle-observation-s3",
+          "text": "Across the group, the recorded number of cycling journeys increased after the opening."
+        },
+        {
+          "id": "ielts-academic-v1-cycle-observation-s4",
+          "text": "Weather records also showed drier conditions during the second period."
+        },
+        {
+          "id": "ielts-academic-v1-cycle-observation-s5",
+          "text": "The project included no comparison group of people who did not already cycle."
+        },
+        {
+          "id": "ielts-academic-v1-cycle-observation-s6",
+          "text": "The authors described the result as an association rather than proof that the lane alone caused the increase."
+        }
+      ]
+    },
+    {
+      "id": "ielts-academic-v1-water-a",
+      "title": "Porous paving — paragraph A",
+      "body": "During heavy rain, water can run quickly across sealed roads and squares into city drains. Replacing selected hard surfaces is one possible way to reduce this sudden load on the drainage system.",
+      "sentences": [
+        {
+          "id": "ielts-academic-v1-water-a-s1",
+          "text": "During heavy rain, water can run quickly across sealed roads and squares into city drains."
+        },
+        {
+          "id": "ielts-academic-v1-water-a-s2",
+          "text": "Replacing selected hard surfaces is one possible way to reduce this sudden load on the drainage system."
+        }
+      ]
+    },
+    {
+      "id": "ielts-academic-v1-water-b",
+      "title": "Porous paving — paragraph B",
+      "body": "Porous paving contains small openings that let water pass into a gravel layer underneath. The layer holds water temporarily and releases it gradually rather than storing all rain permanently.",
+      "sentences": [
+        {
+          "id": "ielts-academic-v1-water-b-s1",
+          "text": "Porous paving contains small openings that let water pass into a gravel layer underneath."
+        },
+        {
+          "id": "ielts-academic-v1-water-b-s2",
+          "text": "The layer holds water temporarily and releases it gradually rather than storing all rain permanently."
+        }
+      ]
+    },
+    {
+      "id": "ielts-academic-v1-water-c",
+      "title": "Porous paving — paragraph C",
+      "body": "Over time, soil particles can block the openings and reduce the amount of water that passes through. Regular cleaning is therefore part of maintaining the system, not merely a cosmetic choice.",
+      "sentences": [
+        {
+          "id": "ielts-academic-v1-water-c-s1",
+          "text": "Over time, soil particles can block the openings and reduce the amount of water that passes through."
+        },
+        {
+          "id": "ielts-academic-v1-water-c-s2",
+          "text": "Regular cleaning is therefore part of maintaining the system, not merely a cosmetic choice."
+        }
+      ]
+    },
+    {
+      "id": "ielts-academic-v1-museum-a",
+      "title": "Digital collections — paragraph A",
+      "body": "Putting museum collections online allows people who cannot travel to explore images and descriptions of objects. Yet a screen cannot provide the same physical experience of scale and texture as standing next to an object.",
+      "sentences": [
+        {
+          "id": "ielts-academic-v1-museum-a-s1",
+          "text": "Putting museum collections online allows people who cannot travel to explore images and descriptions of objects."
+        },
+        {
+          "id": "ielts-academic-v1-museum-a-s2",
+          "text": "Yet a screen cannot provide the same physical experience of scale and texture as standing next to an object."
+        }
+      ]
+    },
+    {
+      "id": "ielts-academic-v1-museum-b",
+      "title": "Digital collections — paragraph B",
+      "body": "This limitation does not make digital catalogues second-rate: they can connect related objects held in different places. Their value lies in offering a different route to understanding, not in promising an identical gallery experience.",
+      "sentences": [
+        {
+          "id": "ielts-academic-v1-museum-b-s1",
+          "text": "This limitation does not make digital catalogues second-rate: they can connect related objects held in different places."
+        },
+        {
+          "id": "ielts-academic-v1-museum-b-s2",
+          "text": "Their value lies in offering a different route to understanding, not in promising an identical gallery experience."
+        }
+      ]
+    },
+    {
+      "id": "ielts-academic-v1-museum-c",
+      "title": "Digital collections — paragraph C",
+      "body": "Museums should keep their galleries open while continuing to improve online access. Digital projects need to consider maintenance and curatorial work as well as the initial cost of scanning.",
+      "sentences": [
+        {
+          "id": "ielts-academic-v1-museum-c-s1",
+          "text": "Museums should keep their galleries open while continuing to improve online access."
+        },
+        {
+          "id": "ielts-academic-v1-museum-c-s2",
+          "text": "Digital projects need to consider maintenance and curatorial work as well as the initial cost of scanning."
+        }
+      ]
+    },
+    {
+      "id": "ielts-academic-v1-storehouse-a",
+      "title": "Canal storehouse — paragraph A",
+      "body": "A canal-side storehouse was once described in a local guide as an eighteenth-century grain mill. That description rested on a drawing copied long after the building had changed use.",
+      "sentences": [
+        {
+          "id": "ielts-academic-v1-storehouse-a-s1",
+          "text": "A canal-side storehouse was once described in a local guide as an eighteenth-century grain mill."
+        },
+        {
+          "id": "ielts-academic-v1-storehouse-a-s2",
+          "text": "That description rested on a drawing copied long after the building had changed use."
+        }
+      ]
+    },
+    {
+      "id": "ielts-academic-v1-storehouse-b",
+      "title": "Canal storehouse — paragraph B",
+      "body": "An inventory from 1792 lists storage shelves and weighing scales but mentions no grinding equipment. A ledger from the same year records fees for holding sacks for nearby merchants.",
+      "sentences": [
+        {
+          "id": "ielts-academic-v1-storehouse-b-s1",
+          "text": "An inventory from 1792 lists storage shelves and weighing scales but mentions no grinding equipment."
+        },
+        {
+          "id": "ielts-academic-v1-storehouse-b-s2",
+          "text": "A ledger from the same year records fees for holding sacks for nearby merchants."
+        }
+      ]
+    },
+    {
+      "id": "ielts-academic-v1-storehouse-c",
+      "title": "Canal storehouse — paragraph C",
+      "body": "Together, these records support a storage function in 1792, although they do not establish every use of the building in other periods. The researchers therefore recommend treating the mill label as an unverified possibility rather than a settled fact.",
+      "sentences": [
+        {
+          "id": "ielts-academic-v1-storehouse-c-s1",
+          "text": "Together, these records support a storage function in 1792, although they do not establish every use of the building in other periods."
+        },
+        {
+          "id": "ielts-academic-v1-storehouse-c-s2",
+          "text": "The researchers therefore recommend treating the mill label as an unverified possibility rather than a settled fact."
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "ielts-academic-v1-u1",
+      "title": "Buktinya ada di mana?",
+      "subtitle": "Pisahkan dukungan, bantahan, dan informasi yang belum tersedia.",
+      "guide": "True berarti pernyataan didukung bacaan; False berarti dibantah; Not Given berarti bacaan belum cukup untuk memutuskannya. Jangan memakai pengetahuan dari luar teks. Untuk jawaban singkat, perhatikan batas kata dan salin bentuk yang diminta.",
+      "color": "violet"
+    },
+    {
+      "id": "ielts-academic-v1-u2",
+      "title": "Membaca di balik klaim",
+      "subtitle": "Temukan hasil, fungsi paragraf, dan batas sebuah pendapat.",
+      "guide": "Mulai dari apa yang benar-benar didukung teks. Hasil satu kelompok tidak otomatis berlaku pada setiap orang, dan perubahan bersamaan belum membuktikan sebab. Untuk judul paragraf, cari fungsi keseluruhan, bukan satu kata yang cocok. True/False/Not Given membandingkan pernyataan dengan informasi; Yes/No/Not Given pada latihan pandangan membandingkannya dengan posisi penulis. Pada misi sejarah, pisahkan catatan yang tersedia dari cerita yang masih mungkin. Ini passage latihan original, bukan riset nyata, simulasi lengkap, atau prediksi band.",
+      "color": "violet"
+    },
+    {
+      "id": "ielts-academic-v1-u3",
+      "title": "Catatan dari ruang belajar",
+      "subtitle": "Dari detail langsung ke koreksi dan syarat: dengar, lalu tulis satu kata.",
+      "guide": "Baca label catatan dahulu: apakah yang diminta tempat, benda, peran, hari, atau langkah? Jika terdengar \"The session is on Monday\", isi Day: Monday, bukan on Monday. Pada unit ini tulis SATU kata alfabetis yang terdengar, tanpa menambah artikel yang sudah ada; ejaan dan bentuk kata tetap penting. Untuk frasa yang dikutip, ikuti kata persis setelah frasa itu. Dengarkan sampai selesai: originally, but, instead, before dan if dapat mengubah informasi mana yang berlaku. Kamu boleh mengulang audio dan membaca transkrip setelah menjawab. Listening IELTS Academic dan General Training sama; contoh pada kedua jalur Luma berbeda untuk variasi latihan, bukan dua format Listening resmi yang berbeda. Audio sintetis Inggris AS, satu pertanyaan per klip dan replay adalah scaffold, bukan section lengkap, cakupan semua aksen atau prediksi band.",
+      "color": "violet"
+    }
+  ],
+  "lessons": [
+    {
+      "title": "Detektif perpustakaan",
+      "description": "Baca batas sebuah kesimpulan.",
+      "objective": "Membedakan informasi yang didukung, dibantah dan tidak diberikan.",
+      "competencyIds": ["READ-01", "READ-02", "EXAM-01"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "True, False, atau Not Given?",
+          "source": "The library stayed open until 9 p.m. every weekday.",
+          "options": ["True", "False", "Not Given"],
+          "accepted": ["False"],
+          "explanation": "Teks membatasi jam panjang hanya pada Rabu dan Jumat. Hari kerja lainnya tutup pukul 6, sehingga every weekday dibantah.",
+          "stimulusIds": ["ielts-academic-v1-library"],
+          "id": "ielts-academic-v1-u1-l1-q1"
+        },
+        {
+          "kind": "choice",
+          "prompt": "True, False, atau Not Given?",
+          "source": "Books could be returned while the library building was closed.",
+          "options": ["True", "False", "Not Given"],
+          "accepted": ["True"],
+          "explanation": "Kotak pengembalian berada di luar dan dapat dipakai at any time. Pengembalian buku tidak harus menunggu gedung buka.",
+          "stimulusIds": ["ielts-academic-v1-library"],
+          "id": "ielts-academic-v1-u1-l1-q2"
+        },
+        {
+          "kind": "choice",
+          "prompt": "True, False, atau Not Given?",
+          "source": "Most visitors wanted the pilot to continue.",
+          "options": ["True", "False", "Not Given"],
+          "accepted": ["Not Given"],
+          "explanation": "Tidak ada data preferensi pengunjung. Kita tidak dapat menyatakan mayoritas setuju maupun tidak setuju.",
+          "stimulusIds": ["ielts-academic-v1-library"],
+          "id": "ielts-academic-v1-u1-l1-q3"
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "On which days were the opening hours extended? Use no more than three words from the passage.",
+          "accepted": ["wednesdays and fridays"],
+          "explanation": "Frasa Wednesdays and Fridays menyebut kedua hari. Tiga kata ini memenuhi batas respons.",
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 3
+          },
+          "stimulusIds": ["ielts-academic-v1-library"],
+          "id": "ielts-academic-v1-u1-l1-q4"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Which description best captures the passage?",
+          "options": [
+            "A claim that all visitors liked the new hours",
+            "Instructions for applying to work at the library",
+            "A description of a limited opening-hours pilot",
+            "A comparison of book prices"
+          ],
+          "accepted": ["A description of a limited opening-hours pilot"],
+          "explanation": "Teks memberi aturan dan informasi terbatas tentang pilot jam buka, bukan preferensi semua orang atau harga buku.",
+          "stimulusIds": ["ielts-academic-v1-library"],
+          "id": "ielts-academic-v1-u1-l1-q5"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "When did the building close on the other weekdays?",
+          "options": ["6 p.m.", "8 p.m.", "9 p.m.", "The time is not given"],
+          "accepted": ["6 p.m."],
+          "explanation": "Other weekdays dijelaskan secara eksplisit: gedung tutup pukul 6 sore.",
+          "stimulusIds": ["ielts-academic-v1-library"],
+          "id": "ielts-academic-v1-u1-l1-q6"
+        }
+      ],
+      "id": "ielts-academic-v1-u1-l1",
+      "unitId": "ielts-academic-v1-u1"
+    },
+    {
+      "title": "Temuan bukan janji",
+      "description": "Baca hasil dan batas studi.",
+      "objective": "Memisahkan hasil pengukuran, informasi yang tidak diukur dan rekomendasi.",
+      "competencyIds": ["READ-01", "READ-02", "LEX-01"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "True, False, atau Not Given?",
+          "source": "The planted roof had a lower average noon temperature during the trial.",
+          "options": ["True", "False", "Not Given"],
+          "accepted": ["True"],
+          "explanation": "Kalimat hasil menyatakan suhu rata-rata pada siang hari lebih rendah pada atap yang ditanami.",
+          "stimulusIds": ["ielts-academic-v1-roofs"],
+          "id": "ielts-academic-v1-u1-l2-q1"
+        },
+        {
+          "kind": "choice",
+          "prompt": "True, False, atau Not Given?",
+          "source": "The planted roof reduced the building's electricity use.",
+          "options": ["True", "False", "Not Given"],
+          "accepted": ["Not Given"],
+          "explanation": "Electricity use tidak diukur. Suhu permukaan yang lebih rendah tidak cukup untuk menetapkan perubahan penggunaan listrik.",
+          "stimulusIds": ["ielts-academic-v1-roofs"],
+          "id": "ielts-academic-v1-u1-l2-q2"
+        },
+        {
+          "kind": "choice",
+          "prompt": "True, False, atau Not Given?",
+          "source": "The sensors recorded temperature at midnight.",
+          "options": ["True", "False", "Not Given"],
+          "accepted": ["False"],
+          "explanation": "Teks menyatakan pengukuran dilakukan only at noon, sehingga pengukuran pada tengah malam dibantah.",
+          "stimulusIds": ["ielts-academic-v1-roofs"],
+          "id": "ielts-academic-v1-u1-l2-q3"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "In this context, bare describes a roof that…",
+          "options": [
+            "was removed from the building",
+            "had no plant covering",
+            "received no irrigation",
+            "was inside the building"
+          ],
+          "accepted": ["had no plant covering"],
+          "explanation": "Bare dikontraskan dengan atap covered with plants. Kedua atap tetap mendapat irigasi yang sama.",
+          "stimulusIds": ["ielts-academic-v1-roofs"],
+          "id": "ielts-academic-v1-u1-l2-q4"
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "What did the sensors record? Use no more than two words from the passage.",
+          "accepted": ["surface temperature"],
+          "explanation": "Yang direkam sensor adalah surface temperature, bukan indoor temperatures atau electricity use.",
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 2
+          },
+          "stimulusIds": ["ielts-academic-v1-roofs"],
+          "id": "ielts-academic-v1-u1-l2-q5"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "What did the team say was needed before recommending the design for all buildings?",
+          "options": [
+            "A guarantee that electricity use would fall",
+            "Removal of both roofs",
+            "Less frequent irrigation",
+            "Longer monitoring"
+          ],
+          "accepted": ["Longer monitoring"],
+          "explanation": "Penutup menyebut longer monitoring sebelum rekomendasi luas. Jangan mengubah temuan terbatas menjadi janji universal.",
+          "stimulusIds": ["ielts-academic-v1-roofs"],
+          "id": "ielts-academic-v1-u1-l2-q6"
+        }
+      ],
+      "id": "ielts-academic-v1-u1-l2",
+      "unitId": "ielts-academic-v1-u1"
+    },
+    {
+      "id": "ielts-academic-v1-u2-l1",
+      "unitId": "ielts-academic-v1-u2",
+      "title": "Perubahan bukan penyebab",
+      "description": "Jangan mengubah hasil kelompok menjadi klaim universal.",
+      "objective": "Membedakan hasil kelompok, desain pengamatan, dan keterbatasan klaim sebab.",
+      "competencyIds": ["READ-01", "READ-02", "EXAM-01"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "True, False, atau Not Given?",
+          "source": "The group recorded more cycling journeys after the lane opened.",
+          "options": ["True", "False", "Not Given"],
+          "accepted": ["True"],
+          "explanation": "Hasil kelompok meningkat setelah pembukaan. Ini tidak mengatakan bahwa setiap individu mengalami kenaikan.",
+          "id": "ielts-academic-v1-u2-l1-q1",
+          "stimulusIds": ["ielts-academic-v1-cycle-observation"]
+        },
+        {
+          "kind": "evidence",
+          "prompt": "Temukan kalimat buktinya",
+          "source": "Which sentence states a cycling habit the volunteers already had before the project?",
+          "accepted": ["ielts-academic-v1-cycle-observation-s1"],
+          "explanation": "Already cycled regularly menjelaskan kondisi peserta sebelum proyek; bukan hasil yang baru muncul setelah jalur dibuka.",
+          "id": "ielts-academic-v1-u2-l1-q2",
+          "stimulusIds": ["ielts-academic-v1-cycle-observation"],
+          "options": [
+            "ielts-academic-v1-cycle-observation-s1",
+            "ielts-academic-v1-cycle-observation-s2",
+            "ielts-academic-v1-cycle-observation-s3",
+            "ielts-academic-v1-cycle-observation-s4",
+            "ielts-academic-v1-cycle-observation-s5",
+            "ielts-academic-v1-cycle-observation-s6"
+          ]
+        },
+        {
+          "kind": "choice",
+          "prompt": "True, False, atau Not Given?",
+          "source": "The project included a comparison group of non-cyclists.",
+          "options": ["True", "False", "Not Given"],
+          "accepted": ["False"],
+          "explanation": "Teks secara eksplisit mengatakan no comparison group. Pernyataan adanya kelompok pembanding dibantah.",
+          "id": "ielts-academic-v1-u2-l1-q3",
+          "stimulusIds": ["ielts-academic-v1-cycle-observation"]
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "Each volunteer recorded _____. Use no more than two words from the passage.",
+          "accepted": ["weekday journeys"],
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 2
+          },
+          "explanation": "Frasa yang melengkapi kalimat adalah weekday journeys. Jangan mengganti data yang dicatat dengan dugaan tentang kecepatan atau polusi.",
+          "id": "ielts-academic-v1-u2-l1-q4",
+          "stimulusIds": ["ielts-academic-v1-cycle-observation"]
+        },
+        {
+          "kind": "choice",
+          "prompt": "True, False, atau Not Given?",
+          "source": "Every volunteer increased their number of cycling journeys.",
+          "options": ["True", "False", "Not Given"],
+          "accepted": ["Not Given"],
+          "explanation": "Total kelompok meningkat, tetapi perubahan masing-masing orang tidak diberikan. Every tidak dapat dipastikan atau dibantah.",
+          "id": "ielts-academic-v1-u2-l1-q5",
+          "stimulusIds": ["ielts-academic-v1-cycle-observation"]
+        },
+        {
+          "kind": "evidence",
+          "prompt": "Temukan kalimat buktinya",
+          "source": "Which sentence explicitly limits the strength of the causal claim?",
+          "accepted": ["ielts-academic-v1-cycle-observation-s6"],
+          "explanation": "Penulis membatasi hasil sebagai association, bukan bukti bahwa jalur itu sendiri menyebabkan kenaikan.",
+          "id": "ielts-academic-v1-u2-l1-q6",
+          "stimulusIds": ["ielts-academic-v1-cycle-observation"],
+          "options": [
+            "ielts-academic-v1-cycle-observation-s1",
+            "ielts-academic-v1-cycle-observation-s2",
+            "ielts-academic-v1-cycle-observation-s3",
+            "ielts-academic-v1-cycle-observation-s4",
+            "ielts-academic-v1-cycle-observation-s5",
+            "ielts-academic-v1-cycle-observation-s6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ielts-academic-v1-u2-l2",
+      "unitId": "ielts-academic-v1-u2",
+      "title": "Judul yang benar-benar merangkum",
+      "description": "Cari fungsi paragraf, bukan satu kata yang mirip.",
+      "objective": "Memilih gagasan utama dan peran paragraf sambil mempertahankan batas informasi.",
+      "competencyIds": ["READ-01", "READ-03", "LEX-01"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Which heading best summarises paragraph B?",
+          "options": [
+            "A route for water beneath the surface",
+            "A system that keeps every drop indefinitely",
+            "A timetable for cleaning city streets",
+            "An explanation of rising river levels"
+          ],
+          "accepted": ["A route for water beneath the surface"],
+          "explanation": "Paragraf B menjelaskan jalur air dan pelepasan bertahap. Permanently justru ditolak; jadwal pembersihan dan sungai tidak dibahas.",
+          "id": "ielts-academic-v1-u2-l2-q1",
+          "stimulusIds": [
+            "ielts-academic-v1-water-a",
+            "ielts-academic-v1-water-b",
+            "ielts-academic-v1-water-c"
+          ]
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "What is the main function of paragraph C?",
+          "options": [
+            "To identify a condition for continued performance",
+            "To prove that porous paving can never work",
+            "To compare several paving materials",
+            "To describe a new source of rainfall"
+          ],
+          "accepted": ["To identify a condition for continued performance"],
+          "explanation": "Paragraf C menjelaskan penyumbatan dan kebutuhan pembersihan agar fungsi berlanjut, bukan menyatakan sistem mustahil bekerja.",
+          "id": "ielts-academic-v1-u2-l2-q2",
+          "stimulusIds": [
+            "ielts-academic-v1-water-a",
+            "ielts-academic-v1-water-b",
+            "ielts-academic-v1-water-c"
+          ]
+        },
+        {
+          "kind": "evidence",
+          "prompt": "Temukan kalimat buktinya",
+          "source": "Which sentence explicitly makes cleaning part of maintaining the system?",
+          "accepted": ["ielts-academic-v1-water-c-s2"],
+          "explanation": "Kata therefore menghubungkan masalah penyumbatan dengan keharusan perawatan, bukan sekadar penampilan.",
+          "id": "ielts-academic-v1-u2-l2-q3",
+          "stimulusIds": [
+            "ielts-academic-v1-water-a",
+            "ielts-academic-v1-water-b",
+            "ielts-academic-v1-water-c"
+          ],
+          "options": [
+            "ielts-academic-v1-water-a-s1",
+            "ielts-academic-v1-water-a-s2",
+            "ielts-academic-v1-water-b-s1",
+            "ielts-academic-v1-water-b-s2",
+            "ielts-academic-v1-water-c-s1",
+            "ielts-academic-v1-water-c-s2"
+          ]
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "Which layer temporarily holds the water? Use no more than two words from the passage.",
+          "accepted": ["gravel layer", "gravel"],
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 2
+          },
+          "explanation": "Paragraf B menamai gravel layer, lalu menjelaskan fungsinya. Gravel juga mengidentifikasi lapisan yang ditanyakan.",
+          "id": "ielts-academic-v1-u2-l2-q4",
+          "stimulusIds": [
+            "ielts-academic-v1-water-a",
+            "ielts-academic-v1-water-b",
+            "ielts-academic-v1-water-c"
+          ]
+        },
+        {
+          "kind": "choice",
+          "prompt": "True, False, atau Not Given?",
+          "source": "The gravel layer is described as keeping all rainwater permanently.",
+          "options": ["True", "False", "Not Given"],
+          "accepted": ["False"],
+          "explanation": "Teks menyatakan temporarily dan pelepasan gradual, berlawanan dengan penyimpanan permanen seluruh air.",
+          "id": "ielts-academic-v1-u2-l2-q5",
+          "stimulusIds": [
+            "ielts-academic-v1-water-a",
+            "ielts-academic-v1-water-b",
+            "ielts-academic-v1-water-c"
+          ]
+        },
+        {
+          "kind": "evidence",
+          "prompt": "Temukan kalimat buktinya",
+          "source": "Which sentence explains how the openings can lose their capacity to pass water?",
+          "accepted": ["ielts-academic-v1-water-c-s1"],
+          "explanation": "Soil particles dapat menyumbat bukaan dan mengurangi air yang lewat; kalimat berikutnya memberi respons perawatan.",
+          "id": "ielts-academic-v1-u2-l2-q6",
+          "stimulusIds": [
+            "ielts-academic-v1-water-a",
+            "ielts-academic-v1-water-b",
+            "ielts-academic-v1-water-c"
+          ],
+          "options": [
+            "ielts-academic-v1-water-a-s1",
+            "ielts-academic-v1-water-a-s2",
+            "ielts-academic-v1-water-b-s1",
+            "ielts-academic-v1-water-b-s2",
+            "ielts-academic-v1-water-c-s1",
+            "ielts-academic-v1-water-c-s2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ielts-academic-v1-u2-l3",
+      "unitId": "ielts-academic-v1-u2",
+      "title": "Penulis setuju sampai batas mana?",
+      "description": "Pisahkan posisi penulis dari opini yang tidak disebut.",
+      "objective": "Menilai kesesuaian pernyataan dengan pandangan penulis dan fungsi argumennya.",
+      "competencyIds": ["READ-01", "READ-02", "READ-03", "EXAM-01"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "Yes, No, atau Not Given?",
+          "source": "The writer believes that online collections can help people who cannot visit a museum.",
+          "options": ["Yes", "No", "Not Given"],
+          "accepted": ["Yes"],
+          "explanation": "Kalimat awal mendukung akses bagi orang yang tidak dapat bepergian. Ini sesuai posisi penulis.",
+          "id": "ielts-academic-v1-u2-l3-q1",
+          "stimulusIds": [
+            "ielts-academic-v1-museum-a",
+            "ielts-academic-v1-museum-b",
+            "ielts-academic-v1-museum-c"
+          ]
+        },
+        {
+          "kind": "evidence",
+          "prompt": "Temukan kalimat buktinya",
+          "source": "Which sentence states what digital catalogues offer instead of an identical gallery experience?",
+          "accepted": ["ielts-academic-v1-museum-b-s2"],
+          "explanation": "Kalimat ini menyebut different route to understanding sebagai nilai, bukan janji pengalaman yang identik.",
+          "id": "ielts-academic-v1-u2-l3-q2",
+          "stimulusIds": [
+            "ielts-academic-v1-museum-a",
+            "ielts-academic-v1-museum-b",
+            "ielts-academic-v1-museum-c"
+          ],
+          "options": [
+            "ielts-academic-v1-museum-a-s1",
+            "ielts-academic-v1-museum-a-s2",
+            "ielts-academic-v1-museum-b-s1",
+            "ielts-academic-v1-museum-b-s2",
+            "ielts-academic-v1-museum-c-s1",
+            "ielts-academic-v1-museum-c-s2"
+          ]
+        },
+        {
+          "kind": "choice",
+          "prompt": "Yes, No, atau Not Given?",
+          "source": "The writer recommends closing physical galleries once collections are online.",
+          "options": ["Yes", "No", "Not Given"],
+          "accepted": ["No"],
+          "explanation": "Rekomendasi eksplisitnya adalah keep their galleries open sambil memperbaiki akses online, bukan menutup galeri.",
+          "id": "ielts-academic-v1-u2-l3-q3",
+          "stimulusIds": [
+            "ielts-academic-v1-museum-a",
+            "ielts-academic-v1-museum-b",
+            "ielts-academic-v1-museum-c"
+          ]
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "Projects should plan for maintenance and _____. Use no more than two words from the passage.",
+          "accepted": ["curatorial work"],
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 2
+          },
+          "explanation": "Kalimat penutup memasangkan maintenance dengan curatorial work. Biaya pemindaian awal bukan satu-satunya pertimbangan.",
+          "id": "ielts-academic-v1-u2-l3-q4",
+          "stimulusIds": [
+            "ielts-academic-v1-museum-a",
+            "ielts-academic-v1-museum-b",
+            "ielts-academic-v1-museum-c"
+          ]
+        },
+        {
+          "kind": "choice",
+          "prompt": "Yes, No, atau Not Given?",
+          "source": "The writer believes that most museum directors oppose online catalogues.",
+          "options": ["Yes", "No", "Not Given"],
+          "accepted": ["Not Given"],
+          "explanation": "Sikap para direktur tidak dibahas. Posisi penulis sendiri tidak membuktikan apa yang diyakini mayoritas direktur.",
+          "id": "ielts-academic-v1-u2-l3-q5",
+          "stimulusIds": [
+            "ielts-academic-v1-museum-a",
+            "ielts-academic-v1-museum-b",
+            "ielts-academic-v1-museum-c"
+          ]
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Why does the writer include paragraph B?",
+          "options": [
+            "To explain a distinct strength of digital resources despite a limitation",
+            "To argue that digital images have no useful role",
+            "To calculate the cost of scanning a collection",
+            "To report a survey of museum directors"
+          ],
+          "accepted": [
+            "To explain a distinct strength of digital resources despite a limitation"
+          ],
+          "explanation": "Setelah mengakui keterbatasan fisik, penulis menunjukkan manfaat yang berbeda. Tidak ada perhitungan biaya atau survei direktur.",
+          "id": "ielts-academic-v1-u2-l3-q6",
+          "stimulusIds": [
+            "ielts-academic-v1-museum-a",
+            "ielts-academic-v1-museum-b",
+            "ielts-academic-v1-museum-c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ielts-academic-v1-u2-l4",
+      "unitId": "ielts-academic-v1-u2",
+      "title": "Jejak sejarah yang belum lengkap",
+      "description": "Terapkan strategi pada catatan dengan batas bukti.",
+      "objective": "Menggabungkan sumber sejarah dan membatasi kesimpulan pada periode yang didukung.",
+      "competencyIds": ["READ-01", "READ-02", "READ-03", "EXAM-04"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Which conclusion is best supported by the records described?",
+          "options": [
+            "The building served a storage function in 1792; other periods remain unresolved",
+            "The building was certainly a grain mill throughout its history",
+            "The drawing proves that every inventory entry is wrong",
+            "The records show that the building never changed use"
+          ],
+          "accepted": [
+            "The building served a storage function in 1792; other periods remain unresolved"
+          ],
+          "explanation": "Catatan mendukung penyimpanan pada 1792. Dukungan terbatas itu tidak membuktikan semua penggunaan sepanjang sejarah.",
+          "id": "ielts-academic-v1-u2-l4-q1",
+          "stimulusIds": [
+            "ielts-academic-v1-storehouse-a",
+            "ielts-academic-v1-storehouse-b",
+            "ielts-academic-v1-storehouse-c"
+          ]
+        },
+        {
+          "kind": "choice",
+          "prompt": "True, False, atau Not Given?",
+          "source": "The 1792 inventory lists grinding equipment.",
+          "options": ["True", "False", "Not Given"],
+          "accepted": ["False"],
+          "explanation": "Inventory secara eksplisit mentions no grinding equipment. Ini pernyataan tentang isi catatan, bukan semua benda yang pernah ada.",
+          "id": "ielts-academic-v1-u2-l4-q2",
+          "stimulusIds": [
+            "ielts-academic-v1-storehouse-a",
+            "ielts-academic-v1-storehouse-b",
+            "ielts-academic-v1-storehouse-c"
+          ]
+        },
+        {
+          "kind": "choice",
+          "prompt": "True, False, atau Not Given?",
+          "source": "The building never contained grinding equipment at any point in its history.",
+          "options": ["True", "False", "Not Given"],
+          "accepted": ["Not Given"],
+          "explanation": "Tidak disebut dalam satu inventory bukan bukti never sepanjang sejarah. Periode lain belum dipastikan.",
+          "id": "ielts-academic-v1-u2-l4-q3",
+          "stimulusIds": [
+            "ielts-academic-v1-storehouse-a",
+            "ielts-academic-v1-storehouse-b",
+            "ielts-academic-v1-storehouse-c"
+          ]
+        },
+        {
+          "kind": "evidence",
+          "prompt": "Temukan kalimat buktinya",
+          "source": "Which sentence reports payment records rather than an inventory or a drawing?",
+          "accepted": ["ielts-academic-v1-storehouse-b-s2"],
+          "explanation": "Ledger mencatat fees for holding sacks. Itu bukti transaksi penyimpanan, berbeda dari daftar inventaris dan gambar.",
+          "id": "ielts-academic-v1-u2-l4-q4",
+          "stimulusIds": [
+            "ielts-academic-v1-storehouse-a",
+            "ielts-academic-v1-storehouse-b",
+            "ielts-academic-v1-storehouse-c"
+          ],
+          "options": [
+            "ielts-academic-v1-storehouse-a-s1",
+            "ielts-academic-v1-storehouse-a-s2",
+            "ielts-academic-v1-storehouse-b-s1",
+            "ielts-academic-v1-storehouse-b-s2",
+            "ielts-academic-v1-storehouse-c-s1",
+            "ielts-academic-v1-storehouse-c-s2"
+          ]
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "The earlier label should be treated as an _____ rather than an established fact. Use no more than two words from the passage.",
+          "accepted": ["unverified possibility"],
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 2
+          },
+          "explanation": "Penutup memakai unverified possibility. Ungkapan ini mempertahankan kemungkinan tanpa menaikkannya menjadi fakta pasti.",
+          "id": "ielts-academic-v1-u2-l4-q5",
+          "stimulusIds": [
+            "ielts-academic-v1-storehouse-a",
+            "ielts-academic-v1-storehouse-b",
+            "ielts-academic-v1-storehouse-c"
+          ]
+        },
+        {
+          "kind": "evidence",
+          "prompt": "Temukan kalimat buktinya",
+          "source": "Which sentence accepts a storage use while leaving other periods unresolved?",
+          "accepted": ["ielts-academic-v1-storehouse-c-s1"],
+          "explanation": "Simpulan dibatasi pada 1792. Kalimat itu tidak menetapkan seluruh fungsi bangunan pada periode lain.",
+          "id": "ielts-academic-v1-u2-l4-q6",
+          "stimulusIds": [
+            "ielts-academic-v1-storehouse-a",
+            "ielts-academic-v1-storehouse-b",
+            "ielts-academic-v1-storehouse-c"
+          ],
+          "options": [
+            "ielts-academic-v1-storehouse-a-s1",
+            "ielts-academic-v1-storehouse-a-s2",
+            "ielts-academic-v1-storehouse-b-s1",
+            "ielts-academic-v1-storehouse-b-s2",
+            "ielts-academic-v1-storehouse-c-s1",
+            "ielts-academic-v1-storehouse-c-s2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ielts-academic-v1-u3-l1",
+      "unitId": "ielts-academic-v1-u3",
+      "title": "Isi catatan, bukan tebakan",
+      "description": "Temukan detail yang diminta dan tulis satu kata dari rekaman.",
+      "objective": "Mengisi label atau frasa dengan kata yang tepat, menjaga ejaan dan batas kata.",
+      "competencyIds": ["LIST-01", "LIST-02", "EXAM-01"],
+      "questions": [
+        {
+          "id": "ielts-academic-v1-u3-l1-q1",
+          "kind": "text",
+          "prompt": "Lengkapi catatan dari audio. Write ONE WORD ONLY.",
+          "source": "Drawing class — venue: ______",
+          "audio": {
+            "assetId": "ielts-academic-v1-u3-l1-q1-audio"
+          },
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "accepted": ["gallery"],
+          "explanation": "Gallery adalah tempat kelas. Staircase dan entrance hanya penunjuk di sekitarnya; isi lokasi yang diminta, bukan semua kata tempat."
+        },
+        {
+          "id": "ielts-academic-v1-u3-l1-q2",
+          "kind": "text",
+          "prompt": "Lengkapi catatan dari audio. Write ONE WORD ONLY.",
+          "source": "Item participants must bring: an ______",
+          "audio": {
+            "assetId": "ielts-academic-v1-u3-l1-q2-audio"
+          },
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "accepted": ["apron"],
+          "explanation": "Apron harus dibawa peserta. Clay dan tools disediakan, sehingga tidak menjawab kolom must bring. Tulis apron saja karena an sudah ada di catatan."
+        },
+        {
+          "id": "ielts-academic-v1-u3-l1-q3",
+          "kind": "text",
+          "prompt": "Lengkapi catatan dari audio. Write ONE WORD ONLY.",
+          "source": "Item used to capture the voices: a ______",
+          "audio": {
+            "assetId": "ielts-academic-v1-u3-l1-q3-audio"
+          },
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "accepted": ["microphone"],
+          "explanation": "Microphone menangkap suara. Headphones membantu mendengarkan, bukan alat perekam yang diminta. Jangan menambahkan a karena sudah tersedia."
+        },
+        {
+          "id": "ielts-academic-v1-u3-l1-q4",
+          "kind": "text",
+          "prompt": "Lengkapi catatan dari audio. Write ONE WORD ONLY.",
+          "source": "Practice model — material: ______",
+          "audio": {
+            "assetId": "ielts-academic-v1-u3-l1-q4-audio"
+          },
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "accepted": ["cardboard"],
+          "explanation": "Cardboard dipilih sebagai bahan model; rather than menyingkirkan wood. Scissors adalah alat, bukan bahan."
+        },
+        {
+          "id": "ielts-academic-v1-u3-l1-q5",
+          "kind": "text",
+          "prompt": "Lengkapi catatan dari audio. Write ONE WORD ONLY.",
+          "source": "Student survey — topic: ______",
+          "audio": {
+            "assetId": "ielts-academic-v1-u3-l1-q5-audio"
+          },
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "accepted": ["transport"],
+          "explanation": "Transport adalah topik survei. Campus adalah tujuan perjalanan, sedangkan kunjungan ke sports centre bukan fokusnya. Salin kata yang terdengar, bukan sinonim."
+        },
+        {
+          "id": "ielts-academic-v1-u3-l1-q6",
+          "kind": "text",
+          "prompt": "Lengkapi catatan dari audio. Write ONE WORD ONLY.",
+          "source": "Complete the phrase exactly as spoken: 'interview one ______'.",
+          "audio": {
+            "assetId": "ielts-academic-v1-u3-l1-q6-audio"
+          },
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "accepted": ["partner"],
+          "explanation": "Partner adalah kata yang langsung melengkapi frasa interview one dalam rekaman. Group adalah kelompok tempat perkenalan dilakukan; person muncul sebagai pelaku di awal kalimat, bukan pengisi frasa yang dikutip."
+        }
+      ]
+    },
+    {
+      "id": "ielts-academic-v1-u3-l2",
+      "unitId": "ielts-academic-v1-u3",
+      "title": "Dengar koreksi sampai selesai",
+      "description": "Ikuti koreksi, kondisi dan urutan sebelum mengisi catatan.",
+      "objective": "Memilih detail yang berlaku setelah membedakan informasi lama, alternatif dan prasyarat.",
+      "competencyIds": ["LIST-02", "LEX-04", "EXAM-01", "EXAM-04"],
+      "questions": [
+        {
+          "id": "ielts-academic-v1-u3-l2-q1",
+          "kind": "text",
+          "prompt": "Lengkapi catatan dari audio. Write ONE WORD ONLY.",
+          "source": "Final day to submit the project outline: ______",
+          "audio": {
+            "assetId": "ielts-academic-v1-u3-l2-q1-audio"
+          },
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "accepted": ["Wednesday"],
+          "explanation": "Wednesday adalah tenggat yang diklarifikasi. Thursday dipakai untuk diskusi feedback, bukan penyerahan. Jangan berhenti pada hari pertama yang disebut."
+        },
+        {
+          "id": "ielts-academic-v1-u3-l2-q2",
+          "kind": "text",
+          "prompt": "Lengkapi catatan dari audio. Write ONE WORD ONLY.",
+          "source": "Main data collection — method: ______",
+          "audio": {
+            "assetId": "ielts-academic-v1-u3-l2-q2-audio"
+          },
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "accepted": ["interviews"],
+          "explanation": "Interviews adalah metode yang diputuskan setelah pilot. Originally dan instead menandai bahwa questionnaires hanya rencana lama."
+        },
+        {
+          "id": "ielts-academic-v1-u3-l2-q3",
+          "kind": "text",
+          "prompt": "Lengkapi catatan dari audio. Write ONE WORD ONLY.",
+          "source": "Read before the seminar: the ______",
+          "audio": {
+            "assetId": "ielts-academic-v1-u3-l2-q3-audio"
+          },
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "accepted": ["abstract"],
+          "explanation": "Abstract adalah bagian yang wajib dibaca sebelum seminar. Whole paper tidak diminta untuk persiapan itu, dan methods dibahas bersama nanti."
+        },
+        {
+          "id": "ielts-academic-v1-u3-l2-q4",
+          "kind": "text",
+          "prompt": "Lengkapi catatan dari audio. Write ONE WORD ONLY.",
+          "source": "Variable kept the same: ______",
+          "audio": {
+            "assetId": "ielts-academic-v1-u3-l2-q4-audio"
+          },
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "accepted": ["temperature"],
+          "explanation": "Temperature dibuat tetap. Light justru diubah; catatan meminta variabel yang dijaga sama, bukan semua istilah dalam eksperimen."
+        },
+        {
+          "id": "ielts-academic-v1-u3-l2-q5",
+          "kind": "text",
+          "prompt": "Lengkapi catatan dari audio. Write ONE WORD ONLY.",
+          "source": "Prepare before creating slides: an ______",
+          "audio": {
+            "assetId": "ielts-academic-v1-u3-l2-q5-audio"
+          },
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "accepted": ["outline"],
+          "explanation": "Outline dikirim lebih dahulu untuk memeriksa urutan gagasan. Slides dan images menyusul setelah struktur jelas; tulis satu kata tanpa mengulang an."
+        },
+        {
+          "id": "ielts-academic-v1-u3-l2-q6",
+          "kind": "text",
+          "prompt": "Lengkapi catatan dari audio. Write ONE WORD ONLY.",
+          "source": "This term's final assignment: a ______",
+          "audio": {
+            "assetId": "ielts-academic-v1-u3-l2-q6-audio"
+          },
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "accepted": ["poster"],
+          "explanation": "Poster adalah bentuk tugas term ini. Essay berlaku tahun lalu; kewajiban menyebut sumber tetap ada tetapi tidak berarti harus menyerahkan essay juga."
+        }
+      ]
+    }
+  ]
+}

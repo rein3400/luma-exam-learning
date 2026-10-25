@@ -1,0 +1,191 @@
+[
+  {
+    "id": "itp-level-1",
+    "family": "itp",
+    "name": "TOEFL ITP Level 1",
+    "badge": "ITP 1",
+    "color": "green",
+    "description": "Kenali pola kalimat, tangkap makna, lalu pahami teks akademik.",
+    "coverageNote": "Target akhir: Listening, Structure & Written Expression, dan Reading. Materi tersedia ditampilkan terpisah dari rencana.",
+    "examVersion": "ITP-Level-1",
+    "sourceSnapshot": "2026-10-24",
+    "roadmap": [
+      "Inti kalimat dan subject–verb agreement",
+      "Bentuk kata, klausa dan hubungan gramatikal",
+      "Reference, paraphrase dan vocabulary in context",
+      "Percakapan pendek dan maksud pembicara",
+      "Percakapan panjang dan academic talks",
+      "Detail, inference dan purpose dalam bacaan",
+      "Latihan section dengan kebijakan waktu",
+      "Review kelemahan dan simulasi kesiapan"
+    ]
+  },
+  {
+    "id": "itp-level-2",
+    "family": "itp",
+    "name": "TOEFL ITP Level 2",
+    "badge": "ITP 2",
+    "color": "green",
+    "description": "Bangun dasar bahasa sebelum menghadapi bacaan dan percakapan yang lebih padat.",
+    "coverageNote": "Target akhir: Listening, Structure & Written Expression, Reading & Vocabulary. Bukan pengganti Level 1 dengan label berbeda.",
+    "examVersion": "ITP-Level-2",
+    "sourceSnapshot": "2026-10-24",
+    "roadmap": [
+      "Subjek, verba dan kalimat lengkap",
+      "Agreement, pronoun dan modifier dasar",
+      "Kosakata dari konteks sehari-hari",
+      "Menangkap detail ujaran pendek",
+      "Memahami maksud percakapan",
+      "Membaca notice dan paragraf pendek",
+      "Mengenali main idea dan detail",
+      "Transfer ke set baru dan review"
+    ]
+  },
+  {
+    "id": "itp-speaking-digital",
+    "family": "itp",
+    "name": "TOEFL ITP Speaking",
+    "badge": "ITP S",
+    "color": "green",
+    "description": "Latihan produksi lisan untuk opsi Speaking digital ITP.",
+    "coverageNote": "Belum tersedia: perekaman dan penilaian audio belum diimplementasikan. Tidak diganti dengan mengetik jawaban.",
+    "examVersion": "ITP-digital-speaking",
+    "sourceSnapshot": "2026-10-24",
+    "roadmap": [
+      "Keterpahaman ujaran dan chunking",
+      "Read aloud dengan intonasi bermakna",
+      "Independent response: ide utama dan alasan",
+      "Independent response: contoh yang relevan",
+      "Memahami input untuk integrated response",
+      "Mengorganisasi respons lisan",
+      "Rekaman, playback dan feedback berbasis rubric",
+      "Review audio dan latihan bertahap"
+    ]
+  },
+  {
+    "id": "ibt-current-2026",
+    "family": "ibt",
+    "name": "TOEFL iBT",
+    "badge": "iBT",
+    "color": "blue",
+    "description": "Bahasa kampus dan akademik melalui format iBT saat ini.",
+    "coverageNote": "Target akhir: Reading, Listening, Writing dan Speaking format 2026. Tidak ada estimasi skor resmi dari XP.",
+    "examVersion": "iBT-2026",
+    "sourceSnapshot": "2026-10-24",
+    "roadmap": [
+      "Makna kata rumpang dalam konteks",
+      "Daily-life texts dan academic passages",
+      "Respons, percakapan dan announcements",
+      "Menyimak academic talks",
+      "Build a Sentence sesuai konteks",
+      "Write an Email dan academic discussion",
+      "Listen and Repeat dan interview",
+      "Latihan gabungan, review dan readiness"
+    ]
+  },
+  {
+    "id": "toeic-lr",
+    "family": "toeic",
+    "name": "TOEIC Listening & Reading",
+    "badge": "LR",
+    "color": "orange",
+    "description": "Pahami keputusan, dokumen dan percakapan dalam dunia kerja.",
+    "coverageNote": "Target akhir: seluruh Part 1–7. Audio belum tersedia pada starter berbasis teks; jangan menganggap Reading sebagai Listening.",
+    "examVersion": "TOEIC-LR",
+    "sourceSnapshot": "2026-10-24",
+    "roadmap": [
+      "Photographs dan pengamatan detail",
+      "Question–Response dan maksud ujaran",
+      "Conversations dan perubahan informasi",
+      "Talks dan struktur pesan",
+      "Incomplete Sentences dalam konteks kerja",
+      "Text Completion dan kohesi",
+      "Reading Comprehension lintas dokumen",
+      "Latihan section dan review kesalahan"
+    ]
+  },
+  {
+    "id": "toeic-speaking",
+    "family": "toeic",
+    "name": "TOEIC Speaking",
+    "badge": "S",
+    "color": "orange",
+    "description": "Sampaikan informasi dan pendapat yang jelas dalam situasi kerja.",
+    "coverageNote": "Belum tersedia: audio recorder, playback dan evaluasi rubric masih perlu dibangun. Tidak ada skor speaking otomatis palsu.",
+    "examVersion": "TOEIC-Speaking",
+    "sourceSnapshot": "2026-10-24",
+    "roadmap": [
+      "Read aloud dan intelligibility",
+      "Describe a picture tanpa mengarang detail",
+      "Respond to questions dengan lengkap",
+      "Respons memakai informasi yang diberikan",
+      "Mengembangkan opini dan alasan",
+      "Latihan respons dengan timing",
+      "Revisi lewat rekaman dan feedback",
+      "Review serta transfer ke situasi baru"
+    ]
+  },
+  {
+    "id": "toeic-writing",
+    "family": "toeic",
+    "name": "TOEIC Writing",
+    "badge": "W",
+    "color": "orange",
+    "description": "Tulis kalimat, respons permintaan dan opini untuk konteks kerja.",
+    "coverageNote": "Belum tersedia: editor respons panjang, penyimpanan draft dan feedback rubric belum diimplementasikan. Bukan latihan pilihan ganda yang dilabeli Writing.",
+    "examVersion": "TOEIC-Writing",
+    "sourceSnapshot": "2026-10-24",
+    "roadmap": [
+      "Sentence based on picture",
+      "Ketepatan grammar dan relevansi detail",
+      "Memahami tujuan written request",
+      "Respons email yang lengkap dan sopan",
+      "Posisi, alasan dan contoh dalam essay",
+      "Koherensi, revisi dan perbaikan pesan",
+      "Praktik waktu dan pengecekan instruksi",
+      "Transfer serta evaluasi berbasis rubric"
+    ]
+  },
+  {
+    "id": "ielts-academic",
+    "family": "ielts",
+    "name": "IELTS Academic",
+    "badge": "AC",
+    "color": "violet",
+    "description": "Dari bukti dalam bacaan sampai respons akademik yang terstruktur.",
+    "coverageNote": "Target akhir: keempat skill Academic. Starter Reading bukan course lengkap dan belum menghasilkan prediksi band.",
+    "examVersion": "IELTS-Academic",
+    "sourceSnapshot": "2026-10-24",
+    "roadmap": [
+      "Evidence, inference dan Not Given",
+      "Headings, matching dan completion",
+      "Listening: detail, peta dan hubungan gagasan",
+      "Academic Writing Task 1: informasi visual",
+      "Academic Writing Task 2: argumen",
+      "Speaking: interview, long turn dan discussion",
+      "Latihan section sesuai delivery policy",
+      "Review, retensi dan readiness"
+    ]
+  },
+  {
+    "id": "ielts-general-training",
+    "family": "ielts",
+    "name": "IELTS General Training",
+    "badge": "GT",
+    "color": "violet",
+    "description": "Baca informasi praktis dan gunakan bahasa untuk kerja serta kehidupan sehari-hari.",
+    "coverageNote": "Target akhir: keempat skill General Training, termasuk surat pada Writing Task 1. Berbeda dari cabang Academic.",
+    "examVersion": "IELTS-General-Training",
+    "sourceSnapshot": "2026-10-24",
+    "roadmap": [
+      "Membaca notice, instruksi dan informasi praktis",
+      "Evidence, inference dan batas informasi",
+      "Listening: detail, peta dan hubungan gagasan",
+      "Writing Task 1: surat dan register",
+      "Writing Task 2: argumen yang relevan",
+      "Speaking: interview, long turn dan discussion",
+      "Latihan section sesuai delivery policy",
+      "Review, retensi dan readiness"
+    ]
+  }
+]

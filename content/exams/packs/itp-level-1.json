@@ -1,0 +1,823 @@
+{
+  "courseId": "itp-level-1",
+  "revision": "v1",
+  "availability": "preview",
+  "coverageNote": "Pratinjau Level 1: hubungan klausa, Reading, dan Listening awal untuk maksud percakapan serta talk singkat. Audio sintetis dapat diputar ulang; belum section lengkap, Speaking digital, atau skor resmi.",
+  "provenance": "Original Luma authoring; self-checked preview, not official items or independently calibrated course.",
+  "stimuli": [
+    {
+      "id": "itp-level-1-v1-garden",
+      "title": "Catatan riset taman",
+      "body": "Researchers at Northfield College monitored a campus garden for six weeks. They counted butterflies at the same time each morning. In the second week, volunteers added native flowers to one section; another section was left unchanged. More butterfly visits were recorded in the planted section by the end of the study. The researchers described this as an observation, not proof that the flowers alone caused the increase. Weather conditions were not measured."
+    },
+    {
+      "id": "itp-level-1-v1-archive-story",
+      "title": "Original practice passage: an archive catalogue",
+      "body": "The archive, which holds letters from several towns, has begun digitising its catalogue. Although online records make items easier to locate, visitors must request an appointment to inspect the originals. A supervisor checks every scan because some handwritten labels are difficult to read. Documents whose ink has faded are photographed under controlled lighting. The team has not yet announced when the full catalogue will be released. Its first priority is accurate descriptions rather than publishing every record as quickly as possible.",
+      "sentences": [
+        {
+          "id": "itp-level-1-v1-archive-story-s1",
+          "text": "The archive, which holds letters from several towns, has begun digitising its catalogue."
+        },
+        {
+          "id": "itp-level-1-v1-archive-story-s2",
+          "text": "Although online records make items easier to locate, visitors must request an appointment to inspect the originals."
+        },
+        {
+          "id": "itp-level-1-v1-archive-story-s3",
+          "text": "A supervisor checks every scan because some handwritten labels are difficult to read."
+        },
+        {
+          "id": "itp-level-1-v1-archive-story-s4",
+          "text": "Documents whose ink has faded are photographed under controlled lighting."
+        },
+        {
+          "id": "itp-level-1-v1-archive-story-s5",
+          "text": "The team has not yet announced when the full catalogue will be released."
+        },
+        {
+          "id": "itp-level-1-v1-archive-story-s6",
+          "text": "Its first priority is accurate descriptions rather than publishing every record as quickly as possible."
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "itp-level-1-v1-u1",
+      "title": "Inti kalimat, inti bacaan",
+      "subtitle": "Temukan penentu jawaban, bukan kata yang paling dekat.",
+      "guide": "Cari head subject sebelum memilih verba. Frasa seperti of the documents menerangkan noun utama, bukan menggantikannya. Saat membaca, pisahkan apa yang diamati dari kesimpulan yang belum dibuktikan.",
+      "color": "green"
+    },
+    {
+      "id": "itp-level-1-v1-u2",
+      "title": "Klausa yang saling terhubung",
+      "subtitle": "Cari klausa utama, bentuk penghubung, dan urutan yang menjaga makna.",
+      "guide": "Dalam The report that Maya wrote is accurate, that Maya wrote menerangkan report; verba utama tetap is. Pada pola latihan ini, although diikuti klausa lengkap, sedangkan despite diikuti frasa noun atau -ing. Untuk pertanyaan tertanam, bandingkan Where is the lab? dengan Tell me where the lab is: posisi subject–verb di bagian tertanam kembali seperti pernyataan. Gunakan ragam tulis standar dan ikuti batas susun kata. Aktivitas ini adalah jembatan belajar, bukan replika soal bergaris bawah, section lengkap, atau prediksi skor ITP.",
+      "color": "green"
+    },
+    {
+      "id": "itp-level-1-v1-u3",
+      "title": "Dengar maksud, jaga batas kesimpulan",
+      "subtitle": "Dari isyarat percakapan ke pesan dan syarat dalam talk.",
+      "guide": "Bedakan ucapan langsung, maksud yang didukung konteks, dan dugaan sendiri. Jika seseorang berkata That is the last place I would choose, ia menolak pilihan itu, bukan memberi urutan perjalanan; alasannya tetap perlu bukti. Not unless memberi syarat yang diperlukan, bukan jaminan hasil. Dalam talk, cari tujuan utama lalu perhatikan only if, until, not dan once. Sebuah draft belum menjadi jadwal final, dan izin masuk ruangan belum tentu izin menggunakan alatnya. Gunakan replay dan transkrip setelah menjawab untuk meninjau kesalahan. Ini latihan mikro original dengan audio sintetis, bukan section resmi lengkap, rekaman ujian, atau prediksi skor.",
+      "color": "green"
+    }
+  ],
+  "lessons": [
+    {
+      "title": "Jebakan kata terdekat",
+      "description": "Pisahkan subject dari modifier.",
+      "objective": "Mengidentifikasi head subject dan memilih agreement yang cocok.",
+      "competencyIds": ["LEX-02", "LEX-03"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "The keys to the cabinet ___ on the desk.",
+          "options": ["is", "are", "was", "being"],
+          "accepted": ["are"],
+          "explanation": "Head subject-nya keys, bukan cabinet. Karena keys plural, gunakan are.",
+          "id": "itp-level-1-v1-u1-l1-q1"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "The list of required documents ___ on the portal.",
+          "options": ["are", "is", "be", "being"],
+          "accepted": ["is"],
+          "explanation": "List adalah noun utama yang singular. Documents berada di dalam frasa of required documents.",
+          "id": "itp-level-1-v1-u1-l1-q2"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Each of the applicants ___ a confirmation email.",
+          "options": ["receive", "receiving", "to receive", "receives"],
+          "accepted": ["receives"],
+          "explanation": "Each menjadi inti subject singular. Applicants tidak mengubah agreement dengan each.",
+          "id": "itp-level-1-v1-u1-l1-q3"
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "The results of the survey are available online. Copy the head subject (one word).",
+          "accepted": ["results"],
+          "explanation": "Results merupakan inti subject. Of the survey adalah modifier yang menjelaskan hasil apa.",
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "id": "itp-level-1-v1-u1-l1-q4"
+        },
+        {
+          "kind": "arrange",
+          "prompt": "Susun respons yang tepat",
+          "source": "Where is the application form? Start with The.",
+          "tokens": ["application", "form", "is", "on", "the", "desk.", "The"],
+          "accepted": ["The application form is on the desk."],
+          "explanation": "The application form adalah subject singular, diikuti is dan keterangan lokasi on the desk.",
+          "id": "itp-level-1-v1-u1-l1-q5"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "The students who attend the seminar ___ notes.",
+          "options": ["takes", "taking", "take", "to take"],
+          "accepted": ["take"],
+          "explanation": "Students adalah subject plural. Who attend the seminar menerangkan students; verb utamanya take.",
+          "id": "itp-level-1-v1-u1-l1-q6"
+        }
+      ],
+      "id": "itp-level-1-v1-u1-l1",
+      "unitId": "itp-level-1-v1-u1"
+    },
+    {
+      "title": "Bukti sebelum kesimpulan",
+      "description": "Baca temuan tanpa menambah klaim.",
+      "objective": "Membedakan informasi eksplisit, referent dan kesimpulan yang didukung.",
+      "competencyIds": ["READ-01", "READ-02", "LEX-01"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "What is the main purpose of the passage?",
+          "options": [
+            "To prove that weather never matters",
+            "To report observations from a garden study",
+            "To advertise a flower shop",
+            "To explain how butterflies are classified"
+          ],
+          "accepted": ["To report observations from a garden study"],
+          "explanation": "Teks menjelaskan prosedur dan hasil pengamatan, sekaligus batas kesimpulannya. Tidak ada iklan atau klasifikasi.",
+          "stimulusIds": ["itp-level-1-v1-garden"],
+          "id": "itp-level-1-v1-u1-l2-q1"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Why was counting at the same time each morning useful?",
+          "options": [
+            "It kept one part of the observation procedure consistent",
+            "It guaranteed that flowers caused the increase",
+            "It removed the need to record visits",
+            "It measured every weather condition"
+          ],
+          "accepted": [
+            "It kept one part of the observation procedure consistent"
+          ],
+          "explanation": "Waktu yang tetap menjaga satu bagian prosedur konsisten. Itu tidak membuktikan sebab tunggal atau mengukur cuaca.",
+          "stimulusIds": ["itp-level-1-v1-garden"],
+          "id": "itp-level-1-v1-u1-l2-q2"
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "Who does They refer to in the second sentence? Use no more than two words.",
+          "accepted": ["researchers", "the researchers"],
+          "explanation": "They merujuk pada researchers yang diperkenalkan pada kalimat pertama, bukan volunteers yang muncul kemudian.",
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 2
+          },
+          "stimulusIds": ["itp-level-1-v1-garden"],
+          "id": "itp-level-1-v1-u1-l2-q3"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "In this passage, unchanged most nearly means…",
+          "options": [
+            "counted twice",
+            "newly planted",
+            "not altered",
+            "closed to visitors"
+          ],
+          "accepted": ["not altered"],
+          "explanation": "Unchanged berarti tidak diubah. Bagian pembanding tidak diberi tambahan bunga seperti bagian lainnya.",
+          "stimulusIds": ["itp-level-1-v1-garden"],
+          "id": "itp-level-1-v1-u1-l2-q4"
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "What conditions were not measured? Use no more than two words.",
+          "accepted": ["weather", "weather conditions"],
+          "explanation": "Kalimat terakhir menyatakan bahwa weather conditions tidak diukur.",
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 2
+          },
+          "stimulusIds": ["itp-level-1-v1-garden"],
+          "id": "itp-level-1-v1-u1-l2-q5"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Which conclusion is supported?",
+          "options": [
+            "The flowers alone definitely caused the increase",
+            "Weather had no effect on butterfly visits",
+            "No butterflies visited the unchanged section",
+            "The observations do not prove one definite cause"
+          ],
+          "accepted": ["The observations do not prove one definite cause"],
+          "explanation": "Peneliti secara eksplisit menyebut hasil sebagai observasi, bukan bukti bahwa bunga sendiri menyebabkan kenaikan.",
+          "stimulusIds": ["itp-level-1-v1-garden"],
+          "id": "itp-level-1-v1-u1-l2-q6"
+        }
+      ],
+      "id": "itp-level-1-v1-u1-l2",
+      "unitId": "itp-level-1-v1-u1"
+    },
+    {
+      "id": "itp-level-1-v1-u2-l1",
+      "unitId": "itp-level-1-v1-u2",
+      "title": "Klausa tambahan bukan kalimat utama",
+      "description": "Jangan kehilangan verba utama di balik relative clause.",
+      "objective": "Membedakan klausa utama dan relative clause serta menjaga agreement head subject.",
+      "competencyIds": ["LEX-02", "LEX-03", "LEX-04"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "The scientist who studies coastal birds ___ the project.",
+          "options": ["lead", "leading", "leads", "to lead"],
+          "accepted": ["leads"],
+          "explanation": "Scientist adalah head subject singular untuk leads. Who studies coastal birds merupakan klausa yang menerangkan scientist.",
+          "id": "itp-level-1-v1-u2-l1-q1"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "The volunteers who collect the samples ___ at sunrise.",
+          "options": ["arrive", "arriving", "to arrive", "arrives"],
+          "accepted": ["arrive"],
+          "explanation": "Volunteers plural memakai arrive. Klausa who collect the samples tidak mengganti subject utama.",
+          "id": "itp-level-1-v1-u2-l1-q2"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih bentuk verba yang perlu diperbaiki",
+          "source": "The book that explains the experiments contain useful diagrams. Keep the subject and relative clause unchanged. Which main-verb form needs correction?",
+          "options": [
+            "The book",
+            "useful diagrams",
+            "that explains",
+            "contain"
+          ],
+          "accepted": ["contain"],
+          "explanation": "Head subject book singular membutuhkan contains. Explains sudah cocok di relative clause; eksperimen plural bukan subject verba utama.",
+          "id": "itp-level-1-v1-u2-l1-q3"
+        },
+        {
+          "kind": "text",
+          "prompt": "Salin kata yang diminta",
+          "source": "The engineer whose design won the award will speak tomorrow. Copy the one-word relative pronoun showing possession.",
+          "accepted": ["whose"],
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "explanation": "Whose menghubungkan engineer dengan design yang dimiliki atau dibuatnya. Will adalah auxiliary, bukan relative pronoun.",
+          "id": "itp-level-1-v1-u2-l1-q4"
+        },
+        {
+          "kind": "arrange",
+          "prompt": "Susun kalimat sesuai petunjuk",
+          "source": "Describe an accurate report written by Maya. Start with The report, put the relative clause immediately after report, and make Maya its subject.",
+          "accepted": ["The report that Maya wrote is accurate."],
+          "explanation": "That Maya wrote langsung menerangkan report. Report tetap head subject bagi is accurate; Maya menjadi subject dalam relative clause.",
+          "id": "itp-level-1-v1-u2-l1-q5",
+          "tokens": [
+            "that",
+            "The",
+            "Maya",
+            "accurate.",
+            "report",
+            "wrote",
+            "is"
+          ]
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "In 'The students who joined the workshop presented their projects', which version keeps the main clause and removes only the relative clause?",
+          "options": [
+            "The students presented their projects.",
+            "Who joined the workshop.",
+            "The students who joined.",
+            "The workshop presented their projects."
+          ],
+          "accepted": ["The students presented their projects."],
+          "explanation": "Who joined the workshop adalah relative clause. Setelah bagian itu dilepas, subject students dan verba utama presented tetap membentuk kalimat lengkap.",
+          "id": "itp-level-1-v1-u2-l1-q6"
+        }
+      ]
+    },
+    {
+      "id": "itp-level-1-v1-u2-l2",
+      "unitId": "itp-level-1-v1-u2",
+      "title": "Kalimat lengkap, pasangan tepat",
+      "description": "Sesuaikan connector dengan klausa atau frasa yang mengikutinya.",
+      "objective": "Membedakan konektor klausa, preposisi, serta hubungan sebab dan kontras.",
+      "competencyIds": ["LEX-03", "LEX-04", "READ-02"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "___ the road was flooded, the field team reached the site.",
+          "options": ["Although", "During", "In spite of", "Despite"],
+          "accepted": ["Although"],
+          "explanation": "The road was flooded adalah klausa dengan subject dan verb. Although dapat mengawali klausa kontras itu; pilihan preposisi tidak langsung diikuti bentuk ini.",
+          "id": "itp-level-1-v1-u2-l2-q1"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "The team completed the survey ___ the heavy rain.",
+          "options": ["because", "although", "despite", "even though"],
+          "accepted": ["despite"],
+          "explanation": "The heavy rain adalah noun phrase. Despite cocok sebelum frasa itu; although dan even though membutuhkan pola klausa pada konteks ini.",
+          "id": "itp-level-1-v1-u2-l2-q2"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Perbaiki penghubung, pertahankan dua klausa",
+          "source": "Despite the train was late, the delegates arrived before the talk. Keep both finite clauses unchanged. Which connector must be replaced?",
+          "options": ["Despite", "arrived", "before", "was"],
+          "accepted": ["Despite"],
+          "explanation": "Dengan dua klausa tetap, Despite diganti Although. Despite tidak langsung menerima the train was late pada pola ragam tulis standar ini.",
+          "id": "itp-level-1-v1-u2-l2-q3"
+        },
+        {
+          "kind": "text",
+          "prompt": "Salin kata yang diminta",
+          "source": "The workshop was cancelled because the tutor was ill. Copy the one-word connector introducing the reason.",
+          "accepted": ["because"],
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "explanation": "Because memperkenalkan alasan: the tutor was ill. Was adalah bagian verba, bukan penghubung alasan.",
+          "id": "itp-level-1-v1-u2-l2-q4"
+        },
+        {
+          "kind": "arrange",
+          "prompt": "Susun kalimat sesuai petunjuk",
+          "source": "Contrast a small room with everyone finding a seat. Start with Although; put the room in the first clause and everyone in the main clause. Use normal subject–verb order.",
+          "accepted": ["Although the room was small, everyone found a seat."],
+          "explanation": "Although mengawali klausa kontras dengan subject the room. Everyone found a seat menjadi klausa utama yang tetap lengkap.",
+          "id": "itp-level-1-v1-u2-l2-q5",
+          "tokens": [
+            "seat.",
+            "room",
+            "Although",
+            "found",
+            "a",
+            "was",
+            "small,",
+            "everyone",
+            "the"
+          ]
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Because the sensors failed, the measurements were repeated. Which part gives the reason rather than the result?",
+          "options": [
+            "The measurements.",
+            "The measurements were repeated.",
+            "The sensors were replaced.",
+            "The sensors failed."
+          ],
+          "accepted": ["The sensors failed."],
+          "explanation": "Klausa setelah because memberi alasan kegagalan sensor. Pengulangan pengukuran adalah akibat; penggantian sensor tidak dinyatakan.",
+          "id": "itp-level-1-v1-u2-l2-q6"
+        }
+      ]
+    },
+    {
+      "id": "itp-level-1-v1-u2-l3",
+      "unitId": "itp-level-1-v1-u2",
+      "title": "Pertanyaan di dalam kalimat",
+      "description": "Urutan pertanyaan langsung tidak dibawa mentah-mentah ke klausa tertanam.",
+      "objective": "Memilih statement word order di embedded questions dan membedakannya dari pertanyaan langsung.",
+      "competencyIds": ["LEX-03", "LEX-04", "WRITE-01"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "The coordinator asked where ___.",
+          "options": [
+            "did the equipment stored",
+            "the equipment was stored",
+            "stored was the equipment",
+            "was the equipment stored"
+          ],
+          "accepted": ["the equipment was stored"],
+          "explanation": "Setelah asked where, gunakan subject lalu verb: the equipment was stored. Ini bukan inversi pertanyaan langsung.",
+          "id": "itp-level-1-v1-u2-l3-q1"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "We need to know whether the tickets ___ still valid.",
+          "options": ["is", "being", "be", "are"],
+          "accepted": ["are"],
+          "explanation": "Tickets plural memerlukan are dalam klausa tertanam yang lengkap. Whether tidak mengubah agreement subject–verb.",
+          "id": "itp-level-1-v1-u2-l3-q2"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Please explain why did the alarm stop. Which revision removes question inversion inside the request?",
+          "options": [
+            "Please explain why did the alarm stopped.",
+            "Please explain why stopped the alarm.",
+            "Please explain why the alarm stopped.",
+            "Please explain why the alarm did stopped."
+          ],
+          "accepted": ["Please explain why the alarm stopped."],
+          "explanation": "Bagian why the alarm stopped memakai urutan pernyataan. Did dan bentuk lampau stopped tidak dipakai bersamaan pada pola ini.",
+          "id": "itp-level-1-v1-u2-l3-q3"
+        },
+        {
+          "kind": "text",
+          "prompt": "Salin kata yang diminta",
+          "source": "The manager asked whether the replacement parts had arrived. Copy the one word introducing the embedded yes/no question.",
+          "accepted": ["whether"],
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "explanation": "Whether memperkenalkan pertanyaan ya/tidak yang tertanam. Soal meminta menyalin kata aktual, bukan menggantinya dengan if.",
+          "id": "itp-level-1-v1-u2-l3-q4"
+        },
+        {
+          "kind": "arrange",
+          "prompt": "Susun kalimat sesuai petunjuk",
+          "source": "Make a polite request about the opening time. Start with Could and place when immediately after me.",
+          "accepted": ["Could you tell me when the gallery opens?"],
+          "explanation": "Could you tell me membentuk permintaan. Bagian tertanam memakai the gallery opens, bukan does the gallery open.",
+          "id": "itp-level-1-v1-u2-l3-q5",
+          "tokens": [
+            "you",
+            "me",
+            "gallery",
+            "tell",
+            "the",
+            "opens?",
+            "when",
+            "Could"
+          ]
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Which option is a direct where-question rather than a sentence containing an embedded where-clause?",
+          "options": [
+            "Tell me where the laboratory is.",
+            "She explained where the laboratory is.",
+            "I wonder where the laboratory is.",
+            "Where is the laboratory?"
+          ],
+          "accepted": ["Where is the laboratory?"],
+          "explanation": "Pertanyaan langsung memakai where is the laboratory. Pilihan lain menempatkan where-clause di dalam pernyataan atau permintaan.",
+          "id": "itp-level-1-v1-u2-l3-q6"
+        }
+      ]
+    },
+    {
+      "id": "itp-level-1-v1-u2-l4",
+      "unitId": "itp-level-1-v1-u2",
+      "title": "Kalimat rumit, pesan tetap jelas",
+      "description": "Gunakan struktur klausa untuk membaca passage baru.",
+      "objective": "Menemukan klausa utama, alasan, informasi yang belum diumumkan, dan prioritas dalam bacaan.",
+      "competencyIds": ["READ-01", "READ-02", "LEX-03", "EXAM-04"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Which version of the first sentence removes only the relative clause and keeps the main message?",
+          "options": [
+            "Which holds letters from several towns.",
+            "The archive has begun digitising its catalogue.",
+            "The letters from several towns.",
+            "Several towns have begun digitising their catalogues."
+          ],
+          "accepted": ["The archive has begun digitising its catalogue."],
+          "explanation": "Which holds letters from several towns menerangkan archive. Klausa utama menyatakan bahwa archive sudah mulai mendigitalkan katalog.",
+          "id": "itp-level-1-v1-u2-l4-q1",
+          "stimulusIds": ["itp-level-1-v1-archive-story"]
+        },
+        {
+          "kind": "evidence",
+          "prompt": "Temukan kalimat buktinya",
+          "source": "Which sentence contrasts locating online records with access to physical originals?",
+          "accepted": ["itp-level-1-v1-archive-story-s2"],
+          "explanation": "Although mengontraskan kemudahan menemukan record dengan syarat appointment untuk memeriksa dokumen asli.",
+          "id": "itp-level-1-v1-u2-l4-q2",
+          "stimulusIds": ["itp-level-1-v1-archive-story"],
+          "options": [
+            "itp-level-1-v1-archive-story-s1",
+            "itp-level-1-v1-archive-story-s2",
+            "itp-level-1-v1-archive-story-s3",
+            "itp-level-1-v1-archive-story-s4",
+            "itp-level-1-v1-archive-story-s5",
+            "itp-level-1-v1-archive-story-s6"
+          ]
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Why does a supervisor check every scan?",
+          "options": [
+            "Every original document must be replaced.",
+            "The complete catalogue has already been released.",
+            "Visitors are forbidden to inspect originals.",
+            "Some handwritten labels are difficult to read."
+          ],
+          "accepted": ["Some handwritten labels are difficult to read."],
+          "explanation": "Because secara eksplisit menghubungkan pemeriksaan scan dengan kesulitan membaca sebagian label tulisan tangan.",
+          "id": "itp-level-1-v1-u2-l4-q3",
+          "stimulusIds": ["itp-level-1-v1-archive-story"]
+        },
+        {
+          "kind": "text",
+          "prompt": "Salin kata yang diminta",
+          "source": "Documents whose ink has faded are photographed under controlled lighting. Copy the head subject of this sentence (one word).",
+          "accepted": ["Documents"],
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "explanation": "Documents adalah head subject untuk are photographed. Whose ink has faded hanya menerangkan dokumen mana.",
+          "id": "itp-level-1-v1-u2-l4-q4",
+          "stimulusIds": ["itp-level-1-v1-archive-story"]
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Which detail has not yet been announced?",
+          "options": [
+            "What kind of material the archive holds.",
+            "Whether visitors must request an appointment to inspect originals.",
+            "When the full catalogue will be released.",
+            "Why the supervisor checks scans."
+          ],
+          "accepted": ["When the full catalogue will be released."],
+          "explanation": "Kalimat kelima menyatakan waktu rilis katalog lengkap belum diumumkan. Tiga detail lain dijelaskan dalam passage.",
+          "id": "itp-level-1-v1-u2-l4-q5",
+          "stimulusIds": ["itp-level-1-v1-archive-story"]
+        },
+        {
+          "kind": "evidence",
+          "prompt": "Temukan kalimat buktinya",
+          "source": "Which sentence explicitly places description accuracy ahead of publication speed?",
+          "accepted": ["itp-level-1-v1-archive-story-s6"],
+          "explanation": "Rather than membedakan prioritas accurate descriptions dari menerbitkan seluruh record secepat mungkin.",
+          "id": "itp-level-1-v1-u2-l4-q6",
+          "stimulusIds": ["itp-level-1-v1-archive-story"],
+          "options": [
+            "itp-level-1-v1-archive-story-s1",
+            "itp-level-1-v1-archive-story-s2",
+            "itp-level-1-v1-archive-story-s3",
+            "itp-level-1-v1-archive-story-s4",
+            "itp-level-1-v1-archive-story-s5",
+            "itp-level-1-v1-archive-story-s6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "itp-level-1-v1-u3-l1",
+      "unitId": "itp-level-1-v1-u3",
+      "title": "Maksudnya tidak selalu langsung",
+      "description": "Kenali saran, syarat, tawaran waktu lain, dan batas implikasi.",
+      "objective": "Menentukan maksud yang didukung respons tanpa mengarang penyebab atau hasil.",
+      "competencyIds": ["LIST-01", "LIST-02", "LEX-04", "EXAM-04"],
+      "questions": [
+        {
+          "id": "itp-level-1-v1-u3-l1-q1",
+          "kind": "choice",
+          "prompt": "Dengarkan maksud pembicara",
+          "source": "What does the second speaker imply about the cafe?",
+          "options": [
+            "It should be visited after every other cafe.",
+            "It has already closed for the day.",
+            "It is not a good choice for focused study.",
+            "It is the only place where studying is allowed."
+          ],
+          "accepted": ["It is not a good choice for focused study."],
+          "explanation": "The last place I'd choose menyatakan pilihan yang tidak disukai untuk konsentrasi, bukan urutan kunjungan. Penyebab seperti harga atau suara bising tidak dijelaskan, jadi jangan menambahkannya.",
+          "audio": {
+            "assetId": "itp-level-1-v1-u3-l1-q1-audio"
+          }
+        },
+        {
+          "id": "itp-level-1-v1-u3-l1-q2",
+          "kind": "choice",
+          "prompt": "Dengarkan maksud pembicara",
+          "source": "What does the second speaker plan to do?",
+          "options": [
+            "Sell every book on the shelf.",
+            "Read some books already owned.",
+            "Buy a larger bookshelf immediately.",
+            "Stop attending the seminar."
+          ],
+          "accepted": ["Read some books already owned."],
+          "explanation": "Those merujuk pada buku yang belum dibuka di raknya. Ia memilih mulai membaca buku yang sudah ada; tidak mengatakan akan menjual buku atau keluar dari seminar.",
+          "audio": {
+            "assetId": "itp-level-1-v1-u3-l1-q2-audio"
+          }
+        },
+        {
+          "id": "itp-level-1-v1-u3-l1-q3",
+          "kind": "choice",
+          "prompt": "Dengarkan maksud pembicara",
+          "source": "What is the status of the topic?",
+          "options": [
+            "The professor has not decided yet.",
+            "The professor has approved it without changes.",
+            "The topic has been rejected permanently.",
+            "The students have completed the research."
+          ],
+          "accepted": ["The professor has not decided yet."],
+          "explanation": "Before making a decision menunjukkan keputusan belum dibuat. Permintaan pertanyaan riset lebih spesifik bukan persetujuan dan bukan penolakan permanen.",
+          "audio": {
+            "assetId": "itp-level-1-v1-u3-l1-q3-audio"
+          }
+        },
+        {
+          "id": "itp-level-1-v1-u3-l1-q4",
+          "kind": "choice",
+          "prompt": "Dengarkan maksud pembicara",
+          "source": "What does finishing the report tonight depend on?",
+          "options": [
+            "Cancelling all further measurements.",
+            "Getting a new topic next week.",
+            "Asking for an earlier deadline.",
+            "Receiving the final measurement."
+          ],
+          "accepted": ["Receiving the final measurement."],
+          "explanation": "Not unless menyatakan syarat yang diperlukan: pengukuran terakhir harus diterima. Kalimat ini tidak menjamin bahwa menerima data saja otomatis menyelesaikan laporan.",
+          "audio": {
+            "assetId": "itp-level-1-v1-u3-l1-q4-audio"
+          }
+        },
+        {
+          "id": "itp-level-1-v1-u3-l1-q5",
+          "kind": "choice",
+          "prompt": "Dengarkan maksud pembicara",
+          "source": "What does the second speaker offer to do?",
+          "options": [
+            "Present the slides instead of the first speaker.",
+            "Refuse to review the presentation at any time.",
+            "Review the presentation early tomorrow.",
+            "Leave the debate to review it this evening."
+          ],
+          "accepted": ["Review the presentation early tomorrow."],
+          "explanation": "Komitmen debat menghalangi bantuan malam ini, tetapi first thing tomorrow menawarkan waktu pengganti. Ini bukan penolakan untuk selamanya atau tawaran menjadi presenter.",
+          "audio": {
+            "assetId": "itp-level-1-v1-u3-l1-q5-audio"
+          }
+        },
+        {
+          "id": "itp-level-1-v1-u3-l1-q6",
+          "kind": "choice",
+          "prompt": "Dengarkan maksud pembicara",
+          "source": "What point does the second speaker make?",
+          "options": [
+            "The project work has already been cancelled.",
+            "The internship can be demanding despite its short hours.",
+            "The internship has no project deadlines.",
+            "The internship requires work every afternoon."
+          ],
+          "accepted": [
+            "The internship can be demanding despite its short hours."
+          ],
+          "explanation": "Anything but relaxed menolak anggapan bahwa deadline santai. Jumlah jam singkat tidak otomatis berarti tuntutan tugas ringan; jadwal sore tidak disebut.",
+          "audio": {
+            "assetId": "itp-level-1-v1-u3-l1-q6-audio"
+          }
+        }
+      ]
+    },
+    {
+      "id": "itp-level-1-v1-u3-l2",
+      "unitId": "itp-level-1-v1-u3",
+      "title": "Pisahkan pesan utama dan pengecualian",
+      "description": "Ikuti tujuan, pengecualian, larangan terbatas, dan informasi sementara.",
+      "objective": "Mengambil pesan utama dan detail relevan sambil menjaga syarat, waktu, dan status informasi.",
+      "competencyIds": ["LIST-01", "LIST-02", "LEX-04", "EXAM-04"],
+      "questions": [
+        {
+          "id": "itp-level-1-v1-u3-l2-q1",
+          "kind": "choice",
+          "prompt": "Dengarkan talk singkat",
+          "source": "What is the main purpose of the talk?",
+          "options": [
+            "To cancel an exercise because the word list is too long.",
+            "To explain how a class will compare two practice methods.",
+            "To announce that reading aloud has already won the comparison.",
+            "To give each group a different number of words."
+          ],
+          "accepted": [
+            "To explain how a class will compare two practice methods."
+          ],
+          "explanation": "Talk menjelaskan rancangan perbandingan dua cara latihan dengan daftar kata sama. Hasil belum diperoleh, jadi tidak boleh menyimpulkan salah satu cara sudah menang.",
+          "audio": {
+            "assetId": "itp-level-1-v1-u3-l2-q1-audio"
+          }
+        },
+        {
+          "id": "itp-level-1-v1-u3-l2-q2",
+          "kind": "choice",
+          "prompt": "Dengarkan talk singkat",
+          "source": "Who may submit a project proposal on Monday?",
+          "options": [
+            "Field-trip participants who register by Wednesday.",
+            "All students, whether or not they join the trip.",
+            "Students who first register for the trip on Friday.",
+            "Only students who do not take part in the trip."
+          ],
+          "accepted": ["Field-trip participants who register by Wednesday."],
+          "explanation": "Pengecualian Monday memerlukan dua hal: mengikuti field trip dan mendaftar paling lambat Wednesday. Mengetahui hanya salah satunya tidak cukup untuk mendapat pengecualian.",
+          "audio": {
+            "assetId": "itp-level-1-v1-u3-l2-q2-audio"
+          }
+        },
+        {
+          "id": "itp-level-1-v1-u3-l2-q3",
+          "kind": "choice",
+          "prompt": "Dengarkan talk singkat",
+          "source": "Which activity is restricted while the servicing is in progress?",
+          "options": [
+            "Entering the lab to write notes.",
+            "Working in the computer room next door.",
+            "Writing notes about an earlier experiment.",
+            "Using the microscopes."
+          ],
+          "accepted": ["Using the microscopes."],
+          "explanation": "Yang dibatasi adalah penggunaan instrumen sampai servis selesai. Masuk lab untuk menulis catatan tetap boleh, dan ruang komputer tidak terdampak.",
+          "audio": {
+            "assetId": "itp-level-1-v1-u3-l2-q3-audio"
+          }
+        },
+        {
+          "id": "itp-level-1-v1-u3-l2-q4",
+          "kind": "choice",
+          "prompt": "Dengarkan talk singkat",
+          "source": "What should a student first check when an article does not appear online?",
+          "options": [
+            "Whether the library has stopped buying journals.",
+            "The date of the next computer training session.",
+            "The year the article was published.",
+            "Whether all bound volumes have been destroyed."
+          ],
+          "accepted": ["The year the article was published."],
+          "explanation": "Pembicara meminta mengecek tahun terbit karena artikel lama tersimpan dalam jilid cetak. Tidak muncul online bukan bukti bahwa perpustakaan tidak memilikinya.",
+          "audio": {
+            "assetId": "itp-level-1-v1-u3-l2-q4-audio"
+          }
+        },
+        {
+          "id": "itp-level-1-v1-u3-l2-q5",
+          "kind": "choice",
+          "prompt": "Dengarkan talk singkat",
+          "source": "What determines whether the group will go to the hill?",
+          "options": [
+            "Whether the laboratory has been permanently closed.",
+            "The result of the morning safety check.",
+            "A decision already made the night before.",
+            "Whether any rain at all is forecast for next week."
+          ],
+          "accepted": ["The result of the morning safety check."],
+          "explanation": "Keputusan mengikuti pemeriksaan keamanan pada pagi hari. Hujan lebat yang membuat jalan tidak aman memicu alternatif lab; bukan setiap prediksi hujan dan bukan keputusan malam sebelumnya.",
+          "audio": {
+            "assetId": "itp-level-1-v1-u3-l2-q5-audio"
+          }
+        },
+        {
+          "id": "itp-level-1-v1-u3-l2-q6",
+          "kind": "choice",
+          "prompt": "Dengarkan talk singkat",
+          "source": "Why was the draft timetable shared?",
+          "options": [
+            "To collect feedback before the schedule is finalised.",
+            "To confirm that every room reservation is final.",
+            "To announce that all workshops have been cancelled.",
+            "To report that the workshops finished last month."
+          ],
+          "accepted": ["To collect feedback before the schedule is finalised."],
+          "explanation": "Draft dibagikan agar mahasiswa mengusulkan perubahan. Persetujuan ruangan masih ditunggu; timetable ini belum konfirmasi reservasi atau laporan kegiatan yang selesai.",
+          "audio": {
+            "assetId": "itp-level-1-v1-u3-l2-q6-audio"
+          }
+        }
+      ]
+    }
+  ]
+}

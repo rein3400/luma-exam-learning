@@ -1,0 +1,216 @@
+{
+  "courseId": "ibt-current-2026",
+  "revision": "v1",
+  "availability": "preview",
+  "coverageNote": "Pratinjau starter: daily-life Reading dan latihan sentence building. Audio, email/essay panjang dan Speaking belum tersedia; tidak ada skor resmi.",
+  "provenance": "Original Luma authoring; self-checked preview, not official items or independently calibrated course.",
+  "stimuli": [
+    {
+      "id": "ibt-current-2026-v1-cards",
+      "title": "Student services: card collection",
+      "body": "Regular student-card collection is available at the North Desk from Monday to Thursday only, 10 a.m.–2 p.m. Bring a photo ID. Requests for a different collection time must be sent by email before Thursday noon."
+    }
+  ],
+  "units": [
+    {
+      "id": "ibt-current-2026-v1-u1",
+      "title": "Misi di kampus",
+      "subtitle": "Baca ketentuan, lalu susun respons yang masuk akal.",
+      "guide": "Baca semua syarat sebelum memilih rencana. Hari, jam dan dokumen sama-sama penting. Untuk membangun kalimat, cocokkan struktur dengan tujuan: bertanya, meminta, atau menjelaskan. Ini latihan belajar, bukan replika ujian atau prediksi skor.",
+      "color": "blue"
+    }
+  ],
+  "lessons": [
+    {
+      "title": "Ambil kartu mahasiswa",
+      "description": "Gabungkan beberapa syarat sebuah notice.",
+      "objective": "Memilih tindakan yang memenuhi seluruh ketentuan dan membedakan informasi yang belum disebut.",
+      "competencyIds": ["READ-01", "READ-02", "EXAM-01"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Which regular collection plan follows every instruction?",
+          "options": [
+            "Friday at 11 a.m. without ID",
+            "Thursday at 10:30 a.m. with photo ID",
+            "Monday at 3 p.m. with photo ID",
+            "Saturday at noon with photo ID"
+          ],
+          "accepted": ["Thursday at 10:30 a.m. with photo ID"],
+          "explanation": "Kamis termasuk hari layanan, 10.30 berada dalam jam layanan, dan photo ID memenuhi syarat dokumen.",
+          "stimulusIds": ["ibt-current-2026-v1-cards"],
+          "id": "ibt-current-2026-v1-u1-l1-q1"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "What is the stated deadline for requesting a different collection time?",
+          "options": [
+            "Friday afternoon",
+            "Thursday at 2 p.m.",
+            "Before Thursday noon",
+            "After the collection week"
+          ],
+          "accepted": ["Before Thursday noon"],
+          "explanation": "Teks menyebut before Thursday noon, bukan akhir jam layanan pukul 2.",
+          "stimulusIds": ["ibt-current-2026-v1-cards"],
+          "id": "ibt-current-2026-v1-u1-l1-q2"
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "Where are cards collected? Use no more than two words.",
+          "accepted": ["north desk"],
+          "explanation": "North Desk adalah lokasi pengambilan yang disebutkan secara eksplisit.",
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 2
+          },
+          "stimulusIds": ["ibt-current-2026-v1-cards"],
+          "id": "ibt-current-2026-v1-u1-l1-q3"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "What must a student bring?",
+          "options": [
+            "A printed timetable",
+            "A payment receipt",
+            "A library book",
+            "A photo ID"
+          ],
+          "accepted": ["A photo ID"],
+          "explanation": "Instruksinya Bring a photo ID. Dokumen lain tidak disebut sebagai persyaratan.",
+          "stimulusIds": ["ibt-current-2026-v1-cards"],
+          "id": "ibt-current-2026-v1-u1-l1-q4"
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "How should a different collection time be requested? Use one word.",
+          "accepted": ["email"],
+          "explanation": "Permintaan perubahan waktu harus dikirim melalui email, sesuai kalimat terakhir.",
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "stimulusIds": ["ibt-current-2026-v1-cards"],
+          "id": "ibt-current-2026-v1-u1-l1-q5"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Can a friend collect a card for its owner?",
+          "options": [
+            "Yes, without any identification",
+            "No, friends are always prohibited",
+            "The notice does not say",
+            "Only on Fridays"
+          ],
+          "accepted": ["The notice does not say"],
+          "explanation": "Notice tidak menjelaskan pengambilan oleh orang lain. Tidak disebut bukan berarti diizinkan atau dilarang.",
+          "stimulusIds": ["ibt-current-2026-v1-cards"],
+          "id": "ibt-current-2026-v1-u1-l1-q6"
+        }
+      ],
+      "id": "ibt-current-2026-v1-u1-l1",
+      "unitId": "ibt-current-2026-v1-u1"
+    },
+    {
+      "title": "Respons yang tepat konteks",
+      "description": "Rangkai kalimat dan pertanyaan yang berguna.",
+      "objective": "Menyusun respons gramatikal dengan tujuan komunikasi yang jelas.",
+      "competencyIds": ["WRITE-01", "LEX-03", "LEX-04"],
+      "questions": [
+        {
+          "kind": "arrange",
+          "prompt": "Susun respons yang tepat",
+          "source": "Where can I collect my card? Reply beginning with You.",
+          "tokens": [
+            "can",
+            "collect",
+            "it",
+            "at",
+            "the",
+            "North",
+            "Desk.",
+            "You"
+          ],
+          "accepted": ["You can collect it at the North Desk."],
+          "explanation": "Jawaban memakai You can + verb dasar collect, lalu lokasi. It menggantikan my card dari pertanyaan.",
+          "id": "ibt-current-2026-v1-u1-l2-q1"
+        },
+        {
+          "kind": "arrange",
+          "prompt": "Susun respons yang tepat",
+          "source": "How should I request another time? Reply beginning with You.",
+          "tokens": ["should", "email", "the", "student", "office.", "You"],
+          "accepted": ["You should email the student office."],
+          "explanation": "Setelah should, gunakan verb dasar email. The student office adalah pihak yang menerima pesan.",
+          "id": "ibt-current-2026-v1-u1-l2-q2"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Which question uses the correct embedded word order?",
+          "options": [
+            "Could you tell me when does the desk open?",
+            "Could you tell me when the desk opens?",
+            "Could you tell me when opens the desk?",
+            "Could you tell me when the desk opening?"
+          ],
+          "accepted": ["Could you tell me when the desk opens?"],
+          "explanation": "Di dalam could you tell me ..., klausa when memakai urutan subject lalu verb: the desk opens.",
+          "id": "ibt-current-2026-v1-u1-l2-q3"
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "Complete with one word: I am writing ___ request a different collection time.",
+          "accepted": ["to"],
+          "explanation": "To request menjelaskan tujuan menulis. Bentuk ini memakai to diikuti verb dasar request.",
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "id": "ibt-current-2026-v1-u1-l2-q4"
+        },
+        {
+          "kind": "arrange",
+          "prompt": "Susun respons yang tepat",
+          "source": "Why are you unavailable? Start with I.",
+          "tokens": [
+            "have",
+            "a",
+            "class",
+            "during",
+            "the",
+            "collection",
+            "hours.",
+            "I"
+          ],
+          "accepted": ["I have a class during the collection hours."],
+          "explanation": "Have a class menjelaskan benturan jadwal. During the collection hours menunjukkan kapan benturan itu terjadi.",
+          "id": "ibt-current-2026-v1-u1-l2-q5"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Which sentence asks whether another person may collect your card?",
+          "options": [
+            "I collected my card yesterday.",
+            "The collection desk is on campus.",
+            "My friend likes visiting the office.",
+            "May a friend collect my card on my behalf?"
+          ],
+          "accepted": ["May a friend collect my card on my behalf?"],
+          "explanation": "May a friend ...? meminta izin. On my behalf menjelaskan bahwa teman itu mewakili pemilik kartu.",
+          "id": "ibt-current-2026-v1-u1-l2-q6"
+        }
+      ],
+      "id": "ibt-current-2026-v1-u1-l2",
+      "unitId": "ibt-current-2026-v1-u1"
+    }
+  ]
+}

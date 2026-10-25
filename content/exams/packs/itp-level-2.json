@@ -1,0 +1,776 @@
+{
+  "courseId": "itp-level-2",
+  "revision": "v1",
+  "availability": "preview",
+  "coverageNote": "Pratinjau Level 2: kalimat dasar, Reading, dan Listening awal untuk makna kalimat serta percakapan singkat. Audio sintetis dapat diputar ulang; belum section lengkap, Speaking digital, atau skor resmi.",
+  "provenance": "Original Luma authoring; self-checked preview, not official items or independently calibrated course.",
+  "stimuli": [
+    {
+      "id": "itp-level-2-v1-club",
+      "title": "Notice: Book Circle",
+      "body": "Join the Book Circle this Saturday at 10:30 a.m. in Library Room 2. All students are welcome. Bring one book to discuss; you may borrow a library book if you do not have one. Admission is free. To reserve a seat, email Mira by Friday at 5 p.m."
+    },
+    {
+      "id": "itp-level-2-v1-garden-story",
+      "title": "Original practice story: Nina at the garden",
+      "body": "Nina helps at the community garden every Saturday. Last week, she planted beans with three friends. They finished before lunch and put the tools in the shed. Rain started in the afternoon, so they did not water the new plants. Next Saturday, the group will check the plants and remove weeds. Nina wrote the plan yesterday; the planned garden visit is still in the future.",
+      "sentences": [
+        {
+          "id": "itp-level-2-v1-garden-story-s1",
+          "text": "Nina helps at the community garden every Saturday."
+        },
+        {
+          "id": "itp-level-2-v1-garden-story-s2",
+          "text": "Last week, she planted beans with three friends."
+        },
+        {
+          "id": "itp-level-2-v1-garden-story-s3",
+          "text": "They finished before lunch and put the tools in the shed."
+        },
+        {
+          "id": "itp-level-2-v1-garden-story-s4",
+          "text": "Rain started in the afternoon, so they did not water the new plants."
+        },
+        {
+          "id": "itp-level-2-v1-garden-story-s5",
+          "text": "Next Saturday, the group will check the plants and remove weeds."
+        },
+        {
+          "id": "itp-level-2-v1-garden-story-s6",
+          "text": "Nina wrote the plan yesterday; the planned garden visit is still in the future."
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "itp-level-2-v1-u1",
+      "title": "Mulai dari yang jelas",
+      "subtitle": "Kalimat sederhana, informasi yang bisa ditemukan.",
+      "guide": "Temukan siapa atau apa yang melakukan tindakan. Subject tunggal seperti Lina memakai is; dua nama yang digabung and memakai are. Dalam notice, cari tujuan, waktu, tempat dan tindakan yang diminta.",
+      "color": "green"
+    },
+    {
+      "id": "itp-level-2-v1-u2",
+      "title": "Dari rutinitas ke cerita",
+      "subtitle": "Kenali kebiasaan, kejadian selesai, dan rencana yang belum terjadi.",
+      "guide": "Contoh: Rina works setiap hari, tetapi Rina does not work memakai bentuk dasar setelah does. Untuk masa lampau, bandingkan They visited dengan They did not visit: did sudah membawa penanda lampau. Setelah will atau can, pakai bentuk dasar; can menyatakan kemampuan atau izin, bukan selalu masa depan. Going to juga dapat menyatakan rencana. Perhatikan every, yesterday, dan tomorrow, lalu terapkan ke cerita. Susun kata dan pilihan bukti di sini adalah latihan belajar, bukan replika section ujian atau prediksi skor.",
+      "color": "green"
+    },
+    {
+      "id": "itp-level-2-v1-u3",
+      "title": "Dari kalimat ke percakapan",
+      "subtitle": "Dengar makna utuh, lalu ikuti detail yang berubah.",
+      "guide": "Mulai dari makna, bukan kata yang terdengar sama. Jika seseorang berkata The shop closes at five, pesan utamanya adalah batas waktu buka, bukan waktu toko mulai buka. Perhatikan not, already, yet, except, until dan perbandingan less: satu kata dapat mengubah pilihan. Dalam dialog, bedakan dugaan pembicara pertama dari jawaban terakhir. Catat siapa, kapan, di mana, alasan atau tindakan yang benar-benar ditanyakan. Putar ulang untuk belajar dan baca transkrip setelah menjawab. Ini fondasi Listening Level 2, bukan section resmi lengkap atau estimasi skor.",
+      "color": "green"
+    }
+  ],
+  "lessons": [
+    {
+      "title": "Siapa melakukan apa?",
+      "description": "Kenali subject dan verb dasar.",
+      "objective": "Membentuk kalimat sederhana dengan subject dan agreement yang benar.",
+      "competencyIds": ["LEX-02", "LEX-03"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Lina ___ a student.",
+          "options": ["are", "is", "am", "be"],
+          "accepted": ["is"],
+          "explanation": "Lina adalah satu orang. Untuk subject orang ketiga singular, kalimat ini memakai is.",
+          "id": "itp-level-2-v1-u1-l1-q1"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Lina and Bayu ___ classmates.",
+          "options": ["is", "am", "are", "be"],
+          "accepted": ["are"],
+          "explanation": "Dua orang digabung dengan and, sehingga subject plural dan memakai are.",
+          "id": "itp-level-2-v1-u1-l1-q2"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "The class ___ at nine every morning.",
+          "options": ["start", "starting", "starts", "to start"],
+          "accepted": ["starts"],
+          "explanation": "Class adalah subject singular. Kebiasaan every morning dinyatakan dengan starts.",
+          "id": "itp-level-2-v1-u1-l1-q3"
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "She carries two books. Copy the word that identifies the person doing the action.",
+          "accepted": ["she"],
+          "explanation": "She menunjukkan pelaku. Carries adalah tindakannya, sedangkan two books adalah benda yang dibawa.",
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "id": "itp-level-2-v1-u1-l1-q4"
+        },
+        {
+          "kind": "arrange",
+          "prompt": "Susun respons yang tepat",
+          "source": "Where does your friend study? Start with My.",
+          "tokens": ["friend", "studies", "in", "the", "library.", "My"],
+          "accepted": ["My friend studies in the library."],
+          "explanation": "My friend adalah subject singular, sehingga verb-nya studies. In the library menerangkan tempat.",
+          "id": "itp-level-2-v1-u1-l1-q5"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "There ___ three chairs in the room.",
+          "options": ["is", "being", "be", "are"],
+          "accepted": ["are"],
+          "explanation": "Three chairs menunjukkan lebih dari satu kursi. Gunakan there are untuk bentuk plural.",
+          "id": "itp-level-2-v1-u1-l1-q6"
+        }
+      ],
+      "id": "itp-level-2-v1-u1-l1",
+      "unitId": "itp-level-2-v1-u1"
+    },
+    {
+      "title": "Undangan klub buku",
+      "description": "Temukan detail sebuah kegiatan.",
+      "objective": "Mengambil informasi praktis dan memilih tindakan yang sesuai notice.",
+      "competencyIds": ["READ-01", "LEX-01"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Why was this notice written?",
+          "options": [
+            "To invite students to a book meeting",
+            "To announce that the library will close",
+            "To sell library furniture",
+            "To ask students to return every book"
+          ],
+          "accepted": ["To invite students to a book meeting"],
+          "explanation": "Notice mengundang mahasiswa mengikuti pertemuan buku dan menjelaskan cara hadir.",
+          "stimulusIds": ["itp-level-2-v1-club"],
+          "id": "itp-level-2-v1-u1-l2-q1"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "When is the meeting?",
+          "options": [
+            "Friday at 5 p.m.",
+            "Sunday at noon",
+            "Saturday at 10:30 a.m.",
+            "Monday at 9 a.m."
+          ],
+          "accepted": ["Saturday at 10:30 a.m."],
+          "explanation": "Jadwal pertemuan adalah Saturday at 10:30 a.m.; Friday at 5 p.m. adalah tenggat reservasi.",
+          "stimulusIds": ["itp-level-2-v1-club"],
+          "id": "itp-level-2-v1-u1-l2-q2"
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "Which room will the group use? Use no more than two words.",
+          "accepted": ["room 2", "2"],
+          "explanation": "Lokasinya adalah Room 2 di perpustakaan. Nomor ruangan dinyatakan langsung dalam notice.",
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 2
+          },
+          "stimulusIds": ["itp-level-2-v1-club"],
+          "id": "itp-level-2-v1-u1-l2-q3"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "What should a participant bring?",
+          "options": [
+            "A payment receipt",
+            "One book to discuss",
+            "A packed lunch for everyone",
+            "A new membership card"
+          ],
+          "accepted": ["One book to discuss"],
+          "explanation": "Peserta diminta membawa satu buku untuk dibahas. Tidak ada instruksi membawa makanan atau bukti pembayaran.",
+          "stimulusIds": ["itp-level-2-v1-club"],
+          "id": "itp-level-2-v1-u1-l2-q4"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "How can a student reserve a seat?",
+          "options": [
+            "Visit after the meeting",
+            "Pay an admission fee",
+            "Call the bookshop on Saturday",
+            "Email Mira by Friday at 5 p.m."
+          ],
+          "accepted": ["Email Mira by Friday at 5 p.m."],
+          "explanation": "Cara reservasi adalah mengirim email kepada Mira sebelum tenggat yang ditulis.",
+          "stimulusIds": ["itp-level-2-v1-club"],
+          "id": "itp-level-2-v1-u1-l2-q5"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Which statement is supported by the notice?",
+          "options": [
+            "Only existing club members may attend",
+            "Lunch is included in the meeting",
+            "A student without a book may borrow one",
+            "Every participant receives a free book"
+          ],
+          "accepted": ["A student without a book may borrow one"],
+          "explanation": "Notice memperbolehkan peserta meminjam buku perpustakaan bila tidak memiliki buku untuk dibawa.",
+          "stimulusIds": ["itp-level-2-v1-club"],
+          "id": "itp-level-2-v1-u1-l2-q6"
+        }
+      ],
+      "id": "itp-level-2-v1-u1-l2",
+      "unitId": "itp-level-2-v1-u1"
+    },
+    {
+      "id": "itp-level-2-v1-u2-l1",
+      "unitId": "itp-level-2-v1-u2",
+      "title": "Kebiasaan dan bentuk dasar",
+      "description": "Bentuk dasar kembali setelah does.",
+      "objective": "Membedakan kebiasaan singular, negasi, dan pertanyaan dengan do-support.",
+      "competencyIds": ["LEX-02", "LEX-03"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Every weekday, Rina ___ to class by bus.",
+          "options": ["to go", "go", "goes", "going"],
+          "accepted": ["goes"],
+          "explanation": "Rina adalah subject singular. Untuk kebiasaan positif, gunakan goes; every weekday memberi konteks rutinitas.",
+          "id": "itp-level-2-v1-u2-l1-q1"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Rina does not ___ on Sundays.",
+          "options": ["work", "works", "working", "worked"],
+          "accepted": ["work"],
+          "explanation": "Does sudah membawa bentuk orang ketiga singular. Verb sesudah does not kembali ke bentuk dasar work.",
+          "id": "itp-level-2-v1-u2-l1-q2"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Which question correctly asks about a regular habit?",
+          "options": [
+            "Does Rina walking to school?",
+            "Does Rina walks to school?",
+            "Do Rina walk to school?",
+            "Does Rina walk to school?"
+          ],
+          "accepted": ["Does Rina walk to school?"],
+          "explanation": "Pertanyaan singular memakai does + subject + verb dasar walk. Jangan menambahkan -s lagi setelah does.",
+          "id": "itp-level-2-v1-u2-l1-q3"
+        },
+        {
+          "kind": "text",
+          "prompt": "Salin kata yang diminta",
+          "source": "Rina does not work on Sundays. Copy the one-word auxiliary immediately before not.",
+          "accepted": ["does"],
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "explanation": "Does adalah kata bantu tepat sebelum not. Work adalah verb utama yang tetap berbentuk dasar.",
+          "id": "itp-level-2-v1-u2-l1-q4"
+        },
+        {
+          "kind": "arrange",
+          "prompt": "Susun kalimat sesuai petunjuk",
+          "source": "Say what Rina does every morning. Start with Rina and put the time phrase last.",
+          "accepted": ["Rina checks her timetable every morning."],
+          "explanation": "Rina checks memakai verb singular. Her timetable adalah objek, sedangkan every morning menyatakan rutinitas di akhir sesuai instruksi.",
+          "id": "itp-level-2-v1-u2-l1-q5",
+          "tokens": ["checks", "timetable", "her", "every", "Rina", "morning."]
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih bentuk verba yang perlu diperbaiki",
+          "source": "Rina don't carry a laptop to class. Keep Rina as the subject. Which verb form needs correction?",
+          "options": ["Rina", "don't", "to class", "a laptop"],
+          "accepted": ["don't"],
+          "explanation": "Rina singular membutuhkan doesn't, bukan don't. Sesudah doesn't, carry tetap bentuk dasar.",
+          "id": "itp-level-2-v1-u2-l1-q6"
+        }
+      ]
+    },
+    {
+      "id": "itp-level-2-v1-u2-l2",
+      "unitId": "itp-level-2-v1-u2",
+      "title": "Kemarin berarti sudah terjadi",
+      "description": "Bedakan verb lampau dari bentuk setelah did.",
+      "objective": "Menggunakan penanda lampau dan bentuk dasar pada negasi serta pertanyaan lampau.",
+      "competencyIds": ["LEX-02", "LEX-03", "LEX-04"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Yesterday, the group ___ the local museum.",
+          "options": ["visited", "to visit", "visits", "visiting"],
+          "accepted": ["visited"],
+          "explanation": "Yesterday menempatkan kunjungan pada masa lampau. Kalimat positif ini membutuhkan verb finite visited.",
+          "id": "itp-level-2-v1-u2-l2-q1"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Sari did not ___ the last bus.",
+          "options": ["missed", "miss", "missing", "misses"],
+          "accepted": ["miss"],
+          "explanation": "Did sudah menandai masa lampau. Setelah did not, gunakan miss, bukan bentuk lampau missed.",
+          "id": "itp-level-2-v1-u2-l2-q2"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Which question correctly asks about the completed bus journey yesterday?",
+          "options": [
+            "Did the bus arriving on time yesterday?",
+            "Did the bus arrive on time yesterday?",
+            "Does the bus arrived on time yesterday?",
+            "Did the bus arrived on time yesterday?"
+          ],
+          "accepted": ["Did the bus arrive on time yesterday?"],
+          "explanation": "Pertanyaan lampau memakai did + subject + bentuk dasar arrive. Penanda lampau tidak diulang pada arrive.",
+          "id": "itp-level-2-v1-u2-l2-q3"
+        },
+        {
+          "kind": "text",
+          "prompt": "Salin kata yang diminta",
+          "source": "We walked to the station yesterday. Copy the one-word time expression that places the event in the past.",
+          "accepted": ["yesterday"],
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "explanation": "Yesterday adalah penanda waktu lampau. Walked adalah verb lampau, tetapi soal meminta kata penunjuk waktu.",
+          "id": "itp-level-2-v1-u2-l2-q4"
+        },
+        {
+          "kind": "arrange",
+          "prompt": "Susun kalimat sesuai petunjuk",
+          "source": "State the completed visit. Start with We and put yesterday last.",
+          "accepted": ["We visited the museum yesterday."],
+          "explanation": "Visited menyatakan kejadian selesai. Susunan normalnya subject, verb, objek, lalu penanda waktu sesuai instruksi.",
+          "id": "itp-level-2-v1-u2-l2-q5",
+          "tokens": ["museum", "the", "We", "yesterday.", "visited"]
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih bentuk verba yang perlu diperbaiki",
+          "source": "The guide did not showed the old maps. Keep did not. Which word needs correction?",
+          "options": ["maps", "old", "showed", "guide"],
+          "accepted": ["showed"],
+          "explanation": "Setelah did not, showed harus menjadi show. Did sudah membawa penanda lampau.",
+          "id": "itp-level-2-v1-u2-l2-q6"
+        }
+      ]
+    },
+    {
+      "id": "itp-level-2-v1-u2-l3",
+      "unitId": "itp-level-2-v1-u2",
+      "title": "Rencana belum kejadian",
+      "description": "Bentuk dasar mengikuti will, can, dan going to.",
+      "objective": "Mengenali rencana masa depan serta pola auxiliary diikuti verb dasar.",
+      "competencyIds": ["LEX-02", "LEX-03", "LEX-04"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Tomorrow, the club will ___ a new project.",
+          "options": ["start", "starts", "started", "starting"],
+          "accepted": ["start"],
+          "explanation": "Sesudah will gunakan bentuk dasar start. Tomorrow menegaskan bahwa ini rencana untuk waktu mendatang.",
+          "id": "itp-level-2-v1-u2-l3-q1"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Adi is going to ___ a camera for the trip.",
+          "options": ["brings", "bringing", "brought", "bring"],
+          "accepted": ["bring"],
+          "explanation": "Pola is going to diikuti verb dasar bring untuk menyatakan rencana, bukan brings atau brought.",
+          "id": "itp-level-2-v1-u2-l3-q2"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Which sentence explicitly describes a plan for tomorrow?",
+          "options": [
+            "We are going to practice tomorrow.",
+            "We practiced yesterday.",
+            "We have finished the practice.",
+            "We practice every Monday."
+          ],
+          "accepted": ["We are going to practice tomorrow."],
+          "explanation": "Going to bersama tomorrow menyatakan rencana khusus. Yesterday menunjukkan lampau; every Monday menggambarkan kebiasaan.",
+          "id": "itp-level-2-v1-u2-l3-q3"
+        },
+        {
+          "kind": "text",
+          "prompt": "Salin kata yang diminta",
+          "source": "Our class will meet online tomorrow. Copy the one-word auxiliary immediately before meet.",
+          "accepted": ["will"],
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "explanation": "Will berada tepat sebelum meet. Tomorrow adalah penanda waktu, bukan auxiliary yang diminta.",
+          "id": "itp-level-2-v1-u2-l3-q4"
+        },
+        {
+          "kind": "arrange",
+          "prompt": "Susun kalimat sesuai petunjuk",
+          "source": "Ask about the later meeting. Start with Will, put online immediately after meet, and put tomorrow last.",
+          "accepted": ["Will the team meet online tomorrow?"],
+          "explanation": "Will mendahului subject dalam pertanyaan langsung. Meet tetap bentuk dasar; posisi online dan tomorrow mengikuti instruksi.",
+          "id": "itp-level-2-v1-u2-l3-q5",
+          "tokens": ["the", "online", "team", "meet", "tomorrow?", "Will"]
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih bentuk verba yang perlu diperbaiki",
+          "source": "The coach can explains the plan. Keep can. Which word needs correction?",
+          "options": ["the", "plan", "coach", "explains"],
+          "accepted": ["explains"],
+          "explanation": "Can diikuti bentuk dasar explain, bukan explains. Polanya sama-sama memakai verb dasar, tetapi can tidak selalu bermakna masa depan.",
+          "id": "itp-level-2-v1-u2-l3-q6"
+        }
+      ]
+    },
+    {
+      "id": "itp-level-2-v1-u2-l4",
+      "unitId": "itp-level-2-v1-u2",
+      "title": "Waktu membuat cerita masuk akal",
+      "description": "Pisahkan rutinitas, kejadian lampau, dan rencana dalam bacaan.",
+      "objective": "Menerapkan penanda waktu ke cerita baru dan mengambil bukti tindakan serta sebab.",
+      "competencyIds": ["READ-01", "READ-02", "LEX-04", "EXAM-04"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Which activity is described as a routine?",
+          "options": [
+            "Rain starting in the afternoon",
+            "Planting beans last week",
+            "Helping at the garden on Saturdays",
+            "Checking the plants next Saturday"
+          ],
+          "accepted": ["Helping at the garden on Saturdays"],
+          "explanation": "Every Saturday menandai rutinitas Nina. Last week menunjukkan kejadian lampau, sedangkan next Saturday adalah rencana.",
+          "id": "itp-level-2-v1-u2-l4-q1",
+          "stimulusIds": ["itp-level-2-v1-garden-story"]
+        },
+        {
+          "kind": "evidence",
+          "prompt": "Temukan kalimat buktinya",
+          "source": "Which sentence explicitly says what was planted last week?",
+          "accepted": ["itp-level-2-v1-garden-story-s2"],
+          "explanation": "Kalimat Last week menyebut planted beans. Kalimat selesai bekerja tidak menyebut sendiri apa yang ditanam.",
+          "id": "itp-level-2-v1-u2-l4-q2",
+          "stimulusIds": ["itp-level-2-v1-garden-story"],
+          "options": [
+            "itp-level-2-v1-garden-story-s1",
+            "itp-level-2-v1-garden-story-s2",
+            "itp-level-2-v1-garden-story-s3",
+            "itp-level-2-v1-garden-story-s4",
+            "itp-level-2-v1-garden-story-s5",
+            "itp-level-2-v1-garden-story-s6"
+          ]
+        },
+        {
+          "kind": "text",
+          "prompt": "Salin kata yang diminta",
+          "source": "Where were the tools put? Copy one word from the passage, without an article.",
+          "accepted": ["shed"],
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "explanation": "Alat disimpan in the shed. Instruksi meminta satu kata tanpa artikel, sehingga salin shed.",
+          "id": "itp-level-2-v1-u2-l4-q3",
+          "stimulusIds": ["itp-level-2-v1-garden-story"]
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "What reason does the passage give for not watering the new plants?",
+          "options": [
+            "The tools had been lost",
+            "Rain had started",
+            "No plants had been planted",
+            "The garden had closed permanently"
+          ],
+          "accepted": ["Rain had started"],
+          "explanation": "So menghubungkan hujan dengan keputusan tidak menyiram. Kehilangan alat atau penutupan permanen tidak disebut sebagai alasan.",
+          "id": "itp-level-2-v1-u2-l4-q4",
+          "stimulusIds": ["itp-level-2-v1-garden-story"]
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Which action belongs to the next planned visit rather than the completed visit?",
+          "options": [
+            "Planting the beans last week",
+            "Putting the tools in the shed",
+            "Writing the plan yesterday",
+            "Checking the plants and removing weeds"
+          ],
+          "accepted": ["Checking the plants and removing weeds"],
+          "explanation": "Will check dan remove berada dalam rencana Next Saturday. Menulis rencana sudah terjadi, tetapi bukan berarti kunjungan telah dilakukan.",
+          "id": "itp-level-2-v1-u2-l4-q5",
+          "stimulusIds": ["itp-level-2-v1-garden-story"]
+        },
+        {
+          "kind": "evidence",
+          "prompt": "Temukan kalimat buktinya",
+          "source": "Which sentence explicitly contrasts a completed plan with a garden visit still in the future?",
+          "accepted": ["itp-level-2-v1-garden-story-s6"],
+          "explanation": "Wrote the plan yesterday sudah terjadi. The planned garden visit is still in the future menunjukkan tindakan yang belum dilaksanakan.",
+          "id": "itp-level-2-v1-u2-l4-q6",
+          "stimulusIds": ["itp-level-2-v1-garden-story"],
+          "options": [
+            "itp-level-2-v1-garden-story-s1",
+            "itp-level-2-v1-garden-story-s2",
+            "itp-level-2-v1-garden-story-s3",
+            "itp-level-2-v1-garden-story-s4",
+            "itp-level-2-v1-garden-story-s5",
+            "itp-level-2-v1-garden-story-s6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "itp-level-2-v1-u3-l1",
+      "unitId": "itp-level-2-v1-u3",
+      "title": "Tangkap makna kalimat pendek",
+      "description": "Temukan parafrasa tanpa membalik waktu atau maksud.",
+      "objective": "Memilih makna setara untuk kalimat lisan tentang pengecualian, keadaan selesai, instruksi, perbandingan dan izin.",
+      "competencyIds": ["LIST-01", "LEX-02", "EXAM-01"],
+      "questions": [
+        {
+          "id": "itp-level-2-v1-u3-l1-q1",
+          "kind": "choice",
+          "prompt": "Dengarkan maknanya",
+          "source": "Which sentence has the closest meaning?",
+          "options": [
+            "The computer room is open every day without exception.",
+            "The computer room is closed for the whole week.",
+            "The computer room is closed on Wednesday.",
+            "The computer room opens only on Wednesday."
+          ],
+          "accepted": ["The computer room is closed on Wednesday."],
+          "explanation": "Except mengecualikan Wednesday dari hari kerja yang buka. Tidak ada informasi bahwa ruang hanya buka Rabu atau tutup sepanjang minggu.",
+          "audio": {
+            "assetId": "itp-level-2-v1-u3-l1-q1-audio"
+          }
+        },
+        {
+          "id": "itp-level-2-v1-u3-l1-q2",
+          "kind": "choice",
+          "prompt": "Dengarkan maknanya",
+          "source": "Which sentence has the closest meaning?",
+          "options": [
+            "The speaker has decided never to read the reply.",
+            "The speaker sent a message and is still waiting for an answer.",
+            "The speaker has not sent any message.",
+            "The speaker received a reply before sending the message."
+          ],
+          "accepted": [
+            "The speaker sent a message and is still waiting for an answer."
+          ],
+          "explanation": "Already sent berarti pesan sudah dikirim. Haven't received ... yet berarti balasannya belum diterima, bukan pesannya belum dikirim.",
+          "audio": {
+            "assetId": "itp-level-2-v1-u3-l1-q2-audio"
+          }
+        },
+        {
+          "id": "itp-level-2-v1-u3-l1-q3",
+          "kind": "choice",
+          "prompt": "Dengarkan maknanya",
+          "source": "Which sentence has the closest meaning?",
+          "options": [
+            "Write your name near the beginning of the page.",
+            "Leave your name off the page.",
+            "Write your name at the bottom of the page.",
+            "Put the sheet on top of your bag."
+          ],
+          "accepted": ["Write your name near the beginning of the page."],
+          "explanation": "At the top of the sheet menunjukkan posisi nama pada halaman. Yang diminta menulis nama, bukan memindahkan kertas atau menulis di bawah.",
+          "audio": {
+            "assetId": "itp-level-2-v1-u3-l1-q3-audio"
+          }
+        },
+        {
+          "id": "itp-level-2-v1-u3-l1-q4",
+          "kind": "choice",
+          "prompt": "Dengarkan maknanya",
+          "source": "Which sentence has the closest meaning?",
+          "options": [
+            "Walking to the stadium is quicker than walking to the museum.",
+            "Both walks take exactly the same time.",
+            "Neither place can be reached on foot.",
+            "Walking to the museum is quicker than walking to the stadium."
+          ],
+          "accepted": [
+            "Walking to the museum is quicker than walking to the stadium."
+          ],
+          "explanation": "Less time berarti waktu berjalan ke museum lebih singkat. Ini perbandingan waktu, bukan bukti bahwa kedua tempat tidak bisa dicapai dengan berjalan.",
+          "audio": {
+            "assetId": "itp-level-2-v1-u3-l1-q4-audio"
+          }
+        },
+        {
+          "id": "itp-level-2-v1-u3-l1-q5",
+          "kind": "choice",
+          "prompt": "Dengarkan maknanya",
+          "source": "Which sentence has the closest meaning?",
+          "options": [
+            "You may keep the dictionary permanently.",
+            "You cannot use the dictionary until tomorrow.",
+            "You may use the dictionary during the class today.",
+            "You must buy the dictionary before class."
+          ],
+          "accepted": ["You may use the dictionary during the class today."],
+          "explanation": "Can borrow memberi izin memakai sementara. Until the end of today's class membatasi waktunya; bukan hadiah, pembelian, atau izin mulai besok.",
+          "audio": {
+            "assetId": "itp-level-2-v1-u3-l1-q5-audio"
+          }
+        },
+        {
+          "id": "itp-level-2-v1-u3-l1-q6",
+          "kind": "choice",
+          "prompt": "Dengarkan maknanya",
+          "source": "Which sentence has the closest meaning?",
+          "options": [
+            "The speaker has stopped going to school.",
+            "The speaker now gets to school on foot.",
+            "The speaker still takes the bus to school every day.",
+            "The speaker has never used a bus."
+          ],
+          "accepted": ["The speaker now gets to school on foot."],
+          "explanation": "Used to menandai kebiasaan dulu. But now I walk menyatakan kebiasaan sekarang: berjalan kaki ke sekolah, bukan berhenti sekolah.",
+          "audio": {
+            "assetId": "itp-level-2-v1-u3-l1-q6-audio"
+          }
+        }
+      ]
+    },
+    {
+      "id": "itp-level-2-v1-u3-l2",
+      "unitId": "itp-level-2-v1-u3",
+      "title": "Ikuti percakapan sampai tuntas",
+      "description": "Cari detail, sebab, tindakan berikutnya, dan topik.",
+      "objective": "Menggunakan jawaban kedua dan konteks untuk membedakan informasi yang benar-benar diminta.",
+      "competencyIds": ["LIST-01", "LIST-02", "LEX-04", "EXAM-04"],
+      "questions": [
+        {
+          "id": "itp-level-2-v1-u3-l2-q1",
+          "kind": "choice",
+          "prompt": "Dengarkan percakapan",
+          "source": "Where will the speakers have lunch?",
+          "options": [
+            "In the library.",
+            "In the hall.",
+            "In the garden.",
+            "In the kitchen."
+          ],
+          "accepted": ["In the hall."],
+          "explanation": "Pertanyaan awal menyebut garden, tetapi jawaban mengubah rencana ke hall karena meja basah. Pilih rencana akhirnya, bukan lokasi pertama yang terdengar.",
+          "audio": {
+            "assetId": "itp-level-2-v1-u3-l2-q1-audio"
+          }
+        },
+        {
+          "id": "itp-level-2-v1-u3-l2-q2",
+          "kind": "choice",
+          "prompt": "Dengarkan percakapan",
+          "source": "When does the study group start today?",
+          "options": ["At four.", "At three.", "At two.", "At eleven."],
+          "accepted": ["At four."],
+          "explanation": "At four today menjawab waktu study group. Three adalah waktu rapat guru, bukan waktu kelompok belajar.",
+          "audio": {
+            "assetId": "itp-level-2-v1-u3-l2-q2-audio"
+          }
+        },
+        {
+          "id": "itp-level-2-v1-u3-l2-q3",
+          "kind": "choice",
+          "prompt": "Dengarkan percakapan",
+          "source": "What will the second speaker do next?",
+          "options": [
+            "Buy more pencils.",
+            "Go home to get the paper.",
+            "Cancel the art class.",
+            "Buy some paper."
+          ],
+          "accepted": ["Buy some paper."],
+          "explanation": "Pembicara sudah punya pensil dan berencana membeli pad kertas di toko. Left ... at home tidak berarti ia memilih pulang; tindakannya disebutkan secara langsung.",
+          "audio": {
+            "assetId": "itp-level-2-v1-u3-l2-q3-audio"
+          }
+        },
+        {
+          "id": "itp-level-2-v1-u3-l2-q4",
+          "kind": "choice",
+          "prompt": "Dengarkan percakapan",
+          "source": "Why was the game cancelled?",
+          "options": [
+            "The field was too small.",
+            "The players wanted to study.",
+            "The sports field was flooded.",
+            "A player forgot some shoes."
+          ],
+          "accepted": ["The sports field was flooded."],
+          "explanation": "So menghubungkan lapangan tergenang dengan pembatalan. Membawa sepatu pulang adalah tindakan sesudahnya, bukan penyebab pembatalan.",
+          "audio": {
+            "assetId": "itp-level-2-v1-u3-l2-q4-audio"
+          }
+        },
+        {
+          "id": "itp-level-2-v1-u3-l2-q5",
+          "kind": "choice",
+          "prompt": "Dengarkan percakapan",
+          "source": "Where will the speakers try to open the file?",
+          "options": [
+            "On a new computer at a shop.",
+            "On the classroom computer.",
+            "On the phone.",
+            "On a library printer."
+          ],
+          "accepted": ["On the classroom computer."],
+          "explanation": "The computer in the classroom adalah perangkat yang bisa membuka file. Phone justru tidak berhasil; printer dan membeli komputer tidak disarankan.",
+          "audio": {
+            "assetId": "itp-level-2-v1-u3-l2-q5-audio"
+          }
+        },
+        {
+          "id": "itp-level-2-v1-u3-l2-q6",
+          "kind": "choice",
+          "prompt": "Dengarkan percakapan",
+          "source": "What are the speakers mainly discussing?",
+          "options": [
+            "Where to take used batteries.",
+            "How to buy a science textbook.",
+            "When to repair a classroom clock.",
+            "Why a building is closed."
+          ],
+          "accepted": ["Where to take used batteries."],
+          "explanation": "Percakapan membahas tempat pengumpulan baterai bekas. After class memberi waktu untuk menunjukkan lokasinya, tetapi topiknya bukan jadwal atau perbaikan jam.",
+          "audio": {
+            "assetId": "itp-level-2-v1-u3-l2-q6-audio"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,847 @@
+{
+  "courseId": "toeic-lr",
+  "revision": "v1",
+  "availability": "preview",
+  "coverageNote": "Pratinjau Reading: sentence practice, integrasi dokumen, dan unit Operasi Pengiriman dengan pilihan bukti langsung. Listening belum tersedia; ini bukan course TOEIC Part 1–7 lengkap.",
+  "provenance": "Original Luma authoring; self-checked preview, not official items or independently calibrated course.",
+  "stimuli": [
+    {
+      "id": "toeic-lr-v1-briefing",
+      "title": "Email dari koordinator",
+      "body": "Our twelve-person briefing was booked for Room A at 10:00 on Friday. We must start at 9:00 instead. Please follow the room-allocation notice for the new time."
+    },
+    {
+      "id": "toeic-lr-v1-rooms",
+      "title": "Notice alokasi ruangan",
+      "body": "Friday, 9:00: Room A is unavailable. Room B seats up to 10 people. Room C seats up to 16 people and is available. Teams must book a room that seats all participants."
+    },
+    {
+      "id": "toeic-lr-v1-ship-label-request",
+      "title": "Email: kiriman sampel",
+      "body": "Our sample boxes are ready at the West Office at 10:15 on Tuesday. Please send them on Tuesday's 12:00 collection and email the labels to the dispatch desk. The customer has requested delivery on Wednesday afternoon.",
+      "sentences": [
+        {
+          "id": "toeic-lr-v1-ship-label-request-s1",
+          "text": "Our sample boxes are ready at the West Office at 10:15 on Tuesday."
+        },
+        {
+          "id": "toeic-lr-v1-ship-label-request-s2",
+          "text": "Please send them on Tuesday's 12:00 collection and email the labels to the dispatch desk."
+        },
+        {
+          "id": "toeic-lr-v1-ship-label-request-s3",
+          "text": "The customer has requested delivery on Wednesday afternoon."
+        }
+      ]
+    },
+    {
+      "id": "toeic-lr-v1-ship-label-notice",
+      "title": "Notice: label dan loading bay",
+      "body": "For the 12:00 collection, labels must reach the dispatch desk by 11:00. Boxes can be brought to the loading bay until 11:45, but this does not extend the label deadline. Standard deliveries collected on Tuesday arrive on Wednesday afternoon.",
+      "sentences": [
+        {
+          "id": "toeic-lr-v1-ship-label-notice-s1",
+          "text": "For the 12:00 collection, labels must reach the dispatch desk by 11:00."
+        },
+        {
+          "id": "toeic-lr-v1-ship-label-notice-s2",
+          "text": "Boxes can be brought to the loading bay until 11:45, but this does not extend the label deadline."
+        },
+        {
+          "id": "toeic-lr-v1-ship-label-notice-s3",
+          "text": "Standard deliveries collected on Tuesday arrive on Wednesday afternoon."
+        }
+      ]
+    },
+    {
+      "id": "toeic-lr-v1-ship-poster-request",
+      "title": "Email: poster harus tetap rata",
+      "body": "The gallery needs our eight-kilogram box of posters by 12:00 on Wednesday. Keep the posters flat; rolling them would damage the printed finish. The box will be ready at 13:30 on Tuesday, and a staff member can complete paperwork earlier.",
+      "sentences": [
+        {
+          "id": "toeic-lr-v1-ship-poster-request-s1",
+          "text": "The gallery needs our eight-kilogram box of posters by 12:00 on Wednesday."
+        },
+        {
+          "id": "toeic-lr-v1-ship-poster-request-s2",
+          "text": "Keep the posters flat; rolling them would damage the printed finish."
+        },
+        {
+          "id": "toeic-lr-v1-ship-poster-request-s3",
+          "text": "The box will be ready at 13:30 on Tuesday, and a staff member can complete paperwork earlier."
+        }
+      ]
+    },
+    {
+      "id": "toeic-lr-v1-ship-poster-services",
+      "title": "Service list: tiga pilihan pengiriman",
+      "body": "Tube Express collects at 14:00 on Tuesday and arrives at 09:00 on Wednesday, but accepts only posters rolled in tubes. Flat Saver takes flat boxes up to ten kilograms, collects at 14:00 on Tuesday and arrives at 16:00 on Wednesday. Flat Direct takes flat boxes up to ten kilograms, collects at 14:00 on Tuesday and arrives at 10:00 on Wednesday; book by 13:00 on Tuesday.",
+      "sentences": [
+        {
+          "id": "toeic-lr-v1-ship-poster-services-s1",
+          "text": "Tube Express collects at 14:00 on Tuesday and arrives at 09:00 on Wednesday, but accepts only posters rolled in tubes."
+        },
+        {
+          "id": "toeic-lr-v1-ship-poster-services-s2",
+          "text": "Flat Saver takes flat boxes up to ten kilograms, collects at 14:00 on Tuesday and arrives at 16:00 on Wednesday."
+        },
+        {
+          "id": "toeic-lr-v1-ship-poster-services-s3",
+          "text": "Flat Direct takes flat boxes up to ten kilograms, collects at 14:00 on Tuesday and arrives at 10:00 on Wednesday; book by 13:00 on Tuesday."
+        }
+      ]
+    },
+    {
+      "id": "toeic-lr-v1-ship-stands-request",
+      "title": "Request: empat display stands",
+      "body": "We must send four display stands to the East Hall by Thursday morning. Each of the four stands needs its own protective crate, and the total delivery budget, including crates, is 80 dollars. Our staff can finish packing by 15:00 on Wednesday.",
+      "sentences": [
+        {
+          "id": "toeic-lr-v1-ship-stands-request-s1",
+          "text": "We must send four display stands to the East Hall by Thursday morning."
+        },
+        {
+          "id": "toeic-lr-v1-ship-stands-request-s2",
+          "text": "Each of the four stands needs its own protective crate, and the total delivery budget, including crates, is 80 dollars."
+        },
+        {
+          "id": "toeic-lr-v1-ship-stands-request-s3",
+          "text": "Our staff can finish packing by 15:00 on Wednesday."
+        }
+      ]
+    },
+    {
+      "id": "toeic-lr-v1-ship-stands-quotes",
+      "title": "Quotations: biaya dan janji tiba",
+      "body": "Cedar Freight collects at 16:00 on Wednesday, delivers at 09:00 on Thursday and charges 64 dollars for transport plus 4 dollars per crate. Birch Express collects at 16:00 on Wednesday, delivers at 08:00 on Thursday and charges 72 dollars for transport plus 3 dollars per crate. Maple Saver charges 60 dollars including four crates but does not deliver until 09:00 on Friday.",
+      "sentences": [
+        {
+          "id": "toeic-lr-v1-ship-stands-quotes-s1",
+          "text": "Cedar Freight collects at 16:00 on Wednesday, delivers at 09:00 on Thursday and charges 64 dollars for transport plus 4 dollars per crate."
+        },
+        {
+          "id": "toeic-lr-v1-ship-stands-quotes-s2",
+          "text": "Birch Express collects at 16:00 on Wednesday, delivers at 08:00 on Thursday and charges 72 dollars for transport plus 3 dollars per crate."
+        },
+        {
+          "id": "toeic-lr-v1-ship-stands-quotes-s3",
+          "text": "Maple Saver charges 60 dollars including four crates but does not deliver until 09:00 on Friday."
+        }
+      ]
+    },
+    {
+      "id": "toeic-lr-v1-ship-show-booking",
+      "title": "Booking: perlengkapan pameran",
+      "body": "The exhibition opens at 11:00 on Friday, and our stand must be ready by 10:30. Two display cases are booked for collection at 14:00 on Thursday and delivery at 09:00 on Friday to the main entrance.",
+      "sentences": [
+        {
+          "id": "toeic-lr-v1-ship-show-booking-s1",
+          "text": "The exhibition opens at 11:00 on Friday, and our stand must be ready by 10:30."
+        },
+        {
+          "id": "toeic-lr-v1-ship-show-booking-s2",
+          "text": "Two display cases are booked for collection at 14:00 on Thursday and delivery at 09:00 on Friday to the main entrance."
+        }
+      ]
+    },
+    {
+      "id": "toeic-lr-v1-ship-show-venue",
+      "title": "Venue update: pintu masuk berubah",
+      "body": "From 08:00 on Friday, all freight deliveries must use the service gate; the main entrance is pedestrian-only. The service gate accepts freight from 08:30, and a contact person must meet the driver.",
+      "sentences": [
+        {
+          "id": "toeic-lr-v1-ship-show-venue-s1",
+          "text": "From 08:00 on Friday, all freight deliveries must use the service gate; the main entrance is pedestrian-only."
+        },
+        {
+          "id": "toeic-lr-v1-ship-show-venue-s2",
+          "text": "The service gate accepts freight from 08:30, and a contact person must meet the driver."
+        }
+      ]
+    },
+    {
+      "id": "toeic-lr-v1-ship-show-carrier",
+      "title": "Carrier notice: batas perubahan",
+      "body": "Route, destination and recipient-contact changes for Friday deliveries must be submitted by 12:00 on Thursday. Later changes will be processed on Monday; confirmations are sent by email.",
+      "sentences": [
+        {
+          "id": "toeic-lr-v1-ship-show-carrier-s1",
+          "text": "Route, destination and recipient-contact changes for Friday deliveries must be submitted by 12:00 on Thursday."
+        },
+        {
+          "id": "toeic-lr-v1-ship-show-carrier-s2",
+          "text": "Later changes will be processed on Monday; confirmations are sent by email."
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "toeic-lr-v1-u1",
+      "title": "Satu tim, satu keputusan",
+      "subtitle": "Pahami pesan kerja tanpa melewatkan perubahan kecil.",
+      "guide": "Baca fungsi kata dalam kalimat dan hubungan antaride. Saat dua dokumen dipakai bersama, gabungkan informasi dari keduanya: perubahan terbaru, jumlah orang dan syarat. Jangan otomatis memakai jadwal lama.",
+      "color": "orange"
+    },
+    {
+      "id": "toeic-lr-v1-u2",
+      "title": "Operasi Pengiriman",
+      "subtitle": "Cari bukti, cocokkan syarat, lalu ambil keputusan.",
+      "guide": "Mulai dari syarat yang benar-benar tertulis. Bedakan deadline dokumen, waktu serah barang, dan janji tiba: satu waktu tidak menggantikan yang lain. Pada tantangan bukti, ketuk satu kalimat dalam dokumen—bukan kalimat yang hanya memuat kata serupa. Gabungkan kebutuhan pelanggan dengan aturan layanan; cek kemasan, biaya tambahan, dan perubahan terbaru. Di misi terakhir, putuskan tanpa petunjuk dulu dan akui informasi yang belum tersedia. Ini microlearning Reading original, bukan Listening atau simulasi TOEIC lengkap.",
+      "color": "blue"
+    }
+  ],
+  "lessons": [
+    {
+      "title": "Pesan kerja yang jelas",
+      "description": "Bentuk kata dan hubungan waktu.",
+      "objective": "Melengkapi kalimat kerja berdasarkan struktur dan maksudnya.",
+      "competencyIds": ["LEX-01", "LEX-03", "LEX-04"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Choose the deadline preposition: Please submit the report ___ Friday.",
+          "options": ["until", "during", "by", "while"],
+          "accepted": ["by"],
+          "explanation": "By Friday memberi batas paling lambat. Until biasanya menjelaskan keberlangsungan tindakan, bukan satu tenggat penyerahan.",
+          "id": "toeic-lr-v1-u1-l1-q1"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "The new printer is more ___ than the old one.",
+          "options": ["reliable", "reliability", "reliably", "rely"],
+          "accepted": ["reliable"],
+          "explanation": "Setelah more pada perbandingan ini dibutuhkan adjective reliable, bukan noun reliability atau adverb reliably.",
+          "id": "toeic-lr-v1-u1-l1-q2"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Because the manager is away, Lina will ___ the meeting.",
+          "options": ["leads", "led", "leading", "lead"],
+          "accepted": ["lead"],
+          "explanation": "Setelah will gunakan bentuk dasar verb: lead. Subject Lina tidak menambahkan -s setelah will.",
+          "id": "toeic-lr-v1-u1-l1-q3"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Sign-in is required first. All visitors must sign in ___ entering the office.",
+          "options": ["although", "before", "despite", "because"],
+          "accepted": ["before"],
+          "explanation": "Instruksi first menetapkan urutan: sign in dahulu, kemudian masuk. Before menyatakan hubungan waktu itu.",
+          "id": "toeic-lr-v1-u1-l1-q4"
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "Use the indefinite article: We have ___ updated schedule.",
+          "accepted": ["an"],
+          "explanation": "Updated diawali bunyi vokal. Indefinite article yang sesuai adalah an.",
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "id": "toeic-lr-v1-u1-l1-q5"
+        },
+        {
+          "kind": "arrange",
+          "prompt": "Susun respons yang tepat",
+          "source": "Ask a colleague to confirm a booking by email. Start with Please.",
+          "tokens": ["confirm", "your", "booking", "by", "email.", "Please"],
+          "accepted": ["Please confirm your booking by email."],
+          "explanation": "Please melembutkan instruksi. Confirm menyatakan tindakan dan by email menjelaskan caranya.",
+          "id": "toeic-lr-v1-u1-l1-q6"
+        }
+      ],
+      "id": "toeic-lr-v1-u1-l1",
+      "unitId": "toeic-lr-v1-u1"
+    },
+    {
+      "title": "Rapat pindah ruangan",
+      "description": "Satukan informasi email dan notice.",
+      "objective": "Memilih tindakan dengan menggabungkan waktu, jumlah peserta dan ketersediaan ruang.",
+      "competencyIds": ["READ-01", "READ-02", "READ-04"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Which room and time should the team book now?",
+          "options": [
+            "Room A at 10:00",
+            "Room B at 9:00",
+            "Room C at 9:00",
+            "Room A at 9:00"
+          ],
+          "accepted": ["Room C at 9:00"],
+          "explanation": "Email mengubah waktu menjadi 9.00 untuk dua belas peserta. Notice menyatakan C tersedia dan cukup besar; A tidak tersedia dan B terlalu kecil.",
+          "stimulusIds": ["toeic-lr-v1-briefing", "toeic-lr-v1-rooms"],
+          "id": "toeic-lr-v1-u1-l2-q1"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Why is Room B unsuitable for this team?",
+          "options": [
+            "It does not seat all twelve participants",
+            "The notice says it has no chairs",
+            "It is reserved for the manager",
+            "It is only open after lunch"
+          ],
+          "accepted": ["It does not seat all twelve participants"],
+          "explanation": "Email menyebut dua belas peserta, sementara kapasitas B hanya sampai sepuluh. Alasannya memerlukan kedua dokumen.",
+          "stimulusIds": ["toeic-lr-v1-briefing", "toeic-lr-v1-rooms"],
+          "id": "toeic-lr-v1-u1-l2-q2"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "What time had originally been booked?",
+          "options": ["8:00", "9:00", "11:00", "10:00"],
+          "accepted": ["10:00"],
+          "explanation": "Email membedakan pemesanan lama pukul 10.00 dari waktu baru pukul 9.00.",
+          "stimulusIds": ["toeic-lr-v1-briefing", "toeic-lr-v1-rooms"],
+          "id": "toeic-lr-v1-u1-l2-q3"
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "How many participants are in the team? Use one word or a number.",
+          "accepted": ["twelve", "12"],
+          "explanation": "Twelve-person briefing berarti ada dua belas peserta dalam tim.",
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "stimulusIds": ["toeic-lr-v1-briefing", "toeic-lr-v1-rooms"],
+          "id": "toeic-lr-v1-u1-l2-q4"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "What does the notice say about Room A at 9:00 on Friday?",
+          "options": [
+            "It is available for any team",
+            "It is unavailable",
+            "It seats sixteen people",
+            "It requires a special payment"
+          ],
+          "accepted": ["It is unavailable"],
+          "explanation": "Keterangan langsung untuk Room A pada waktu tersebut adalah unavailable. Kapasitas enam belas berlaku untuk C.",
+          "stimulusIds": ["toeic-lr-v1-briefing", "toeic-lr-v1-rooms"],
+          "id": "toeic-lr-v1-u1-l2-q5"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Which detail is not supplied in either document?",
+          "options": [
+            "The number of participants",
+            "The new starting time",
+            "The price of booking Room C",
+            "The maximum capacity of Room B"
+          ],
+          "accepted": ["The price of booking Room C"],
+          "explanation": "Tidak ada harga ruangan dalam email atau notice. Detail jumlah orang, jam dan kapasitas memang diberikan.",
+          "stimulusIds": ["toeic-lr-v1-briefing", "toeic-lr-v1-rooms"],
+          "id": "toeic-lr-v1-u1-l2-q6"
+        }
+      ],
+      "id": "toeic-lr-v1-u1-l2",
+      "unitId": "toeic-lr-v1-u1"
+    },
+    {
+      "id": "toeic-lr-v1-u2-l1",
+      "unitId": "toeic-lr-v1-u2",
+      "title": "Label dulu, baru berangkat",
+      "description": "Pisahkan tiga waktu yang mudah tertukar.",
+      "objective": "Membedakan deadline label, waktu serah barang, dan janji tiba berdasarkan bukti tertulis.",
+      "competencyIds": ["READ-01", "READ-04", "LEX-01", "EXAM-01"],
+      "questions": [
+        {
+          "kind": "evidence",
+          "prompt": "Temukan kalimat buktinya",
+          "source": "Which sentence gives the label deadline for the requested collection?",
+          "accepted": ["toeic-lr-v1-ship-label-notice-s1"],
+          "explanation": "Kalimat ini menetapkan label diterima paling lambat 11:00. Jam 12:00 adalah collection; 11:45 adalah batas serah barang, bukan label.",
+          "id": "toeic-lr-v1-u2-l1-q1",
+          "stimulusIds": [
+            "toeic-lr-v1-ship-label-request",
+            "toeic-lr-v1-ship-label-notice"
+          ],
+          "options": [
+            "toeic-lr-v1-ship-label-request-s1",
+            "toeic-lr-v1-ship-label-request-s2",
+            "toeic-lr-v1-ship-label-request-s3",
+            "toeic-lr-v1-ship-label-notice-s1",
+            "toeic-lr-v1-ship-label-notice-s2",
+            "toeic-lr-v1-ship-label-notice-s3"
+          ]
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Labels reach the desk at 11:20 and boxes reach the loading bay at 11:30 on Tuesday. What fails?",
+          "options": [
+            "The labels arrive after their deadline",
+            "The boxes arrive after the loading-bay deadline",
+            "The customer required delivery on Tuesday",
+            "Both steps meet the stated deadlines"
+          ],
+          "accepted": ["The labels arrive after their deadline"],
+          "explanation": "Label terlambat: 11:20 melewati 11:00. Barang pukul 11:30 masih sebelum 11:45; kebutuhan pelanggan adalah Rabu sore.",
+          "id": "toeic-lr-v1-u2-l1-q2",
+          "stimulusIds": [
+            "toeic-lr-v1-ship-label-request",
+            "toeic-lr-v1-ship-label-notice"
+          ]
+        },
+        {
+          "kind": "evidence",
+          "prompt": "Temukan kalimat buktinya",
+          "source": "Which sentence shows that standard delivery matches the customer's requested delivery window?",
+          "accepted": ["toeic-lr-v1-ship-label-notice-s3"],
+          "explanation": "Email meminta tiba Rabu sore. Kalimat layanan standard menjanjikan waktu itu untuk collection Selasa; keputusan memakai kedua dokumen.",
+          "id": "toeic-lr-v1-u2-l1-q3",
+          "stimulusIds": [
+            "toeic-lr-v1-ship-label-request",
+            "toeic-lr-v1-ship-label-notice"
+          ],
+          "options": [
+            "toeic-lr-v1-ship-label-request-s1",
+            "toeic-lr-v1-ship-label-request-s2",
+            "toeic-lr-v1-ship-label-request-s3",
+            "toeic-lr-v1-ship-label-notice-s1",
+            "toeic-lr-v1-ship-label-notice-s2",
+            "toeic-lr-v1-ship-label-notice-s3"
+          ]
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "Where should the boxes be taken before collection? Use no more than three words from the documents.",
+          "accepted": ["loading bay", "the loading bay"],
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 3
+          },
+          "explanation": "Barang dibawa ke loading bay. Dispatch desk menerima label melalui email; West Office adalah lokasi awal barang.",
+          "id": "toeic-lr-v1-u2-l1-q4",
+          "stimulusIds": [
+            "toeic-lr-v1-ship-label-request",
+            "toeic-lr-v1-ship-label-notice"
+          ]
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Which Tuesday plan meets both dispatch deadlines for the requested collection?",
+          "options": [
+            "Labels received at 10:50; boxes at the loading bay at 11:30",
+            "Labels received at 11:10; boxes at the loading bay at 11:30",
+            "Labels received at 10:50; boxes at the loading bay at 11:50",
+            "Labels received at 12:00; boxes at the loading bay at 10:30"
+          ],
+          "accepted": [
+            "Labels received at 10:50; boxes at the loading bay at 11:30"
+          ],
+          "explanation": "10:50 memenuhi deadline label 11:00 dan 11:30 memenuhi batas barang 11:45. Rencana lain melanggar salah satu batas tersebut.",
+          "id": "toeic-lr-v1-u2-l1-q5",
+          "stimulusIds": [
+            "toeic-lr-v1-ship-label-request",
+            "toeic-lr-v1-ship-label-notice"
+          ]
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "In the notice, 'does not extend the label deadline' means the later box deadline ...",
+          "options": [
+            "does not give extra time for submitting labels",
+            "automatically replaces the label deadline",
+            "removes the need for labels",
+            "guarantees delivery before collection"
+          ],
+          "accepted": ["does not give extra time for submitting labels"],
+          "explanation": "Extend berarti memperpanjang. Batas serah barang yang lebih lambat tidak memberi tambahan waktu untuk label.",
+          "id": "toeic-lr-v1-u2-l1-q6",
+          "stimulusIds": [
+            "toeic-lr-v1-ship-label-request",
+            "toeic-lr-v1-ship-label-notice"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toeic-lr-v1-u2-l2",
+      "unitId": "toeic-lr-v1-u2",
+      "title": "Berangkat cepat belum tentu cocok",
+      "description": "Waktu, kemasan, dan booking harus cocok sekaligus.",
+      "objective": "Memilih layanan dengan menggabungkan tenggat pelanggan, bentuk kemasan, kesiapan barang, dan booking.",
+      "competencyIds": ["READ-01", "READ-02", "READ-04", "EXAM-01"],
+      "questions": [
+        {
+          "kind": "evidence",
+          "prompt": "Temukan kalimat buktinya",
+          "source": "Which sentence explains why the team must not roll these posters?",
+          "accepted": ["toeic-lr-v1-ship-poster-request-s2"],
+          "explanation": "Alasannya adalah kerusakan printed finish jika poster digulung. Aturan Tube Express menyebut kemasan yang diterima, bukan alasan poster ini harus tetap rata.",
+          "id": "toeic-lr-v1-u2-l2-q1",
+          "stimulusIds": [
+            "toeic-lr-v1-ship-poster-request",
+            "toeic-lr-v1-ship-poster-services"
+          ],
+          "options": [
+            "toeic-lr-v1-ship-poster-request-s1",
+            "toeic-lr-v1-ship-poster-request-s2",
+            "toeic-lr-v1-ship-poster-request-s3",
+            "toeic-lr-v1-ship-poster-services-s1",
+            "toeic-lr-v1-ship-poster-services-s2",
+            "toeic-lr-v1-ship-poster-services-s3"
+          ]
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Which service meets both the arrival deadline and the packing requirement?",
+          "options": [
+            "Tube Express",
+            "Flat Saver",
+            "Flat Direct",
+            "None of the listed services"
+          ],
+          "accepted": ["Flat Direct"],
+          "explanation": "Flat Direct membawa flat boxes dan tiba 10:00, sebelum tenggat 12:00. Tube Express menuntut gulungan; Flat Saver baru tiba 16:00.",
+          "id": "toeic-lr-v1-u2-l2-q2",
+          "stimulusIds": [
+            "toeic-lr-v1-ship-poster-request",
+            "toeic-lr-v1-ship-poster-services"
+          ]
+        },
+        {
+          "kind": "evidence",
+          "prompt": "Temukan kalimat buktinya",
+          "source": "Which sentence gives the booking cutoff for the service that meets those requirements?",
+          "accepted": ["toeic-lr-v1-ship-poster-services-s3"],
+          "explanation": "Flat Direct memenuhi waktu dan kemasan. Kalimat yang sama menetapkan booking 13:00 Selasa, bukan waktu collection 14:00.",
+          "id": "toeic-lr-v1-u2-l2-q3",
+          "stimulusIds": [
+            "toeic-lr-v1-ship-poster-request",
+            "toeic-lr-v1-ship-poster-services"
+          ],
+          "options": [
+            "toeic-lr-v1-ship-poster-request-s1",
+            "toeic-lr-v1-ship-poster-request-s2",
+            "toeic-lr-v1-ship-poster-request-s3",
+            "toeic-lr-v1-ship-poster-services-s1",
+            "toeic-lr-v1-ship-poster-services-s2",
+            "toeic-lr-v1-ship-poster-services-s3"
+          ]
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "What is the latest booking time for Flat Direct on Tuesday? Use HH:MM in 24-hour time.",
+          "accepted": ["13:00"],
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "explanation": "Book by 13:00 berarti booking paling lambat pukul itu. 13:30 adalah kesiapan barang dan 14:00 adalah collection.",
+          "id": "toeic-lr-v1-u2-l2-q4",
+          "stimulusIds": [
+            "toeic-lr-v1-ship-poster-request",
+            "toeic-lr-v1-ship-poster-services"
+          ]
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Why can the team arrange booking before the box is ready?",
+          "options": [
+            "A staff member can complete paperwork earlier",
+            "The notice automatically moves all booking cutoffs",
+            "Flat Direct accepts booking the next day",
+            "The posters no longer need protective handling"
+          ],
+          "accepted": ["A staff member can complete paperwork earlier"],
+          "explanation": "Email secara eksplisit mengizinkan staf menyelesaikan paperwork lebih awal. Kesiapan fisik barang dan waktu booking adalah dua hal berbeda.",
+          "id": "toeic-lr-v1-u2-l2-q5",
+          "stimulusIds": [
+            "toeic-lr-v1-ship-poster-request",
+            "toeic-lr-v1-ship-poster-services"
+          ]
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "If the team chooses Flat Saver without changing the customer's deadline, which requirement is missed?",
+          "options": [
+            "Arrival by 12:00 on Wednesday",
+            "The limit of ten kilograms",
+            "Keeping the posters flat",
+            "Readiness before the 14:00 Tuesday collection"
+          ],
+          "accepted": ["Arrival by 12:00 on Wednesday"],
+          "explanation": "Flat Saver tiba 16:00 Rabu, setelah 12:00. Berat delapan kilogram masih dalam batas sepuluh; kemasan rata dan kesiapan 13:30 juga sesuai.",
+          "id": "toeic-lr-v1-u2-l2-q6",
+          "stimulusIds": [
+            "toeic-lr-v1-ship-poster-request",
+            "toeic-lr-v1-ship-poster-services"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toeic-lr-v1-u2-l3",
+      "unitId": "toeic-lr-v1-u2",
+      "title": "Harga awal bukan biaya akhir",
+      "description": "Bandingkan penawaran dengan seluruh kebutuhan.",
+      "objective": "Menggabungkan jumlah barang, biaya tambahan, budget, dan deadline tanpa terpaku pada harga awal.",
+      "competencyIds": ["READ-01", "READ-04", "EXAM-01"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Which quotation meets both the total budget and the stated delivery deadline?",
+          "options": [
+            "Cedar Freight",
+            "Birch Express",
+            "Maple Saver",
+            "None of the three quotations"
+          ],
+          "accepted": ["Cedar Freight"],
+          "explanation": "Cedar berjumlah 64 + (4 × 4) = 80 dolar dan tiba Kamis pagi. Birch menjadi 84 dolar; Maple lebih murah tetapi baru tiba Jumat.",
+          "id": "toeic-lr-v1-u2-l3-q1",
+          "stimulusIds": [
+            "toeic-lr-v1-ship-stands-request",
+            "toeic-lr-v1-ship-stands-quotes"
+          ]
+        },
+        {
+          "kind": "evidence",
+          "prompt": "Temukan kalimat buktinya",
+          "source": "Which sentence requires crate charges to be included when checking the budget?",
+          "accepted": ["toeic-lr-v1-ship-stands-request-s2"],
+          "explanation": "Budget 80 dolar mencakup crates. Membandingkan hanya ongkos transport mengabaikan syarat total yang disebut pelanggan.",
+          "id": "toeic-lr-v1-u2-l3-q2",
+          "stimulusIds": [
+            "toeic-lr-v1-ship-stands-request",
+            "toeic-lr-v1-ship-stands-quotes"
+          ],
+          "options": [
+            "toeic-lr-v1-ship-stands-request-s1",
+            "toeic-lr-v1-ship-stands-request-s2",
+            "toeic-lr-v1-ship-stands-request-s3",
+            "toeic-lr-v1-ship-stands-quotes-s1",
+            "toeic-lr-v1-ship-stands-quotes-s2",
+            "toeic-lr-v1-ship-stands-quotes-s3"
+          ]
+        },
+        {
+          "kind": "evidence",
+          "prompt": "Temukan kalimat buktinya",
+          "source": "Which quotation has a separate per-crate charge and the lower transport fee?",
+          "accepted": ["toeic-lr-v1-ship-stands-quotes-s1"],
+          "explanation": "Cedar dan Birch sama-sama menambah biaya per crate, tetapi transport Cedar 64 dolar lebih rendah daripada 72 dolar. Maple memberi harga termasuk crates.",
+          "id": "toeic-lr-v1-u2-l3-q3",
+          "stimulusIds": [
+            "toeic-lr-v1-ship-stands-request",
+            "toeic-lr-v1-ship-stands-quotes"
+          ],
+          "options": [
+            "toeic-lr-v1-ship-stands-request-s1",
+            "toeic-lr-v1-ship-stands-request-s2",
+            "toeic-lr-v1-ship-stands-request-s3",
+            "toeic-lr-v1-ship-stands-quotes-s1",
+            "toeic-lr-v1-ship-stands-quotes-s2",
+            "toeic-lr-v1-ship-stands-quotes-s3"
+          ]
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "What is the total charge for Cedar Freight to transport all four stands in their crates?",
+          "options": ["68 dollars", "76 dollars", "80 dollars", "84 dollars"],
+          "accepted": ["80 dollars"],
+          "explanation": "Tambahkan empat crates, masing-masing 4 dolar: 64 + 16 = 80. Menambahkan hanya satu crate memberi 68; 84 adalah total Birch.",
+          "id": "toeic-lr-v1-u2-l3-q4",
+          "stimulusIds": [
+            "toeic-lr-v1-ship-stands-request",
+            "toeic-lr-v1-ship-stands-quotes"
+          ]
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "Which provider includes the crates in its quoted price? Use no more than two words from the documents.",
+          "accepted": ["Maple Saver"],
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 2
+          },
+          "explanation": "Maple Saver menyebut including four crates. Cedar dan Birch mengenakan biaya crate tambahan; termasuk bukan berarti memenuhi deadline.",
+          "id": "toeic-lr-v1-u2-l3-q5",
+          "stimulusIds": [
+            "toeic-lr-v1-ship-stands-request",
+            "toeic-lr-v1-ship-stands-quotes"
+          ]
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Why is the lowest advertised price not the right choice for this request?",
+          "options": [
+            "Maple Saver delivers after the Thursday-morning deadline",
+            "Maple Saver excludes all protective crates",
+            "Cedar Freight costs more than the 80-dollar budget",
+            "Birch Express cannot collect on Wednesday"
+          ],
+          "accepted": [
+            "Maple Saver delivers after the Thursday-morning deadline"
+          ],
+          "explanation": "Maple menawarkan 60 dolar termasuk crates, tetapi janji tibanya Jumat. Harga termurah tidak menutupi pelanggaran deadline Kamis pagi.",
+          "id": "toeic-lr-v1-u2-l3-q6",
+          "stimulusIds": [
+            "toeic-lr-v1-ship-stands-request",
+            "toeic-lr-v1-ship-stands-quotes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toeic-lr-v1-u2-l4",
+      "unitId": "toeic-lr-v1-u2",
+      "title": "Perubahan terakhir sebelum pameran",
+      "description": "Misi mandiri: satukan tiga dokumen baru.",
+      "objective": "Menerapkan strategi pada tiga sumber, membedakan booking lama dari aturan baru, dan mengakui batas informasi.",
+      "competencyIds": ["READ-01", "READ-02", "READ-04", "EXAM-04"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "It is 11:20 on Thursday. Which update keeps the booked delivery time and meets the new entrance rules?",
+          "options": [
+            "Service gate at 09:00 with a designated contact to meet the driver",
+            "Main entrance at 09:00 with a designated contact to meet the driver",
+            "Service gate at 08:00 with a designated contact to meet the driver",
+            "Service gate at 09:00 without anyone meeting the driver"
+          ],
+          "accepted": [
+            "Service gate at 09:00 with a designated contact to meet the driver"
+          ],
+          "explanation": "Booking memberi waktu 09:00; venue mewajibkan service gate dan contact person. Permintaan 11:20 Kamis masih sebelum cutoff perubahan 12:00.",
+          "id": "toeic-lr-v1-u2-l4-q1",
+          "stimulusIds": [
+            "toeic-lr-v1-ship-show-booking",
+            "toeic-lr-v1-ship-show-venue",
+            "toeic-lr-v1-ship-show-carrier"
+          ]
+        },
+        {
+          "kind": "evidence",
+          "prompt": "Temukan kalimat buktinya",
+          "source": "Which sentence makes the main entrance unsuitable for the booked Friday freight delivery?",
+          "accepted": ["toeic-lr-v1-ship-show-venue-s1"],
+          "explanation": "Aturan baru berlaku mulai Jumat 08:00, sebelum delivery 09:00. Main entrance hanya untuk pejalan kaki, jadi booking lama perlu diperbarui.",
+          "id": "toeic-lr-v1-u2-l4-q2",
+          "stimulusIds": [
+            "toeic-lr-v1-ship-show-booking",
+            "toeic-lr-v1-ship-show-venue",
+            "toeic-lr-v1-ship-show-carrier"
+          ],
+          "options": [
+            "toeic-lr-v1-ship-show-booking-s1",
+            "toeic-lr-v1-ship-show-booking-s2",
+            "toeic-lr-v1-ship-show-venue-s1",
+            "toeic-lr-v1-ship-show-venue-s2",
+            "toeic-lr-v1-ship-show-carrier-s1",
+            "toeic-lr-v1-ship-show-carrier-s2"
+          ]
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "Who must meet the driver at the service gate? Use no more than three words from the documents.",
+          "accepted": ["a contact person", "contact person"],
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 3
+          },
+          "explanation": "Venue meminta contact person menemui driver. Nama orangnya tidak ditentukan; jangan mengarang nama atau jabatan yang tidak disebut.",
+          "id": "toeic-lr-v1-u2-l4-q3",
+          "stimulusIds": [
+            "toeic-lr-v1-ship-show-booking",
+            "toeic-lr-v1-ship-show-venue",
+            "toeic-lr-v1-ship-show-carrier"
+          ]
+        },
+        {
+          "kind": "evidence",
+          "prompt": "Temukan kalimat buktinya",
+          "source": "Which sentence establishes the deadline for changing the booked destination?",
+          "accepted": ["toeic-lr-v1-ship-show-carrier-s1"],
+          "explanation": "Carrier menetapkan perubahan route, destination, dan contact paling lambat Kamis 12:00. Jam collection 14:00 bukan batas perubahan.",
+          "id": "toeic-lr-v1-u2-l4-q4",
+          "stimulusIds": [
+            "toeic-lr-v1-ship-show-booking",
+            "toeic-lr-v1-ship-show-venue",
+            "toeic-lr-v1-ship-show-carrier"
+          ],
+          "options": [
+            "toeic-lr-v1-ship-show-booking-s1",
+            "toeic-lr-v1-ship-show-booking-s2",
+            "toeic-lr-v1-ship-show-venue-s1",
+            "toeic-lr-v1-ship-show-venue-s2",
+            "toeic-lr-v1-ship-show-carrier-s1",
+            "toeic-lr-v1-ship-show-carrier-s2"
+          ]
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "The team waits until 12:20 on Thursday to request the new destination. What does the carrier notice support?",
+          "options": [
+            "The change will be processed on Monday, so Friday's revised address is not confirmed",
+            "The Friday delivery is automatically cancelled",
+            "The driver is guaranteed to use the revised address on Friday",
+            "The change deadline applies only to the collection time"
+          ],
+          "accepted": [
+            "The change will be processed on Monday, so Friday's revised address is not confirmed"
+          ],
+          "explanation": "12:20 melewati cutoff 12:00. Notice menyebut proses pada Senin; tidak menyatakan pembatalan otomatis atau menjamin driver memakai alamat baru Jumat.",
+          "id": "toeic-lr-v1-u2-l4-q5",
+          "stimulusIds": [
+            "toeic-lr-v1-ship-show-booking",
+            "toeic-lr-v1-ship-show-venue",
+            "toeic-lr-v1-ship-show-carrier"
+          ]
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Which missing detail prevents the messages from proving that the stand will be ready by 10:30?",
+          "options": [
+            "The time needed to unpack and set up the display cases",
+            "The booked Friday delivery time",
+            "The time the service gate starts accepting freight",
+            "The public opening time of the exhibition"
+          ],
+          "accepted": [
+            "The time needed to unpack and set up the display cases"
+          ],
+          "explanation": "Waktu delivery, akses gate, dan pembukaan tersedia. Durasi unpacking dan setup tidak diberikan; tiba sebelum 10:30 belum membuktikan stand sudah siap.",
+          "id": "toeic-lr-v1-u2-l4-q6",
+          "stimulusIds": [
+            "toeic-lr-v1-ship-show-booking",
+            "toeic-lr-v1-ship-show-venue",
+            "toeic-lr-v1-ship-show-carrier"
+          ]
+        }
+      ]
+    }
+  ]
+}

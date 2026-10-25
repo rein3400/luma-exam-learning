@@ -1,0 +1,41 @@
+# First playable Listening — Phase 7
+
+> Continue the authorized local build directly. Original scripts, installed offline Windows speech voices, existing stack; no new paid service/account, proprietary bank import, public deployment or fake successful media responses. Preserve current live1.6 until full release acceptance.
+
+**Goal:** deliver two original iBT Listening micro-lessons with12 real playable clips, authoritative objective grading and useful post-answer transcripts.
+
+**Architecture:** keep `kind: choice`, add a strict optional audio asset reference. A private manifest owns original script/voice/provenance and content-addressed PCM WAV files under `content/audio/`, never `public/`. Hydrated lessons capture full audio metadata/transcript in immutable attempts. Public questions carry only safe playback metadata; authenticated owner-scoped question audio routes serve exact verified files with native Range/HEAD support. Existing scoring/receipts/reviews stay authoritative.
+
+**Media:** installed Microsoft David Desktop and Microsoft Zira Desktop, en-US, offline System.Speech. Generate mono16-bit22050Hz WAV, inspect real frames/duration/energy/hash, and independently run unprompted local speech recognition where available. Do not force recognition grammar to the expected script or call a synthetic fixture an actual recording. These are labelled synthetic learning clips, not official recordings or a calibrated listening test.
+
+**Workspace:** `qa/v8/`, candidate `qa/v8-dist`, normal-guard fixture4328. No production clock/test endpoint. Current app1.6 and original published objects remain.
+
+## Frozen acceptance
+
+- AU1:12 original scripts/clips, six appropriate-response questions and six short-conversation questions; two lessons/six questions each. No transcript-only Listening claim. Total becomes38 lessons/228 exam challenges; legacy72 remains separate. Original1.6 units/lessons/questions stay intact.
+- AU2: validate manifest structure, unique asset identity, lowercase digest, WAV boundaries/PCM format/frame count/duration, bounded size, non-silence and file/hash equality. Unknown/missing/corrupt references fail closed. Files are addressed by SHA, not caller-supplied paths or remote URLs.
+- AU3: pack publisher permits only declared audio references on choice questions, without simultaneous text stimuli or incompatible metadata. Hydration clones metadata. Public projection excludes script/transcript, answer keys, private paths and voice/internal fields. Single-question feedback may return a copied transcript only after its answer is graded.
+- AU4: owner/auth checks protect playback; question must belong to the owned attempt snapshot. Cross-owner, unknown-question and traversal-shaped requests fail. Completed-question replay remains available to its owner. Genuine audio GET/HEAD/Range bytes/MIME are checked, not merely HTTP200.
+- AU5: media content is pinned by snapshot digest, independent of later catalog edits. A missing/corrupt asset blocks a new grade without step, heart, XP/review or receipt mutation. Exact prior receipts replay before a new media check; restoration permits safe retry. Fault probes use a copied media directory injected only through the internal app factory, never mutate shipping/live audio.
+- AU6: labelled player has no autoplay, actual play/pause/replay and loading/error/retry states. Normal UI waits for actual playback to end before enabling a new answer; this is a learning affordance, not server proof that a human listened. Reload resets unacknowledged playback but preserves server progress. Media errors must not silently turn an activity into guessing. Keyboard/touch controls and320px text/player/feedback must remain readable.
+- AU7: browser drives real production player controls and decodes actual files to natural `ended`, with positive advancing playback time. Do not set currentTime to the end, fake media events, fabricate successful media bytes or disable guards. Traverse every new question across desktop/mobile, including an error/recovery, wrong-answer repetition, transcript feedback, completion and persisted course isolation.
+- AU8: audio dedup resolves to the semantic script, not asset ID/hash/voice. A re-encoding/voice change alone is not new content; different real scripts can support otherwise identical question shapes. Preserve valid copied-source controls and expected duplicate diagnostics.
+- AU9: actual archived1.6 runtime/content creates meaningful progress, review rows and an active attempt for upgrade. All94 native/22 browser identities and their earlier bounded unit scopes remain; old four-lesson word tests must stay scoped to their unit, not consume future appended lessons accidentally. Update only approved count contracts and source-copy dependency closures.
+- AU10: code/content/media internal review, source-bound full gates, clean ZIP install/check/case/build reconciliation and owned backup/cutover/readback precede release. No DB schema change planned; preserve all existing tables, definitions and rows. No disposable learners in live data. Full long curriculum, recording/speaking and open-writing feedback remain unfinished.
+
+## Steps
+
+1. Freeze1.6 ZIP/build and actual server+content fixture; run94 native baseline. Verify installed voices/recognizer and scope before writing assets.
+2. Author private original script draft and local synthesis helper; produce real WAV files in an owned staging directory. Store raw synthesis/recognition evidence separately from published content. Inspect spoken-word recognition without supplied answer bias and retain uncertainty where recognition is imperfect.
+3. TDD `server/audio.js`: genuine admitted WAV plus malformed format/hash/manifest controls. Implement digest-addressed store and metadata resolution, including copied-directory fault controls. Publish only the checked originals.
+4. TDD publisher admission/guards and safe public audio projection. Hydrate copied asset metadata in `server/catalog.js`; preserve all legacy DTOs and grading semantics.
+5. TDD missing iBT unit, append2×6 original choice questions and guides; constrain plausible responses and contextual alternatives. Update coverage wording honestly. Validate all accepted/distractor values and preserve every old object.
+6. TDD protected audio route and new-grade media guard inside the existing transaction. Copy answered transcript into its receipt. Verify Range/HEAD, privacy, owner isolation, immutable media/feedback, failure/no mutation, restoration/replay and reopen.
+7. Exercise actual semantic audio dedup and broaden only the copied-source test dependency closure to include the new module/media assets. Keep known failed harness results separate from behavior defects.
+8. Create actual predecessor upgrade fixture and browser4328 tests. Capture missing-player UI RED before implementing `AudioPrompt` and scoped CSS/Session integration. Actual playback, not response stubs, drives the learner path. Include safe player cleanup on question/step changes and post-answer transcript readability.
+9. Review all12 scripts/questions against real audio, explanations and plausible alternatives. Internal checks/ASR are not independent pedagogy or acoustic certification. Freeze exact expected native/browser IDs and run full content/native/build/browser/audit gates with live bundle untouched.
+10. Document boundaries/version, export original audio and private source manifest without accounts/QA/tool junk, clean install/check/build equality, verify backups and exact owned replacement, then read back loaded catalog/assets/schema/data. Deliver usable preview, not goal completion.
+
+## Intended files
+
+New `server/audio.js`, `src/components/AudioPrompt.jsx`, `src/audio.css`, `content/audio/manifest.json` and digest WAVs; new schema/store/API/content/dedup/upgrade/browser tests and runtime1.6 fixture. Modify `server/content-validation.js`, `server/catalog.js`, `server/grading.js` projection only, `server/learning.js`, internal `createApp` store injection, `src/pages/Session.jsx`, content CLI, iBT pack/coverage and exact test count/scope contracts. Auth policy, review policy, reward rules, production entrypoint and dependencies remain unchanged.

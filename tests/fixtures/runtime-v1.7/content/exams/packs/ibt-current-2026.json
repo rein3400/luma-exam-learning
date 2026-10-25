@@ -1,0 +1,980 @@
+{
+  "courseId": "ibt-current-2026",
+  "revision": "v1",
+  "availability": "preview",
+  "coverageNote": "Pratinjau iBT: Reading, pemulihan kata satu celah, sentence building dan dua lesson Listening mikro dengan audio sintetis Inggris AS. Email/essay panjang, Speaking, Listening lengkap dan skor resmi belum tersedia; bukan simulasi lengkap.",
+  "provenance": "Original Luma authoring; self-checked preview, not official items or independently calibrated course.",
+  "stimuli": [
+    {
+      "id": "ibt-current-2026-v1-cards",
+      "title": "Student services: card collection",
+      "body": "Regular student-card collection is available at the North Desk from Monday to Thursday only, 10 a.m.–2 p.m. Bring a photo ID. Requests for a different collection time must be sent by email before Thursday noon."
+    },
+    {
+      "id": "ibt-current-2026-v1-poster-email",
+      "title": "Instructor email: draft and final poster",
+      "body": "The first poster file you upload is a draft for comments, not the final submission. Please upload that draft by Tuesday at 18:00 so partners have time to review it. The final poster is due on Friday at 18:00 and must include a short source list.",
+      "sentences": [
+        {
+          "id": "ibt-current-2026-v1-poster-email-s1",
+          "text": "The first poster file you upload is a draft for comments, not the final submission."
+        },
+        {
+          "id": "ibt-current-2026-v1-poster-email-s2",
+          "text": "Please upload that draft by Tuesday at 18:00 so partners have time to review it."
+        },
+        {
+          "id": "ibt-current-2026-v1-poster-email-s3",
+          "text": "The final poster is due on Friday at 18:00 and must include a short source list."
+        }
+      ]
+    },
+    {
+      "id": "ibt-current-2026-v1-poster-chat",
+      "title": "Group chat: current progress",
+      "body": "Our group has uploaded the draft, but the source list is still being checked. We will use the partner comments to revise the poster on Wednesday. After that revision, we will upload the final file before Friday's deadline.",
+      "sentences": [
+        {
+          "id": "ibt-current-2026-v1-poster-chat-s1",
+          "text": "Our group has uploaded the draft, but the source list is still being checked."
+        },
+        {
+          "id": "ibt-current-2026-v1-poster-chat-s2",
+          "text": "We will use the partner comments to revise the poster on Wednesday."
+        },
+        {
+          "id": "ibt-current-2026-v1-poster-chat-s3",
+          "text": "After that revision, we will upload the final file before Friday's deadline."
+        }
+      ]
+    },
+    {
+      "id": "ibt-current-2026-v1-modular-a",
+      "title": "Repairable products — paragraph A",
+      "body": "A modular product is made from units that can be replaced separately. If one unit fails, the rest of the product may continue in use after that unit is repaired or replaced.",
+      "sentences": [
+        {
+          "id": "ibt-current-2026-v1-modular-a-s1",
+          "text": "A modular product is made from units that can be replaced separately."
+        },
+        {
+          "id": "ibt-current-2026-v1-modular-a-s2",
+          "text": "If one unit fails, the rest of the product may continue in use after that unit is repaired or replaced."
+        }
+      ]
+    },
+    {
+      "id": "ibt-current-2026-v1-modular-b",
+      "title": "Repairable products — paragraph B",
+      "body": "However, separate units also require connections that must remain reliable during normal use. Adding more joints is therefore not a free benefit; it can introduce additional design and maintenance demands.",
+      "sentences": [
+        {
+          "id": "ibt-current-2026-v1-modular-b-s1",
+          "text": "However, separate units also require connections that must remain reliable during normal use."
+        },
+        {
+          "id": "ibt-current-2026-v1-modular-b-s2",
+          "text": "Adding more joints is therefore not a free benefit; it can introduce additional design and maintenance demands."
+        }
+      ]
+    },
+    {
+      "id": "ibt-current-2026-v1-modular-c",
+      "title": "Repairable products — paragraph C",
+      "body": "Designers need to balance easier repair against those additional requirements. The most suitable arrangement depends on how the product will be used, not on simply maximising the number of parts.",
+      "sentences": [
+        {
+          "id": "ibt-current-2026-v1-modular-c-s1",
+          "text": "Designers need to balance easier repair against those additional requirements."
+        },
+        {
+          "id": "ibt-current-2026-v1-modular-c-s2",
+          "text": "The most suitable arrangement depends on how the product will be used, not on simply maximising the number of parts."
+        }
+      ]
+    },
+    {
+      "id": "ibt-current-2026-v1-writing-workshop",
+      "title": "Peer-writing workshop: participation notice",
+      "body": "Friday's workshop will focus on revising academic paragraphs. Participants should bring one printed paragraph they have written themselves. The tutor will discuss how topic sentences and supporting details work together. Individual grades will not be given during the workshop. Students who cannot attend may request the handout by email. The handout contains a revision checklist, not personal feedback on each student's paragraph.",
+      "sentences": [
+        {
+          "id": "ibt-current-2026-v1-writing-workshop-s1",
+          "text": "Friday's workshop will focus on revising academic paragraphs."
+        },
+        {
+          "id": "ibt-current-2026-v1-writing-workshop-s2",
+          "text": "Participants should bring one printed paragraph they have written themselves."
+        },
+        {
+          "id": "ibt-current-2026-v1-writing-workshop-s3",
+          "text": "The tutor will discuss how topic sentences and supporting details work together."
+        },
+        {
+          "id": "ibt-current-2026-v1-writing-workshop-s4",
+          "text": "Individual grades will not be given during the workshop."
+        },
+        {
+          "id": "ibt-current-2026-v1-writing-workshop-s5",
+          "text": "Students who cannot attend may request the handout by email."
+        },
+        {
+          "id": "ibt-current-2026-v1-writing-workshop-s6",
+          "text": "The handout contains a revision checklist, not personal feedback on each student's paragraph."
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "ibt-current-2026-v1-u1",
+      "title": "Misi di kampus",
+      "subtitle": "Baca ketentuan, lalu susun respons yang masuk akal.",
+      "guide": "Baca semua syarat sebelum memilih rencana. Hari, jam dan dokumen sama-sama penting. Untuk membangun kalimat, cocokkan struktur dengan tujuan: bertanya, meminta, atau menjelaskan. Ini latihan belajar, bukan replika ujian atau prediksi skor.",
+      "color": "blue"
+    },
+    {
+      "id": "ibt-current-2026-v1-u2",
+      "title": "Kata pulih, pesan terbaca",
+      "subtitle": "Gunakan konteks, bentuk kata, tujuan pesan, dan hubungan gagasan.",
+      "guide": "Untuk pemulihan kata, bagian awal tetap ditampilkan: ketik hanya huruf yang hilang, bukan seluruh kata. Misalnya book + s membentuk books bila konteks membutuhkan jamak. Baca sebelum dan sesudah celah; cari jenis kata dan makna yang sesuai. Pada pesan kampus, pisahkan draft dari final serta permintaan dari hasil yang dijamin. Pada passage akademik, cari definisi, manfaat, batas, dan simpulan. Latihan satu celah ini bukan task multi-gap/adaptive utuh, simulasi section, atau prediksi skor. Susun respons sesuai konteks dan gunakan semua kata yang disediakan.",
+      "color": "blue"
+    },
+    {
+      "id": "ibt-current-2026-v1-u3",
+      "title": "Dari suara ke makna",
+      "subtitle": "Tanggapi maksud ujaran lalu tangkap detail percakapan kampus.",
+      "guide": "Dengarkan audio sampai selesai sebelum menjawab. Kamu boleh memutar ulang; tidak ada autoplay. Pilih respons atau detail yang sesuai konteks, bukan sekadar kata yang terdengar sama. Transkrip muncul sesudah jawaban dinilai. Semua rekaman memakai suara sintetis Inggris AS; ini latihan mikro dengan pilihan tertulis, bukan aturan pemutaran, simulasi section atau penilaian Listening resmi.",
+      "color": "violet"
+    }
+  ],
+  "lessons": [
+    {
+      "title": "Ambil kartu mahasiswa",
+      "description": "Gabungkan beberapa syarat sebuah notice.",
+      "objective": "Memilih tindakan yang memenuhi seluruh ketentuan dan membedakan informasi yang belum disebut.",
+      "competencyIds": ["READ-01", "READ-02", "EXAM-01"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Which regular collection plan follows every instruction?",
+          "options": [
+            "Friday at 11 a.m. without ID",
+            "Thursday at 10:30 a.m. with photo ID",
+            "Monday at 3 p.m. with photo ID",
+            "Saturday at noon with photo ID"
+          ],
+          "accepted": ["Thursday at 10:30 a.m. with photo ID"],
+          "explanation": "Kamis termasuk hari layanan, 10.30 berada dalam jam layanan, dan photo ID memenuhi syarat dokumen.",
+          "stimulusIds": ["ibt-current-2026-v1-cards"],
+          "id": "ibt-current-2026-v1-u1-l1-q1"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "What is the stated deadline for requesting a different collection time?",
+          "options": [
+            "Friday afternoon",
+            "Thursday at 2 p.m.",
+            "Before Thursday noon",
+            "After the collection week"
+          ],
+          "accepted": ["Before Thursday noon"],
+          "explanation": "Teks menyebut before Thursday noon, bukan akhir jam layanan pukul 2.",
+          "stimulusIds": ["ibt-current-2026-v1-cards"],
+          "id": "ibt-current-2026-v1-u1-l1-q2"
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "Where are cards collected? Use no more than two words.",
+          "accepted": ["north desk"],
+          "explanation": "North Desk adalah lokasi pengambilan yang disebutkan secara eksplisit.",
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 2
+          },
+          "stimulusIds": ["ibt-current-2026-v1-cards"],
+          "id": "ibt-current-2026-v1-u1-l1-q3"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "What must a student bring?",
+          "options": [
+            "A printed timetable",
+            "A payment receipt",
+            "A library book",
+            "A photo ID"
+          ],
+          "accepted": ["A photo ID"],
+          "explanation": "Instruksinya Bring a photo ID. Dokumen lain tidak disebut sebagai persyaratan.",
+          "stimulusIds": ["ibt-current-2026-v1-cards"],
+          "id": "ibt-current-2026-v1-u1-l1-q4"
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "How should a different collection time be requested? Use one word.",
+          "accepted": ["email"],
+          "explanation": "Permintaan perubahan waktu harus dikirim melalui email, sesuai kalimat terakhir.",
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "stimulusIds": ["ibt-current-2026-v1-cards"],
+          "id": "ibt-current-2026-v1-u1-l1-q5"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Can a friend collect a card for its owner?",
+          "options": [
+            "Yes, without any identification",
+            "No, friends are always prohibited",
+            "The notice does not say",
+            "Only on Fridays"
+          ],
+          "accepted": ["The notice does not say"],
+          "explanation": "Notice tidak menjelaskan pengambilan oleh orang lain. Tidak disebut bukan berarti diizinkan atau dilarang.",
+          "stimulusIds": ["ibt-current-2026-v1-cards"],
+          "id": "ibt-current-2026-v1-u1-l1-q6"
+        }
+      ],
+      "id": "ibt-current-2026-v1-u1-l1",
+      "unitId": "ibt-current-2026-v1-u1"
+    },
+    {
+      "title": "Respons yang tepat konteks",
+      "description": "Rangkai kalimat dan pertanyaan yang berguna.",
+      "objective": "Menyusun respons gramatikal dengan tujuan komunikasi yang jelas.",
+      "competencyIds": ["WRITE-01", "LEX-03", "LEX-04"],
+      "questions": [
+        {
+          "kind": "arrange",
+          "prompt": "Susun respons yang tepat",
+          "source": "Where can I collect my card? Reply beginning with You.",
+          "tokens": [
+            "can",
+            "collect",
+            "it",
+            "at",
+            "the",
+            "North",
+            "Desk.",
+            "You"
+          ],
+          "accepted": ["You can collect it at the North Desk."],
+          "explanation": "Jawaban memakai You can + verb dasar collect, lalu lokasi. It menggantikan my card dari pertanyaan.",
+          "id": "ibt-current-2026-v1-u1-l2-q1"
+        },
+        {
+          "kind": "arrange",
+          "prompt": "Susun respons yang tepat",
+          "source": "How should I request another time? Reply beginning with You.",
+          "tokens": ["should", "email", "the", "student", "office.", "You"],
+          "accepted": ["You should email the student office."],
+          "explanation": "Setelah should, gunakan verb dasar email. The student office adalah pihak yang menerima pesan.",
+          "id": "ibt-current-2026-v1-u1-l2-q2"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Which question uses the correct embedded word order?",
+          "options": [
+            "Could you tell me when does the desk open?",
+            "Could you tell me when the desk opens?",
+            "Could you tell me when opens the desk?",
+            "Could you tell me when the desk opening?"
+          ],
+          "accepted": ["Could you tell me when the desk opens?"],
+          "explanation": "Di dalam could you tell me ..., klausa when memakai urutan subject lalu verb: the desk opens.",
+          "id": "ibt-current-2026-v1-u1-l2-q3"
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "Complete with one word: I am writing ___ request a different collection time.",
+          "accepted": ["to"],
+          "explanation": "To request menjelaskan tujuan menulis. Bentuk ini memakai to diikuti verb dasar request.",
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "id": "ibt-current-2026-v1-u1-l2-q4"
+        },
+        {
+          "kind": "arrange",
+          "prompt": "Susun respons yang tepat",
+          "source": "Why are you unavailable? Start with I.",
+          "tokens": [
+            "have",
+            "a",
+            "class",
+            "during",
+            "the",
+            "collection",
+            "hours.",
+            "I"
+          ],
+          "accepted": ["I have a class during the collection hours."],
+          "explanation": "Have a class menjelaskan benturan jadwal. During the collection hours menunjukkan kapan benturan itu terjadi.",
+          "id": "ibt-current-2026-v1-u1-l2-q5"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Which sentence asks whether another person may collect your card?",
+          "options": [
+            "I collected my card yesterday.",
+            "The collection desk is on campus.",
+            "My friend likes visiting the office.",
+            "May a friend collect my card on my behalf?"
+          ],
+          "accepted": ["May a friend collect my card on my behalf?"],
+          "explanation": "May a friend ...? meminta izin. On my behalf menjelaskan bahwa teman itu mewakili pemilik kartu.",
+          "id": "ibt-current-2026-v1-u1-l2-q6"
+        }
+      ],
+      "id": "ibt-current-2026-v1-u1-l2",
+      "unitId": "ibt-current-2026-v1-u1"
+    },
+    {
+      "id": "ibt-current-2026-v1-u2-l1",
+      "unitId": "ibt-current-2026-v1-u2",
+      "title": "Potongan kata, konteks utuh",
+      "description": "Bentuk dan makna membantu memulihkan satu kata.",
+      "objective": "Memakai konteks dan pola gramatikal untuk melengkapi bagian akhir kata.",
+      "competencyIds": ["LEX-01", "LEX-03", "READ-01", "EXAM-01"],
+      "questions": [
+        {
+          "kind": "word",
+          "prompt": "Pulihkan kata dari konteks",
+          "source": "The library has rooms for different activities. One room is a quiet {{word}} area where students read notes and prepare for exams. Group conversations take place elsewhere.",
+          "completion": {
+            "prefix": "stu",
+            "missingLetters": 2
+          },
+          "accepted": ["study"],
+          "explanation": "Stu + dy membentuk study. Membaca catatan dan menyiapkan ujian menjelaskan fungsi area tersebut.",
+          "id": "ibt-current-2026-v1-u2-l1-q1"
+        },
+        {
+          "kind": "word",
+          "prompt": "Pulihkan kata dari konteks",
+          "source": "A timetable states when activities happen; a floor {{word}} shows the positions of rooms and doors. The architect uses this drawing to explain the building's layout.",
+          "completion": {
+            "prefix": "pl",
+            "missingLetters": 2
+          },
+          "accepted": ["plan"],
+          "explanation": "Floor plan adalah gambar tata letak. Pl + an membentuk noun plan; konteksnya posisi ruangan, bukan jadwal.",
+          "id": "ibt-current-2026-v1-u2-l1-q2"
+        },
+        {
+          "kind": "word",
+          "prompt": "Pulihkan kata dari konteks",
+          "source": "To compare the two rooms, the technician will {{word}} their temperatures with the same digital thermometer. The readings will be recorded at noon.",
+          "completion": {
+            "prefix": "mea",
+            "missingLetters": 4
+          },
+          "accepted": ["measure"],
+          "explanation": "Will diikuti verb dasar. Mea + sure membentuk measure, tindakan mengukur suhu memakai thermometer.",
+          "id": "ibt-current-2026-v1-u2-l1-q3"
+        },
+        {
+          "kind": "word",
+          "prompt": "Pulihkan kata dari konteks",
+          "source": "Students describe the bus service as {{word}} because it arrives on schedule almost every day. They can usually depend on it to get them to morning classes.",
+          "completion": {
+            "prefix": "reli",
+            "missingLetters": 4
+          },
+          "accepted": ["reliable"],
+          "explanation": "Reli + able membentuk adjective reliable: dapat diandalkan. Reliable menjelaskan service; reliably adalah adverb dan tidak cocok sebagai pelengkap di sini.",
+          "id": "ibt-current-2026-v1-u2-l1-q4"
+        },
+        {
+          "kind": "word",
+          "prompt": "Pulihkan kata dari konteks",
+          "source": "The original photographs are {{word}} from direct sunlight by special covers. Without this barrier, bright light could damage their colours over time.",
+          "completion": {
+            "prefix": "prot",
+            "missingLetters": 5
+          },
+          "accepted": ["protected"],
+          "explanation": "Are + protected membentuk passive. Prot + ected menjelaskan perlindungan oleh covers, bukan sifat protective.",
+          "id": "ibt-current-2026-v1-u2-l1-q5"
+        },
+        {
+          "kind": "word",
+          "prompt": "Pulihkan kata dari konteks",
+          "source": "The researcher wrote down several {{word}} during the field visit. These notes described what she saw, rather than explaining why it happened. They will be compared with notes from later visits.",
+          "completion": {
+            "prefix": "observ",
+            "missingLetters": 6
+          },
+          "accepted": ["observations"],
+          "explanation": "Several membutuhkan noun jamak. Observ + ations membentuk observations, catatan tentang apa yang dilihat, bukan penjelasan sebab.",
+          "id": "ibt-current-2026-v1-u2-l1-q6"
+        }
+      ]
+    },
+    {
+      "id": "ibt-current-2026-v1-u2-l2",
+      "unitId": "ibt-current-2026-v1-u2",
+      "title": "Pesan kampus: tujuan dan tindakan",
+      "description": "Baca peran setiap unggahan, bukan tenggat saja.",
+      "objective": "Menghubungkan tujuan instruksi, tahapan kerja, dan informasi dua pesan.",
+      "competencyIds": ["READ-01", "READ-02", "READ-04", "LEX-01"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Why does the instructor request the draft by Tuesday?",
+          "options": [
+            "To replace the final submission deadline",
+            "To remove the need for a source list",
+            "To confirm attendance at a meeting",
+            "To give partners time to review it"
+          ],
+          "accepted": ["To give partners time to review it"],
+          "explanation": "So partners have time to review it menyatakan tujuan langsung. Draft untuk komentar bukan final assignment.",
+          "id": "ibt-current-2026-v1-u2-l2-q1",
+          "stimulusIds": [
+            "ibt-current-2026-v1-poster-email",
+            "ibt-current-2026-v1-poster-chat"
+          ]
+        },
+        {
+          "kind": "evidence",
+          "prompt": "Temukan kalimat buktinya",
+          "source": "Which sentence explicitly says the first upload is not the final submission?",
+          "accepted": ["ibt-current-2026-v1-poster-email-s1"],
+          "explanation": "Kalimat pertama membedakan draft for comments dari final submission; mengunggah satu file belum menyelesaikan seluruh tugas.",
+          "id": "ibt-current-2026-v1-u2-l2-q2",
+          "stimulusIds": [
+            "ibt-current-2026-v1-poster-email",
+            "ibt-current-2026-v1-poster-chat"
+          ],
+          "options": [
+            "ibt-current-2026-v1-poster-email-s1",
+            "ibt-current-2026-v1-poster-email-s2",
+            "ibt-current-2026-v1-poster-email-s3",
+            "ibt-current-2026-v1-poster-chat-s1",
+            "ibt-current-2026-v1-poster-chat-s2",
+            "ibt-current-2026-v1-poster-chat-s3"
+          ]
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "According to the group chat, what will the group do with the partner comments?",
+          "options": [
+            "Ask the instructor to cancel the assignment",
+            "Use them to revise the poster on Wednesday",
+            "Replace the source list with an attendance form",
+            "Discard them without changing the poster"
+          ],
+          "accepted": ["Use them to revise the poster on Wednesday"],
+          "explanation": "Chat menyatakan use the partner comments to revise. Ini rencana revisi, bukan bukti bahwa final file sudah diunggah.",
+          "id": "ibt-current-2026-v1-u2-l2-q3",
+          "stimulusIds": [
+            "ibt-current-2026-v1-poster-email",
+            "ibt-current-2026-v1-poster-chat"
+          ]
+        },
+        {
+          "kind": "text",
+          "prompt": "Salin kata yang diminta",
+          "source": "What is the day of the final submission deadline? Copy one word from the instructor's email.",
+          "accepted": ["Friday"],
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "explanation": "Friday adalah hari tenggat final; Tuesday berlaku untuk draft. Soal meminta hari, bukan angka jam.",
+          "id": "ibt-current-2026-v1-u2-l2-q4",
+          "stimulusIds": [
+            "ibt-current-2026-v1-poster-email",
+            "ibt-current-2026-v1-poster-chat"
+          ]
+        },
+        {
+          "kind": "word",
+          "prompt": "Pulihkan kata dari konteks",
+          "source": "The group will make a {{word}} of the poster after reading the partner comments. This updated version will incorporate changes rather than reusing the draft unchanged.",
+          "completion": {
+            "prefix": "revi",
+            "missingLetters": 4
+          },
+          "accepted": ["revision"],
+          "explanation": "Revi + sion membentuk revision, sebuah versi yang telah diubah. A ... of dan updated version memerlukan noun, bukan verb revise atau orang reviewer.",
+          "id": "ibt-current-2026-v1-u2-l2-q5"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Which statement is justified by both messages?",
+          "options": [
+            "The source list has already been fully checked",
+            "The final poster was uploaded on Tuesday",
+            "Uploading the draft does not complete the whole assignment",
+            "Partner comments are no longer needed"
+          ],
+          "accepted": [
+            "Uploading the draft does not complete the whole assignment"
+          ],
+          "explanation": "Email memisahkan draft dan final; chat masih merencanakan revisi serta unggahan final. Jangan menganggap satu tahap sebagai seluruh tugas.",
+          "id": "ibt-current-2026-v1-u2-l2-q6",
+          "stimulusIds": [
+            "ibt-current-2026-v1-poster-email",
+            "ibt-current-2026-v1-poster-chat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ibt-current-2026-v1-u2-l3",
+      "unitId": "ibt-current-2026-v1-u2",
+      "title": "Gagasan akademik dan fungsinya",
+      "description": "Cari manfaat, batas, dan peran suatu paragraf.",
+      "objective": "Mengenali tujuan teks, fungsi contoh, vocabulary dalam konteks dan paraphrase yang menjaga batas klaim.",
+      "competencyIds": ["READ-01", "READ-03", "LEX-01", "LEX-04"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "What is the main purpose of the passage?",
+          "options": [
+            "To explain a design trade-off in making products easier to repair",
+            "To show that damaged products can never be repaired",
+            "To list prices of replacement components",
+            "To prove that the largest number of parts is always best"
+          ],
+          "accepted": [
+            "To explain a design trade-off in making products easier to repair"
+          ],
+          "explanation": "Passage menjelaskan manfaat unit terpisah serta tuntutan tambahan. Penutup meminta keseimbangan, bukan satu aturan selalu benar.",
+          "id": "ibt-current-2026-v1-u2-l3-q1",
+          "stimulusIds": [
+            "ibt-current-2026-v1-modular-a",
+            "ibt-current-2026-v1-modular-b",
+            "ibt-current-2026-v1-modular-c"
+          ]
+        },
+        {
+          "kind": "evidence",
+          "prompt": "Temukan kalimat buktinya",
+          "source": "Which sentence gives the basic definition of a modular product?",
+          "accepted": ["ibt-current-2026-v1-modular-a-s1"],
+          "explanation": "Definisi menyebut units that can be replaced separately. Kalimat sesudahnya menjelaskan manfaat potensial dari definisi itu.",
+          "id": "ibt-current-2026-v1-u2-l3-q2",
+          "stimulusIds": [
+            "ibt-current-2026-v1-modular-a",
+            "ibt-current-2026-v1-modular-b",
+            "ibt-current-2026-v1-modular-c"
+          ],
+          "options": [
+            "ibt-current-2026-v1-modular-a-s1",
+            "ibt-current-2026-v1-modular-a-s2",
+            "ibt-current-2026-v1-modular-b-s1",
+            "ibt-current-2026-v1-modular-b-s2",
+            "ibt-current-2026-v1-modular-c-s1",
+            "ibt-current-2026-v1-modular-c-s2"
+          ]
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "In paragraph B, demands most nearly means…",
+          "options": [
+            "spoken commands",
+            "requirements",
+            "faulty products",
+            "customer orders"
+          ],
+          "accepted": ["requirements"],
+          "explanation": "Design and maintenance demands berarti tuntutan atau requirements pekerjaan tersebut; bukan pesanan pelanggan atau perintah lisan.",
+          "id": "ibt-current-2026-v1-u2-l3-q3",
+          "stimulusIds": [
+            "ibt-current-2026-v1-modular-a",
+            "ibt-current-2026-v1-modular-b",
+            "ibt-current-2026-v1-modular-c"
+          ]
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Why does the author discuss connections in paragraph B?",
+          "options": [
+            "To prove that every connection will fail",
+            "To claim that repairable products need no maintenance",
+            "To show a constraint that accompanies separate replaceable units",
+            "To introduce a timetable for product delivery"
+          ],
+          "accepted": [
+            "To show a constraint that accompanies separate replaceable units"
+          ],
+          "explanation": "However menambahkan sisi pembatas: connections harus andal. Teks tidak mengatakan semuanya pasti gagal.",
+          "id": "ibt-current-2026-v1-u2-l3-q4",
+          "stimulusIds": [
+            "ibt-current-2026-v1-modular-a",
+            "ibt-current-2026-v1-modular-b",
+            "ibt-current-2026-v1-modular-c"
+          ]
+        },
+        {
+          "kind": "word",
+          "prompt": "Pulihkan kata dari konteks",
+          "source": "A modular machine is built from separate {{word}}. These parts can be replaced individually rather than discarding the entire machine.",
+          "completion": {
+            "prefix": "compon",
+            "missingLetters": 4
+          },
+          "accepted": ["components"],
+          "explanation": "Compon + ents membentuk components, bagian-bagian penyusun. Bentuk jamak sesuai separate dan These parts.",
+          "id": "ibt-current-2026-v1-u2-l3-q5"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Which sentence best restates the last sentence without strengthening its claim?",
+          "options": [
+            "The best arrangement depends on the product's intended use, not just on having the largest number of parts",
+            "Fewer components are always better for every product",
+            "All products should use identical unit arrangements",
+            "Repair needs should never influence design"
+          ],
+          "accepted": [
+            "The best arrangement depends on the product's intended use, not just on having the largest number of parts"
+          ],
+          "explanation": "Paraphrase mempertahankan ketergantungan pada penggunaan. Always, never, dan identical mengubah simpulan menjadi klaim yang tidak diberikan.",
+          "id": "ibt-current-2026-v1-u2-l3-q6",
+          "stimulusIds": [
+            "ibt-current-2026-v1-modular-a",
+            "ibt-current-2026-v1-modular-b",
+            "ibt-current-2026-v1-modular-c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ibt-current-2026-v1-u2-l4",
+      "unitId": "ibt-current-2026-v1-u2",
+      "title": "Rangkai respons dari informasi",
+      "description": "Bangun kalimat yang benar tanpa menjanjikan hal di luar pesan.",
+      "objective": "Mengambil instruksi lalu menyusun respons serta pertanyaan yang sesuai konteks.",
+      "competencyIds": ["READ-01", "WRITE-01", "LEX-03", "EXAM-04"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "What should a participant bring?",
+          "options": [
+            "Only an attendance card",
+            "A printed grade from a previous workshop",
+            "A full book written by the tutor",
+            "One printed paragraph written by that participant"
+          ],
+          "accepted": ["One printed paragraph written by that participant"],
+          "explanation": "Notice meminta one printed paragraph yang ditulis peserta sendiri, bukan paragraf orang lain atau bukti nilai.",
+          "id": "ibt-current-2026-v1-u2-l4-q1",
+          "stimulusIds": ["ibt-current-2026-v1-writing-workshop"]
+        },
+        {
+          "kind": "evidence",
+          "prompt": "Temukan kalimat buktinya",
+          "source": "Which sentence explicitly rules out individual grading during the workshop?",
+          "accepted": ["ibt-current-2026-v1-writing-workshop-s4"],
+          "explanation": "Individual grades will not be given membatasi kegiatan workshop. Jangan menganggap latihan revisi otomatis menghasilkan nilai individual.",
+          "id": "ibt-current-2026-v1-u2-l4-q2",
+          "stimulusIds": ["ibt-current-2026-v1-writing-workshop"],
+          "options": [
+            "ibt-current-2026-v1-writing-workshop-s1",
+            "ibt-current-2026-v1-writing-workshop-s2",
+            "ibt-current-2026-v1-writing-workshop-s3",
+            "ibt-current-2026-v1-writing-workshop-s4",
+            "ibt-current-2026-v1-writing-workshop-s5",
+            "ibt-current-2026-v1-writing-workshop-s6"
+          ]
+        },
+        {
+          "kind": "arrange",
+          "prompt": "Susun kalimat sesuai petunjuk",
+          "source": "You cannot attend. Give the available request option, beginning with You can, and keep the if-clause last.",
+          "accepted": ["You can request the handout if you cannot attend."],
+          "explanation": "Can request menyatakan opsi meminta, bukan jaminan penerimaan atau nilai. If you cannot attend mempertahankan kondisi yang disebut.",
+          "id": "ibt-current-2026-v1-u2-l4-q3",
+          "stimulusIds": ["ibt-current-2026-v1-writing-workshop"],
+          "tokens": [
+            "handout",
+            "if",
+            "You",
+            "you",
+            "cannot",
+            "can",
+            "attend.",
+            "the",
+            "request"
+          ]
+        },
+        {
+          "kind": "arrange",
+          "prompt": "Susun kalimat sesuai petunjuk",
+          "source": "Ask politely about the workshop's focus. Start with Could you tell me and put what immediately after me.",
+          "accepted": ["Could you tell me what the workshop will cover?"],
+          "explanation": "Bagian what the workshop will cover memakai urutan subject–verb dalam pertanyaan tertanam, bukan what will the workshop cover.",
+          "id": "ibt-current-2026-v1-u2-l4-q4",
+          "stimulusIds": ["ibt-current-2026-v1-writing-workshop"],
+          "tokens": [
+            "Could",
+            "the",
+            "cover?",
+            "tell",
+            "what",
+            "me",
+            "will",
+            "you",
+            "workshop"
+          ]
+        },
+        {
+          "kind": "word",
+          "prompt": "Pulihkan kata dari konteks",
+          "source": "The tutor can discuss general writing principles, but the handout does not provide personal {{word}} on a student's paragraph. It offers a checklist for self-revision instead.",
+          "completion": {
+            "prefix": "feed",
+            "missingLetters": 4
+          },
+          "accepted": ["feedback"],
+          "explanation": "Feed + back membentuk feedback, masukan tentang pekerjaan. Checklist umum tidak sama dengan masukan personal pada paragraf tiap peserta.",
+          "id": "ibt-current-2026-v1-u2-l4-q5"
+        },
+        {
+          "kind": "text",
+          "prompt": "Salin kata yang diminta",
+          "source": "What does the handout contain? Copy one or two consecutive words from the notice.",
+          "accepted": ["revision checklist", "checklist"],
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 2
+          },
+          "explanation": "Revision checklist menyebut sumber yang disediakan. Checklist juga diterima; personal feedback justru secara eksplisit tidak termasuk.",
+          "id": "ibt-current-2026-v1-u2-l4-q6",
+          "stimulusIds": ["ibt-current-2026-v1-writing-workshop"]
+        }
+      ]
+    },
+    {
+      "id": "ibt-current-2026-v1-u3-l1",
+      "unitId": "ibt-current-2026-v1-u3",
+      "title": "Dengar maksud, pilih balasan",
+      "description": "Dari permintaan sopan ke respons yang relevan.",
+      "objective": "Membedakan tujuan pertanyaan/pernyataan dan memilih respons yang sesuai.",
+      "competencyIds": ["LIST-03", "LEX-04"],
+      "questions": [
+        {
+          "id": "ibt-current-2026-v1-u3-l1-q1",
+          "kind": "choice",
+          "prompt": "Dengarkan, lalu pilih jawaban yang paling sesuai.",
+          "source": "Choose the most appropriate response.",
+          "audio": {
+            "assetId": "ibt-current-2026-v1-u3-l1-q1-audio"
+          },
+          "options": [
+            "Sure, I'll keep one for you.",
+            "The seats were delivered last month.",
+            "The room is near the cafeteria."
+          ],
+          "accepted": ["Sure, I'll keep one for you."],
+          "explanation": "Permintaan save me a seat membutuhkan persetujuan menyisihkan tempat. Dua jawaban lain hanya mengulang kata terkait tempat."
+        },
+        {
+          "id": "ibt-current-2026-v1-u3-l1-q2",
+          "kind": "choice",
+          "prompt": "Dengarkan, lalu pilih jawaban yang paling sesuai.",
+          "source": "Choose the most appropriate response.",
+          "audio": {
+            "assetId": "ibt-current-2026-v1-u3-l1-q2-audio"
+          },
+          "options": [
+            "The desk is made of wood.",
+            "I'll check whether it belongs to me.",
+            "Blue is my favourite colour."
+          ],
+          "accepted": ["I'll check whether it belongs to me."],
+          "explanation": "Informasi barang tertinggal ditanggapi dengan memeriksa kepemilikan. Warna favorit dan bahan meja tidak menindaklanjuti maksud pesan."
+        },
+        {
+          "id": "ibt-current-2026-v1-u3-l1-q3",
+          "kind": "choice",
+          "prompt": "Dengarkan, lalu pilih jawaban yang paling sesuai.",
+          "source": "Choose the most appropriate response.",
+          "audio": {
+            "assetId": "ibt-current-2026-v1-u3-l1-q3-audio"
+          },
+          "options": [
+            "The projection screen is white.",
+            "I took a bus this morning.",
+            "Only for the afternoon session."
+          ],
+          "accepted": ["Only for the afternoon session."],
+          "explanation": "Pertanyaan menawarkan dua waktu penggunaan. Pilih respons yang memilih salah satunya, bukan sekadar menyebut morning atau screen."
+        },
+        {
+          "id": "ibt-current-2026-v1-u3-l1-q4",
+          "kind": "choice",
+          "prompt": "Dengarkan, lalu pilih jawaban yang paling sesuai.",
+          "source": "Choose the most appropriate response.",
+          "audio": {
+            "assetId": "ibt-current-2026-v1-u3-l1-q4-audio"
+          },
+          "options": [
+            "I'll bring some more from the storeroom.",
+            "The entrance closes at six.",
+            "Please print your name on the form."
+          ],
+          "accepted": ["I'll bring some more from the storeroom."],
+          "explanation": "Run out of paper menyatakan masalah persediaan. Membawakan kertas menanggapi masalah itu; pintu masuk dan instruksi nama bukan solusi yang dimaksud."
+        },
+        {
+          "id": "ibt-current-2026-v1-u3-l1-q5",
+          "kind": "choice",
+          "prompt": "Dengarkan, lalu pilih jawaban yang paling sesuai.",
+          "source": "Choose the most appropriate response.",
+          "audio": {
+            "assetId": "ibt-current-2026-v1-u3-l1-q5-audio"
+          },
+          "options": [
+            "I sat there yesterday.",
+            "Not at all. Let me move it.",
+            "The shop sells travel bags."
+          ],
+          "accepted": ["Not at all. Let me move it."],
+          "explanation": "Would you mind adalah permintaan sopan. Not at all diikuti tindakan memindahkan tas menyatakan kesediaan, bukan penolakan."
+        },
+        {
+          "id": "ibt-current-2026-v1-u3-l1-q6",
+          "kind": "choice",
+          "prompt": "Dengarkan, lalu pilih jawaban yang paling sesuai.",
+          "source": "Choose the most appropriate response.",
+          "audio": {
+            "assetId": "ibt-current-2026-v1-u3-l1-q6-audio"
+          },
+          "options": [
+            "I'd like to order some coffee.",
+            "The train arrived on time.",
+            "Yes. They said I can collect it today."
+          ],
+          "accepted": ["Yes. They said I can collect it today."],
+          "explanation": "Pertanyaan meminta kabar pesanan buku. Informasi bisa mengambilnya hari ini relevan; order dan arrived pada konteks lain tidak cukup."
+        }
+      ]
+    },
+    {
+      "id": "ibt-current-2026-v1-u3-l2",
+      "unitId": "ibt-current-2026-v1-u3",
+      "title": "Percakapan pendek, detail penting",
+      "description": "Bedakan usulan, waktu, batas peminjaman dan keputusan.",
+      "objective": "Menangkap informasi eksplisit, usulan dan maksud sederhana dari dua pembicara.",
+      "competencyIds": ["LIST-02", "LIST-03"],
+      "questions": [
+        {
+          "id": "ibt-current-2026-v1-u3-l2-q1",
+          "kind": "choice",
+          "prompt": "Dengarkan, lalu pilih jawaban yang paling sesuai.",
+          "source": "Where does the second speaker suggest meeting?",
+          "audio": {
+            "assetId": "ibt-current-2026-v1-u3-l2-q1-audio"
+          },
+          "options": [
+            "In the courtyard",
+            "In the study room",
+            "In the cafeteria"
+          ],
+          "accepted": ["In the courtyard"],
+          "explanation": "Pembicara kedua mengusulkan courtyard karena study room sedang dibersihkan. Soal meminta usulan lokasi, bukan menganggap kesepakatan sudah dikonfirmasi."
+        },
+        {
+          "id": "ibt-current-2026-v1-u3-l2-q2",
+          "kind": "choice",
+          "prompt": "Dengarkan, lalu pilih jawaban yang paling sesuai.",
+          "source": "What alternative does the second speaker suggest?",
+          "audio": {
+            "assetId": "ibt-current-2026-v1-u3-l2-q2-audio"
+          },
+          "options": [
+            "Wait until the next day",
+            "Send the report by email",
+            "Print two copies of the report"
+          ],
+          "accepted": ["Send the report by email"],
+          "explanation": "Email the file adalah cara pengiriman alternatif yang disebut. Janji konfirmasi penerimaan bukan pernyataan bahwa file sudah diterima."
+        },
+        {
+          "id": "ibt-current-2026-v1-u3-l2-q3",
+          "kind": "choice",
+          "prompt": "Dengarkan, lalu pilih jawaban yang paling sesuai.",
+          "source": "When does registration open?",
+          "audio": {
+            "assetId": "ibt-current-2026-v1-u3-l2-q3-audio"
+          },
+          "options": ["3:00 p.m.", "3:30 p.m.", "2:30 p.m."],
+          "accepted": ["2:30 p.m."],
+          "explanation": "Two thirty in the afternoon adalah waktu registrasi. Pukul tiga tetap untuk lecture; bedakan kegiatan yang ditanyakan."
+        },
+        {
+          "id": "ibt-current-2026-v1-u3-l2-q4",
+          "kind": "choice",
+          "prompt": "Dengarkan, lalu pilih jawaban yang paling sesuai.",
+          "source": "Which copy may be borrowed?",
+          "audio": {
+            "assetId": "ibt-current-2026-v1-u3-l2-q4-audio"
+          },
+          "options": [
+            "Another copy on the ground floor",
+            "The reference copy that must stay in the library",
+            "Neither copy"
+          ],
+          "accepted": ["Another copy on the ground floor"],
+          "explanation": "Batas this copy tidak berlaku untuk semua dictionary. Another one on the ground floor secara eksplisit boleh dipinjam."
+        },
+        {
+          "id": "ibt-current-2026-v1-u3-l2-q5",
+          "kind": "choice",
+          "prompt": "Dengarkan, lalu pilih jawaban yang paling sesuai.",
+          "source": "What does the second speaker mean?",
+          "audio": {
+            "assetId": "ibt-current-2026-v1-u3-l2-q5-audio"
+          },
+          "options": [
+            "A ticket has already been bought.",
+            "The decision depends on a work schedule.",
+            "The concert has been cancelled."
+          ],
+          "accepted": ["The decision depends on a work schedule."],
+          "explanation": "Not yet dan before I decide menunjukkan keputusan belum dibuat. Tidak ada pernyataan pembelian tiket atau pembatalan acara."
+        },
+        {
+          "id": "ibt-current-2026-v1-u3-l2-q6",
+          "kind": "choice",
+          "prompt": "Dengarkan, lalu pilih jawaban yang paling sesuai.",
+          "source": "What would the second speaker improve?",
+          "audio": {
+            "assetId": "ibt-current-2026-v1-u3-l2-q6-audio"
+          },
+          "options": [
+            "The length of the presentation",
+            "The number of slides",
+            "Transitions between speakers"
+          ],
+          "accepted": ["Transitions between speakers"],
+          "explanation": "Handovers between speakers adalah peralihan antarpenyaji. Finished on time tidak menyatakan presentasi perlu diperpanjang; slides tidak dibahas."
+        }
+      ]
+    }
+  ]
+}

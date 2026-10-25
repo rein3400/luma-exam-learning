@@ -1,0 +1,190 @@
+{
+  "courseId": "itp-level-1",
+  "revision": "v1",
+  "availability": "preview",
+  "coverageNote": "Pratinjau starter: subject–verb agreement dan Reading. Listening serta kurikulum Level 1 lengkap belum tersedia.",
+  "provenance": "Original Luma authoring; self-checked preview, not official items or independently calibrated course.",
+  "stimuli": [
+    {
+      "id": "itp-level-1-v1-garden",
+      "title": "Catatan riset taman",
+      "body": "Researchers at Northfield College monitored a campus garden for six weeks. They counted butterflies at the same time each morning. In the second week, volunteers added native flowers to one section; another section was left unchanged. More butterfly visits were recorded in the planted section by the end of the study. The researchers described this as an observation, not proof that the flowers alone caused the increase. Weather conditions were not measured."
+    }
+  ],
+  "units": [
+    {
+      "id": "itp-level-1-v1-u1",
+      "title": "Inti kalimat, inti bacaan",
+      "subtitle": "Temukan penentu jawaban, bukan kata yang paling dekat.",
+      "guide": "Cari head subject sebelum memilih verba. Frasa seperti of the documents menerangkan noun utama, bukan menggantikannya. Saat membaca, pisahkan apa yang diamati dari kesimpulan yang belum dibuktikan.",
+      "color": "green"
+    }
+  ],
+  "lessons": [
+    {
+      "title": "Jebakan kata terdekat",
+      "description": "Pisahkan subject dari modifier.",
+      "objective": "Mengidentifikasi head subject dan memilih agreement yang cocok.",
+      "competencyIds": ["LEX-02", "LEX-03"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "The keys to the cabinet ___ on the desk.",
+          "options": ["is", "are", "was", "being"],
+          "accepted": ["are"],
+          "explanation": "Head subject-nya keys, bukan cabinet. Karena keys plural, gunakan are.",
+          "id": "itp-level-1-v1-u1-l1-q1"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "The list of required documents ___ on the portal.",
+          "options": ["are", "is", "be", "being"],
+          "accepted": ["is"],
+          "explanation": "List adalah noun utama yang singular. Documents berada di dalam frasa of required documents.",
+          "id": "itp-level-1-v1-u1-l1-q2"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Each of the applicants ___ a confirmation email.",
+          "options": ["receive", "receiving", "to receive", "receives"],
+          "accepted": ["receives"],
+          "explanation": "Each menjadi inti subject singular. Applicants tidak mengubah agreement dengan each.",
+          "id": "itp-level-1-v1-u1-l1-q3"
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "The results of the survey are available online. Copy the head subject (one word).",
+          "accepted": ["results"],
+          "explanation": "Results merupakan inti subject. Of the survey adalah modifier yang menjelaskan hasil apa.",
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 1
+          },
+          "id": "itp-level-1-v1-u1-l1-q4"
+        },
+        {
+          "kind": "arrange",
+          "prompt": "Susun respons yang tepat",
+          "source": "Where is the application form? Start with The.",
+          "tokens": ["application", "form", "is", "on", "the", "desk.", "The"],
+          "accepted": ["The application form is on the desk."],
+          "explanation": "The application form adalah subject singular, diikuti is dan keterangan lokasi on the desk.",
+          "id": "itp-level-1-v1-u1-l1-q5"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "The students who attend the seminar ___ notes.",
+          "options": ["takes", "taking", "take", "to take"],
+          "accepted": ["take"],
+          "explanation": "Students adalah subject plural. Who attend the seminar menerangkan students; verb utamanya take.",
+          "id": "itp-level-1-v1-u1-l1-q6"
+        }
+      ],
+      "id": "itp-level-1-v1-u1-l1",
+      "unitId": "itp-level-1-v1-u1"
+    },
+    {
+      "title": "Bukti sebelum kesimpulan",
+      "description": "Baca temuan tanpa menambah klaim.",
+      "objective": "Membedakan informasi eksplisit, referent dan kesimpulan yang didukung.",
+      "competencyIds": ["READ-01", "READ-02", "LEX-01"],
+      "questions": [
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "What is the main purpose of the passage?",
+          "options": [
+            "To prove that weather never matters",
+            "To report observations from a garden study",
+            "To advertise a flower shop",
+            "To explain how butterflies are classified"
+          ],
+          "accepted": ["To report observations from a garden study"],
+          "explanation": "Teks menjelaskan prosedur dan hasil pengamatan, sekaligus batas kesimpulannya. Tidak ada iklan atau klasifikasi.",
+          "stimulusIds": ["itp-level-1-v1-garden"],
+          "id": "itp-level-1-v1-u1-l2-q1"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Why was counting at the same time each morning useful?",
+          "options": [
+            "It kept one part of the observation procedure consistent",
+            "It guaranteed that flowers caused the increase",
+            "It removed the need to record visits",
+            "It measured every weather condition"
+          ],
+          "accepted": [
+            "It kept one part of the observation procedure consistent"
+          ],
+          "explanation": "Waktu yang tetap menjaga satu bagian prosedur konsisten. Itu tidak membuktikan sebab tunggal atau mengukur cuaca.",
+          "stimulusIds": ["itp-level-1-v1-garden"],
+          "id": "itp-level-1-v1-u1-l2-q2"
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "Who does They refer to in the second sentence? Use no more than two words.",
+          "accepted": ["researchers", "the researchers"],
+          "explanation": "They merujuk pada researchers yang diperkenalkan pada kalimat pertama, bukan volunteers yang muncul kemudian.",
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 2
+          },
+          "stimulusIds": ["itp-level-1-v1-garden"],
+          "id": "itp-level-1-v1-u1-l2-q3"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "In this passage, unchanged most nearly means…",
+          "options": [
+            "counted twice",
+            "newly planted",
+            "not altered",
+            "closed to visitors"
+          ],
+          "accepted": ["not altered"],
+          "explanation": "Unchanged berarti tidak diubah. Bagian pembanding tidak diberi tambahan bunga seperti bagian lainnya.",
+          "stimulusIds": ["itp-level-1-v1-garden"],
+          "id": "itp-level-1-v1-u1-l2-q4"
+        },
+        {
+          "kind": "text",
+          "prompt": "Jawab singkat sesuai instruksi",
+          "source": "What conditions were not measured? Use no more than two words.",
+          "accepted": ["weather", "weather conditions"],
+          "explanation": "Kalimat terakhir menyatakan bahwa weather conditions tidak diukur.",
+          "answerPolicy": {
+            "normalization": "case-space",
+            "maxWords": 2
+          },
+          "stimulusIds": ["itp-level-1-v1-garden"],
+          "id": "itp-level-1-v1-u1-l2-q5"
+        },
+        {
+          "kind": "choice",
+          "prompt": "Pilih jawaban yang paling tepat",
+          "source": "Which conclusion is supported?",
+          "options": [
+            "The flowers alone definitely caused the increase",
+            "Weather had no effect on butterfly visits",
+            "No butterflies visited the unchanged section",
+            "The observations do not prove one definite cause"
+          ],
+          "accepted": ["The observations do not prove one definite cause"],
+          "explanation": "Peneliti secara eksplisit menyebut hasil sebagai observasi, bukan bukti bahwa bunga sendiri menyebabkan kenaikan.",
+          "stimulusIds": ["itp-level-1-v1-garden"],
+          "id": "itp-level-1-v1-u1-l2-q6"
+        }
+      ],
+      "id": "itp-level-1-v1-u1-l2",
+      "unitId": "itp-level-1-v1-u1"
+    }
+  ]
+}

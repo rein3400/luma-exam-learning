@@ -1,0 +1,3 @@
+# Preserve archived fixture/release byte identities across Git checkouts.
+* -text
+*.wav binary

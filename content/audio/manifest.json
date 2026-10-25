@@ -1,0 +1,1181 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "id": "ibt-current-2026-v1-u3-l1-q1-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "Could you save me a seat near the front of the room?"
+        }
+      ],
+      "sha256": "7246ae900576a6c97e7010255569ba22d2369b761d187dfc19220f8e6b4e7dc8",
+      "durationMs": 3504,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "ibt-current-2026-v1-u3-l1-q2-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft Zira Desktop",
+          "text": "Someone has left a blue notebook on the reception desk."
+        }
+      ],
+      "sha256": "0aa7b2331014ec5ffc872f67893dd2f419f20586c3f4de4467075a57ba50ed92",
+      "durationMs": 3998,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "ibt-current-2026-v1-u3-l1-q3-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "Do you need the projector for the morning session or the afternoon one?"
+        }
+      ],
+      "sha256": "dc91a0273a4b5fbf17e475dac618155cc0f9f22d3f93d115e72c7541d01bf52c",
+      "durationMs": 4499,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "ibt-current-2026-v1-u3-l1-q4-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft Zira Desktop",
+          "text": "The printer near the entrance has run out of paper."
+        }
+      ],
+      "sha256": "36a89370e230a81bc9eaac625f0af3b10a476b7dfc60d80f1e2190a534f0c554",
+      "durationMs": 3428,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "ibt-current-2026-v1-u3-l1-q5-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "Would you mind moving your bag so I can sit here?"
+        }
+      ],
+      "sha256": "3987f26f8197655dbe80d5da524f5587a56d8769f4af96f9593f54c5c6aef60d",
+      "durationMs": 3564,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "ibt-current-2026-v1-u3-l1-q6-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft Zira Desktop",
+          "text": "Did the bookshop say whether your order has arrived?"
+        }
+      ],
+      "sha256": "be72ab77cd01122eeeda07209d97432d28c90f86eeb0d01aab094997aebd6fb6",
+      "durationMs": 3628,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "ibt-current-2026-v1-u3-l2-q1-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "Are we still meeting in the study room at two?"
+        },
+        {
+          "speaker": "Speaker 2",
+          "voice": "Microsoft Zira Desktop",
+          "text": "The room is being cleaned then. Let's use the courtyard at the same time."
+        }
+      ],
+      "sha256": "ab680383bbdadb186ac63d127a11893d6dbf16007c376ad7eca7246ba1365d10",
+      "durationMs": 8802,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "ibt-current-2026-v1-u3-l2-q2-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "I can't upload my report. The portal keeps showing an error."
+        },
+        {
+          "speaker": "Speaker 2",
+          "voice": "Microsoft Zira Desktop",
+          "text": "Email the file to me before noon. I'll confirm when I receive it."
+        }
+      ],
+      "sha256": "94110b2f219c3fc8d2b0bdd55a0cc24c54005773854f591e46b796a76f1756d3",
+      "durationMs": 10477,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "ibt-current-2026-v1-u3-l2-q3-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "I thought the guest lecture started at three."
+        },
+        {
+          "speaker": "Speaker 2",
+          "voice": "Microsoft Zira Desktop",
+          "text": "Registration opens at two thirty in the afternoon. The lecture still begins at three."
+        }
+      ],
+      "sha256": "187367ebe4e1413282cc3c4ed72f47787ccb667cfd4bbb36722171b181cdf5ca",
+      "durationMs": 9582,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "ibt-current-2026-v1-u3-l2-q4-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "Can I take this dictionary home?"
+        },
+        {
+          "speaker": "Speaker 2",
+          "voice": "Microsoft Zira Desktop",
+          "text": "This copy stays in the library, but there's another one on the ground floor that you can borrow."
+        }
+      ],
+      "sha256": "c4c25b6efca451e375e0451fd85ffae2c7e68dfe8aee0ae68d03b3aba746b7eb",
+      "durationMs": 8792,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "ibt-current-2026-v1-u3-l2-q5-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "Did you buy a ticket for Saturday's concert?"
+        },
+        {
+          "speaker": "Speaker 2",
+          "voice": "Microsoft Zira Desktop",
+          "text": "Not yet. I'm waiting for my work schedule before I decide."
+        }
+      ],
+      "sha256": "ba040cbdecedef83cf66ad9154fd16d3c504325f2129c8b61bdd8d8a6e626a16",
+      "durationMs": 8442,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "ibt-current-2026-v1-u3-l2-q6-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "How was your group presentation in class?"
+        },
+        {
+          "speaker": "Speaker 2",
+          "voice": "Microsoft Zira Desktop",
+          "text": "We finished on time, but next time I'd rehearse the handovers between speakers more."
+        }
+      ],
+      "sha256": "609c7bb80ef28b63ffbf6588d98290490c0966ac3c905fc18753c7f9b6cc01bc",
+      "durationMs": 9342,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "toeic-lr-v1-u3-l1-q1-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "Who will show the new staff how to use the scheduling system?"
+        }
+      ],
+      "sha256": "6542e24ec09c9e6444778e4c5ce585bbd814583aa55eaddfe6d12c491eea3e3a",
+      "durationMs": 4209,
+      "provenance": "Original Luma workplace English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "toeic-lr-v1-u3-l1-q2-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "Where should I leave the visitor badges after the event?"
+        }
+      ],
+      "sha256": "acc2dbe8b50ea467cc37b20f880fcb1d9a3c870c98fd2d80c6c4ab412b229df5",
+      "durationMs": 3754,
+      "provenance": "Original Luma workplace English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "toeic-lr-v1-u3-l1-q3-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft Zira Desktop",
+          "text": "Why hasn't the revised price list been sent to the sales team yet?"
+        }
+      ],
+      "sha256": "9e90a0b21888e424064876ace45c3a2ea6f0865155a948513ba80d24baf22feb",
+      "durationMs": 4568,
+      "provenance": "Original Luma workplace English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "toeic-lr-v1-u3-l1-q4-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "Can you cover the information desk during my lunch break?"
+        }
+      ],
+      "sha256": "a5f4c5a4863554ca2f869e599e8f263d31c8383f84edd389efe5eeeced775bab",
+      "durationMs": 3979,
+      "provenance": "Original Luma workplace English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "toeic-lr-v1-u3-l1-q5-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft Zira Desktop",
+          "text": "Do you know when the replacement parts will arrive?"
+        }
+      ],
+      "sha256": "056ed7f0288da15f5269aee492ff3ceba3f8e9f14a05c387420bf5419454be08",
+      "durationMs": 3598,
+      "provenance": "Original Luma workplace English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "toeic-lr-v1-u3-l1-q6-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "Should we reserve a larger meeting room for the product demonstration?"
+        }
+      ],
+      "sha256": "5f701b3eaeaaea6fa5a8c12bf536a83de5eb9cfcb028096a9355a9405232aca7",
+      "durationMs": 4484,
+      "provenance": "Original Luma workplace English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "toeic-lr-v1-u3-l2-q1-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft Zira Desktop",
+          "text": "Hello, this is the recruitment office. Your interview will take place by video, not at our downtown office. The start time is still ten in the morning. Please reply to the invitation email so that we can send you the video link."
+        }
+      ],
+      "sha256": "85843020186bebc9ac3ba9fa67f7eef098f0212369dbf32c70edca9f5eacf195",
+      "durationMs": 16161,
+      "provenance": "Original Luma workplace English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "toeic-lr-v1-u3-l2-q2-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "Attention passengers for the airport shuttle. Because maintenance is taking place beside platform two, today's shuttle will leave from platform four. The departure time is unchanged. Passengers who already have tickets can go straight to platform four; everyone else should buy a ticket at the main counter."
+        }
+      ],
+      "sha256": "3bf0371d419489831082a236bd9806f149439f583e872c05802b89488d8255e9",
+      "durationMs": 20626,
+      "provenance": "Original Luma workplace English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "toeic-lr-v1-u3-l2-q3-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft Zira Desktop",
+          "text": "A quick reminder for staff attending tomorrow's inventory workshop: please bring a fully charged laptop. We will practise with a sample stock list during the session. Paper handouts will be supplied, but there will not be enough wall sockets for everyone to charge a device."
+        }
+      ],
+      "sha256": "af5b533fef5a7f1381daa7313b0b46f1c304ff090cd8b5aa7c7f08d33e220f52",
+      "durationMs": 17515,
+      "provenance": "Original Luma workplace English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "toeic-lr-v1-u3-l2-q4-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "This is a message from the equipment service desk. The technician has inspected your office scanner, but the repair is not finished. A replacement sensor must be fitted first. We expect the part tomorrow and will call you when the scanner is ready to collect. Please wait for that call before visiting."
+        }
+      ],
+      "sha256": "e90fa4a4f580399edfcf9d0a85bda254eaeecb3936a87f8d8839c5d44b1bea1d",
+      "durationMs": 19846,
+      "provenance": "Original Luma workplace English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "toeic-lr-v1-u3-l2-q5-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft Zira Desktop",
+          "text": "Welcome to the design studio. Today, the display area is open to all visitors, but the production room is restricted to staff. If you would like to see how the prototypes are made, a short demonstration will take place in the display area after the introductory presentation."
+        }
+      ],
+      "sha256": "4fc78021dc55439092913e37f83a9afcdcd0b9fe5d815c532d45dace96c51331",
+      "durationMs": 17931,
+      "provenance": "Original Luma workplace English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "toeic-lr-v1-u3-l2-q6-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "Thank you for your interest in our business lunch service. We have set aside a table for your group, but the reservation is not final yet. To confirm it, please return the menu choices by Wednesday afternoon. Once we receive them, we will email the final booking details."
+        }
+      ],
+      "sha256": "592a4d7b2b5b324a89e5a215fe32ba6ea5810c02a1c6ac13741959561f1110a8",
+      "durationMs": 18766,
+      "provenance": "Original Luma workplace English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "ielts-academic-v1-u3-l1-q1-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft Zira Desktop",
+          "text": "Where will the drawing class meet?"
+        },
+        {
+          "speaker": "Speaker 2",
+          "voice": "Microsoft David Desktop",
+          "text": "Our drawing class meets in the gallery, beside the old staircase. Look for the small sign at the entrance."
+        }
+      ],
+      "sha256": "25044eb2604a7e394a41571a43498252a112124539f35c1b3fa34ad42d2cbaed",
+      "durationMs": 10452,
+      "provenance": "Original Luma IELTS-skill practice script; synthetic installed Windows System.Speech voices named in turns, rate0, mono16-bit22050Hz. No official recording or voice-engine binary."
+    },
+    {
+      "id": "ielts-academic-v1-u3-l1-q2-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft Zira Desktop",
+          "text": "What should I bring to the pottery session?"
+        },
+        {
+          "speaker": "Speaker 2",
+          "voice": "Microsoft David Desktop",
+          "text": "For the hands-on pottery session, please bring an apron. We provide the clay and all the tools, so you don't need to buy anything else."
+        }
+      ],
+      "sha256": "d41bb9445687f876d0cf3a5cb4fbe66eb1acf817d183558bd8c5ad7c87d93047",
+      "durationMs": 12726,
+      "provenance": "Original Luma IELTS-skill practice script; synthetic installed Windows System.Speech voices named in turns, rate0, mono16-bit22050Hz. No official recording or voice-engine binary."
+    },
+    {
+      "id": "ielts-academic-v1-u3-l1-q3-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft Zira Desktop",
+          "text": "What equipment can I borrow to record my interview?"
+        },
+        {
+          "speaker": "Speaker 2",
+          "voice": "Microsoft David Desktop",
+          "text": "You can borrow a microphone from the media desk. Headphones are available too, but the microphone is the item that captures the voices."
+        }
+      ],
+      "sha256": "fbd10b25d58fe2f95773b8e0a6ada34a528d3812525ffc36be2ecbc8c98a69d9",
+      "durationMs": 12921,
+      "provenance": "Original Luma IELTS-skill practice script; synthetic installed Windows System.Speech voices named in turns, rate0, mono16-bit22050Hz. No official recording or voice-engine binary."
+    },
+    {
+      "id": "ielts-academic-v1-u3-l1-q4-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft Zira Desktop",
+          "text": "Which material should we use for the practice model?"
+        },
+        {
+          "speaker": "Speaker 2",
+          "voice": "Microsoft David Desktop",
+          "text": "Build the practice model from cardboard rather than wood. It is light enough to cut with classroom scissors."
+        }
+      ],
+      "sha256": "19ecf97194773c5313c3ca20c90e684f9338afaae0d8fc0defa8c8da988f3484",
+      "durationMs": 10831,
+      "provenance": "Original Luma IELTS-skill practice script; synthetic installed Windows System.Speech voices named in turns, rate0, mono16-bit22050Hz. No official recording or voice-engine binary."
+    },
+    {
+      "id": "ielts-academic-v1-u3-l1-q5-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft Zira Desktop",
+          "text": "What is this week's student survey about?"
+        },
+        {
+          "speaker": "Speaker 2",
+          "voice": "Microsoft David Desktop",
+          "text": "This week's student survey is about transport. We want to learn how people travel to the campus, not how often they visit the sports centre."
+        }
+      ],
+      "sha256": "22a3d3d6c88cf14ece0ef5af131150ac254db3292234e4ebf07e0771b1cc3ef3",
+      "durationMs": 12556,
+      "provenance": "Original Luma IELTS-skill practice script; synthetic installed Windows System.Speech voices named in turns, rate0, mono16-bit22050Hz. No official recording or voice-engine binary."
+    },
+    {
+      "id": "ielts-academic-v1-u3-l1-q6-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft Zira Desktop",
+          "text": "How will we work during tomorrow's speaking practice?"
+        },
+        {
+          "speaker": "Speaker 2",
+          "voice": "Microsoft David Desktop",
+          "text": "For the speaking practice, you will work in pairs. Each person will interview one partner, then introduce that partner to the group."
+        }
+      ],
+      "sha256": "518a3a80c1937cd3e71ecf6832757bd32059f9eb635ea1f40ec69833d19ba3d8",
+      "durationMs": 13036,
+      "provenance": "Original Luma IELTS-skill practice script; synthetic installed Windows System.Speech voices named in turns, rate0, mono16-bit22050Hz. No official recording or voice-engine binary."
+    },
+    {
+      "id": "ielts-academic-v1-u3-l2-q1-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "You may have seen Thursday on the draft timetable, but the project outline is actually due on Wednesday. The Thursday slot is for discussing feedback, not handing in the outline."
+        }
+      ],
+      "sha256": "66e1224f6447a06b718d5d2a97ad3634e8e81ed9d6b4b3840039d19de887aa60",
+      "durationMs": 12152,
+      "provenance": "Original Luma IELTS-skill practice script; synthetic installed Windows System.Speech voices named in turns, rate0, mono16-bit22050Hz. No official recording or voice-engine binary."
+    },
+    {
+      "id": "ielts-academic-v1-u3-l2-q2-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "Our group originally planned to use questionnaires. After the pilot, we decided to collect the main data through interviews instead, because participants needed space to explain their answers."
+        }
+      ],
+      "sha256": "bb65856f77cd8908064827e0ae87e64320e302b2fa79b66530c4c626f5f29570",
+      "durationMs": 12597,
+      "provenance": "Original Luma IELTS-skill practice script; synthetic installed Windows System.Speech voices named in turns, rate0, mono16-bit22050Hz. No official recording or voice-engine binary."
+    },
+    {
+      "id": "ielts-academic-v1-u3-l2-q3-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "Before the seminar, you only need to read the abstract of the article. Do not spend the evening reading the whole paper; we will examine the methods together in class."
+        }
+      ],
+      "sha256": "aba97f3b71ac01d44418c92c075d7c30dccfbbfeefcb44fb054b4eef8b3c53ea",
+      "durationMs": 11073,
+      "provenance": "Original Luma IELTS-skill practice script; synthetic installed Windows System.Speech voices named in turns, rate0, mono16-bit22050Hz. No official recording or voice-engine binary."
+    },
+    {
+      "id": "ielts-academic-v1-u3-l2-q4-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "Our experiment compares plants grown under different amounts of light. To make the comparison fair, keep the temperature the same for every group. The light level is the factor we will change."
+        }
+      ],
+      "sha256": "2c802bf254cdd7d9144196466981a0cf30076079bfa996165c4e269fee83a564",
+      "durationMs": 12717,
+      "provenance": "Original Luma IELTS-skill practice script; synthetic installed Windows System.Speech voices named in turns, rate0, mono16-bit22050Hz. No official recording or voice-engine binary."
+    },
+    {
+      "id": "ielts-academic-v1-u3-l2-q5-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "The slides can wait until we agree on the main argument. First, send me an outline so I can check the order of your points. Once that structure is clear, we can choose the images."
+        }
+      ],
+      "sha256": "eff8db4c49dc5e5bc0789ab405fa2b102018d077bb260bd34464fbec690a64cd",
+      "durationMs": 13142,
+      "provenance": "Original Luma IELTS-skill practice script; synthetic installed Windows System.Speech voices named in turns, rate0, mono16-bit22050Hz. No official recording or voice-engine binary."
+    },
+    {
+      "id": "ielts-academic-v1-u3-l2-q6-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "Last year, the course ended with an essay. This term, however, you will present your findings as a poster. You still need to cite your sources, but there is no separate essay to hand in."
+        }
+      ],
+      "sha256": "788eeb26bdf6e88b3972084870789968de7844ca012ffa681eebd2073cc04f23",
+      "durationMs": 13948,
+      "provenance": "Original Luma IELTS-skill practice script; synthetic installed Windows System.Speech voices named in turns, rate0, mono16-bit22050Hz. No official recording or voice-engine binary."
+    },
+    {
+      "id": "ielts-general-training-v1-u3-l1-q1-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft Zira Desktop",
+          "text": "Where can I get a form to join the walking club?"
+        },
+        {
+          "speaker": "Speaker 2",
+          "voice": "Microsoft David Desktop",
+          "text": "You can collect a form at reception. Fill it in before you speak to the club leader, who will be waiting in the hall."
+        }
+      ],
+      "sha256": "76a2f9b6876f2d03bf44d94c205d047ddf688800b4392a71c285da6fb329543b",
+      "durationMs": 11466,
+      "provenance": "Original Luma IELTS-skill practice script; synthetic installed Windows System.Speech voices named in turns, rate0, mono16-bit22050Hz. No official recording or voice-engine binary."
+    },
+    {
+      "id": "ielts-general-training-v1-u3-l1-q2-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft Zira Desktop",
+          "text": "Do I need to bring anything to use the shared laundry?"
+        },
+        {
+          "speaker": "Speaker 2",
+          "voice": "Microsoft David Desktop",
+          "text": "Please bring your own detergent. The washing machines are available to residents, but we do not supply the product used to wash your clothes."
+        }
+      ],
+      "sha256": "f2ff03a078f4ceccc7e0814244c20e7ca84c2c9032fadee7afa126a256ef9730",
+      "durationMs": 13076,
+      "provenance": "Original Luma IELTS-skill practice script; synthetic installed Windows System.Speech voices named in turns, rate0, mono16-bit22050Hz. No official recording or voice-engine binary."
+    },
+    {
+      "id": "ielts-general-training-v1-u3-l1-q3-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft Zira Desktop",
+          "text": "Which part of your jacket needs repairing?"
+        },
+        {
+          "speaker": "Speaker 2",
+          "voice": "Microsoft David Desktop",
+          "text": "The zipper is broken. The buttons are fine, and there are no holes in the sleeves, so only the zipper needs attention."
+        }
+      ],
+      "sha256": "8d489973fc85c372538377029bfbf22f17b4e6afc942317dfe039b5f61fb8469",
+      "durationMs": 11687,
+      "provenance": "Original Luma IELTS-skill practice script; synthetic installed Windows System.Speech voices named in turns, rate0, mono16-bit22050Hz. No official recording or voice-engine binary."
+    },
+    {
+      "id": "ielts-general-training-v1-u3-l1-q4-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft Zira Desktop",
+          "text": "Which day is the beginners' swimming class?"
+        },
+        {
+          "speaker": "Speaker 2",
+          "voice": "Microsoft David Desktop",
+          "text": "The beginners' class is on Sunday. Saturday is reserved for the experienced group, so please join the Sunday session if you are just starting."
+        }
+      ],
+      "sha256": "11422800299f126dab860c175501aab6c7101c7cbe60207481af7c76abaad6f6",
+      "durationMs": 13012,
+      "provenance": "Original Luma IELTS-skill practice script; synthetic installed Windows System.Speech voices named in turns, rate0, mono16-bit22050Hz. No official recording or voice-engine binary."
+    },
+    {
+      "id": "ielts-general-training-v1-u3-l1-q5-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft Zira Desktop",
+          "text": "Who has the spare key to the storage cupboard?"
+        },
+        {
+          "speaker": "Speaker 2",
+          "voice": "Microsoft David Desktop",
+          "text": "The spare key is held by the caretaker. You can find that person in the small office beside the lift during the afternoon."
+        }
+      ],
+      "sha256": "2751622d4374a7708bd56ff6636330661d73b259954252bc5009b585b94b2ed7",
+      "durationMs": 11412,
+      "provenance": "Original Luma IELTS-skill practice script; synthetic installed Windows System.Speech voices named in turns, rate0, mono16-bit22050Hz. No official recording or voice-engine binary."
+    },
+    {
+      "id": "ielts-general-training-v1-u3-l1-q6-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft Zira Desktop",
+          "text": "Which meal would you like for the trip?"
+        },
+        {
+          "speaker": "Speaker 2",
+          "voice": "Microsoft David Desktop",
+          "text": "For my meal, please choose the vegetarian option. I eat eggs and dairy products, but I don't eat meat or fish."
+        }
+      ],
+      "sha256": "c376f87260431c021761c4424c3a04bc6f1950a5ca341643f6853572e8624761",
+      "durationMs": 11522,
+      "provenance": "Original Luma IELTS-skill practice script; synthetic installed Windows System.Speech voices named in turns, rate0, mono16-bit22050Hz. No official recording or voice-engine binary."
+    },
+    {
+      "id": "ielts-general-training-v1-u3-l2-q1-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "The west entrance is closed while the steps are being repaired. During the work, all visitors should use the east entrance. The south door remains for staff only."
+        }
+      ],
+      "sha256": "58eae521081fe6b23b13f0cf882c83b8307db88778fe3103e9c4662cfab64fe5",
+      "durationMs": 11418,
+      "provenance": "Original Luma IELTS-skill practice script; synthetic installed Windows System.Speech voices named in turns, rate0, mono16-bit22050Hz. No official recording or voice-engine binary."
+    },
+    {
+      "id": "ielts-general-training-v1-u3-l2-q2-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "When you return the borrowed equipment, bring your receipt if you want the deposit refunded. A membership card identifies you, but it cannot replace the receipt for the refund."
+        }
+      ],
+      "sha256": "3765acd0b3801ebacb586828e45ec8d235bd167e85f0d81f05356f4c2057dddd",
+      "durationMs": 11517,
+      "provenance": "Original Luma IELTS-skill practice script; synthetic installed Windows System.Speech voices named in turns, rate0, mono16-bit22050Hz. No official recording or voice-engine binary."
+    },
+    {
+      "id": "ielts-general-training-v1-u3-l2-q3-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "We will repair the windows next month, after the current work is complete. The roof must be repaired first because rainwater is getting into the building. The window work can safely wait until then."
+        }
+      ],
+      "sha256": "1605e3e6402c402dacd2b8371a0fea8be89ea897403d928b22f85f4b8a4b6d79",
+      "durationMs": 13097,
+      "provenance": "Original Luma IELTS-skill practice script; synthetic installed Windows System.Speech voices named in turns, rate0, mono16-bit22050Hz. No official recording or voice-engine binary."
+    },
+    {
+      "id": "ielts-general-training-v1-u3-l2-q4-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "Please do not leave the parcel on the porch, even if someone is at home. The package contains supplies for the workshop, and we have cleared a space for it inside the garage."
+        }
+      ],
+      "sha256": "8b4b4326194ba4384b4a254e49afe1d882c83ba15fa5dc835542e5f2dc5ecfe1",
+      "durationMs": 11667,
+      "provenance": "Original Luma IELTS-skill practice script; synthetic installed Windows System.Speech voices named in turns, rate0, mono16-bit22050Hz. No official recording or voice-engine binary."
+    },
+    {
+      "id": "ielts-general-training-v1-u3-l2-q5-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "The usual meeting point is the fountain, but if it rains, wait inside the shelter near the gate. The guide will check that shelter before beginning the walk."
+        }
+      ],
+      "sha256": "fa18e7e8fc0ed2be564d6ce885709038bca187e3c8d190f5eadd49cebd1304d9",
+      "durationMs": 10218,
+      "provenance": "Original Luma IELTS-skill practice script; synthetic installed Windows System.Speech voices named in turns, rate0, mono16-bit22050Hz. No official recording or voice-engine binary."
+    },
+    {
+      "id": "ielts-general-training-v1-u3-l2-q6-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "Your membership fee has already been paid, but before you borrow an electric bicycle, you must attend a briefing. The staff will explain the controls and local rules during that session. Helmets are provided when you collect the bicycle."
+        }
+      ],
+      "sha256": "61a058462c64b1992f10d6906f5c30f42e85515e35732b14ce6aca5553db8e95",
+      "durationMs": 15637,
+      "provenance": "Original Luma IELTS-skill practice script; synthetic installed Windows System.Speech voices named in turns, rate0, mono16-bit22050Hz. No official recording or voice-engine binary."
+    },
+    {
+      "id": "itp-level-2-v1-u3-l1-q1-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "The computer room is open every weekday except Wednesday."
+        }
+      ],
+      "sha256": "2abfc29d7d5a62b1a880200382b4ac5c4988188a3a55f797c79deb72fc625a8d",
+      "durationMs": 4074,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "itp-level-2-v1-u3-l1-q2-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "I have already sent the message, but I haven't received a reply yet."
+        }
+      ],
+      "sha256": "cb774e13fe069787d061153445175ff0c74fb5be65dd8fec7486812dac897364",
+      "durationMs": 4909,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "itp-level-2-v1-u3-l1-q3-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft Zira Desktop",
+          "text": "Please put your name at the top of the sheet."
+        }
+      ],
+      "sha256": "d3455a0863a8ceb8d6bb794ca0d7ce731612e89bc0f568ef272fa09e6050d12f",
+      "durationMs": 3153,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "itp-level-2-v1-u3-l1-q4-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "The walk to the museum takes less time than the walk to the stadium."
+        }
+      ],
+      "sha256": "5396f54260fdf03ed96ee83249519c92464186a15708b52cefc7a94e88b58ce9",
+      "durationMs": 4424,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "itp-level-2-v1-u3-l1-q5-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft Zira Desktop",
+          "text": "You can borrow my dictionary until the end of today's class."
+        }
+      ],
+      "sha256": "a917d2e2dbe3b06b327769e7d88c9375fdd7ca405ab5becc92a12d36eeb2350d",
+      "durationMs": 4233,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "itp-level-2-v1-u3-l1-q6-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft Zira Desktop",
+          "text": "I used to take the bus to school, but now I walk."
+        }
+      ],
+      "sha256": "8bb1bbe45f52160cce1c2cdb46c1727d4cc8235a126b7ce099f0a126f2d5cf82",
+      "durationMs": 4133,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "itp-level-2-v1-u3-l2-q1-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft Zira Desktop",
+          "text": "Are we having lunch in the garden?"
+        },
+        {
+          "speaker": "Speaker 2",
+          "voice": "Microsoft David Desktop",
+          "text": "No, the tables are wet. Let's eat in the hall."
+        },
+        {
+          "speaker": "Narrator",
+          "voice": "Microsoft David Desktop",
+          "text": "Where will the speakers have lunch?"
+        }
+      ],
+      "sha256": "a45162157f2162edf15ac26d9d5ee40b42abe6a03e0e187e0018c36553535ca2",
+      "durationMs": 10062,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "itp-level-2-v1-u3-l2-q2-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "Does the study group start at three?"
+        },
+        {
+          "speaker": "Speaker 2",
+          "voice": "Microsoft Zira Desktop",
+          "text": "At four today. The teacher has a meeting at three."
+        },
+        {
+          "speaker": "Narrator",
+          "voice": "Microsoft Zira Desktop",
+          "text": "When does the study group start today?"
+        }
+      ],
+      "sha256": "b24a1c341e1f27344fa9b8e8391a89b89d466f7edeac67cfd657b991b95a7791",
+      "durationMs": 10212,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "itp-level-2-v1-u3-l2-q3-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft Zira Desktop",
+          "text": "Do you have everything for art class?"
+        },
+        {
+          "speaker": "Speaker 2",
+          "voice": "Microsoft David Desktop",
+          "text": "I have my pencils, but I left my paper at home. I'll buy a pad at the shop."
+        },
+        {
+          "speaker": "Narrator",
+          "voice": "Microsoft David Desktop",
+          "text": "What will the second speaker do next?"
+        }
+      ],
+      "sha256": "dc1b3a6045f5dceced986d41975876dae492f09a7ed2e05b6243c11f4d21e065",
+      "durationMs": 12597,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "itp-level-2-v1-u3-l2-q4-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft Zira Desktop",
+          "text": "Why are you carrying your tennis shoes?"
+        },
+        {
+          "speaker": "Speaker 2",
+          "voice": "Microsoft David Desktop",
+          "text": "The sports field is flooded, so our game was cancelled. I'm taking the shoes home."
+        },
+        {
+          "speaker": "Narrator",
+          "voice": "Microsoft David Desktop",
+          "text": "Why was the game cancelled?"
+        }
+      ],
+      "sha256": "a9b65d665ddfec778db36876e7de3a8b3a0173f31460d5332c6f45c0bb20bf75",
+      "durationMs": 12092,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "itp-level-2-v1-u3-l2-q5-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft Zira Desktop",
+          "text": "Can you help me with this computer file?"
+        },
+        {
+          "speaker": "Speaker 2",
+          "voice": "Microsoft David Desktop",
+          "text": "I can't open it on my phone, but it opens on the computer in the classroom. Let's try there."
+        },
+        {
+          "speaker": "Narrator",
+          "voice": "Microsoft David Desktop",
+          "text": "Where will the speakers try to open the file?"
+        }
+      ],
+      "sha256": "5c7af6fab927dc5745f4d89279f25d6f8c7d504c4bce59cd0b7368920e79413b",
+      "durationMs": 13596,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "itp-level-2-v1-u3-l2-q6-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "I don't know where to take these used batteries."
+        },
+        {
+          "speaker": "Speaker 2",
+          "voice": "Microsoft Zira Desktop",
+          "text": "The collection box in the science building is for batteries. I'll show you after class."
+        },
+        {
+          "speaker": "Narrator",
+          "voice": "Microsoft Zira Desktop",
+          "text": "What are the speakers mainly discussing?"
+        }
+      ],
+      "sha256": "5e30d2ecceded26e9393f9353c0b298e08731d8075ce603b55137e470d87518c",
+      "durationMs": 13071,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "itp-level-1-v1-u3-l1-q1-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "What about studying in the cafe?"
+        },
+        {
+          "speaker": "Speaker 2",
+          "voice": "Microsoft Zira Desktop",
+          "text": "If you're hoping to concentrate, that's the last place I'd choose."
+        },
+        {
+          "speaker": "Narrator",
+          "voice": "Microsoft David Desktop",
+          "text": "What does the second speaker imply about the cafe?"
+        }
+      ],
+      "sha256": "81d799e3a315655bdaa0dfe7b1afb3b11d9eb435e94e853ba2ee7ea68cd35954",
+      "durationMs": 11436,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "itp-level-1-v1-u3-l1-q2-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft Zira Desktop",
+          "text": "Are you going to buy more books for the seminar?"
+        },
+        {
+          "speaker": "Speaker 2",
+          "voice": "Microsoft David Desktop",
+          "text": "My shelf is full of books I haven't opened. I'd better start with those."
+        },
+        {
+          "speaker": "Narrator",
+          "voice": "Microsoft Zira Desktop",
+          "text": "What does the second speaker plan to do?"
+        }
+      ],
+      "sha256": "7d203933cdd90d296e992452736497ab641bd5ffb62c5fb2b9614428c1ee7f10",
+      "durationMs": 12040,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "itp-level-1-v1-u3-l1-q3-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "Did the professor approve our topic?"
+        },
+        {
+          "speaker": "Speaker 2",
+          "voice": "Microsoft Zira Desktop",
+          "text": "She asked for a more specific research question before making a decision."
+        },
+        {
+          "speaker": "Narrator",
+          "voice": "Microsoft David Desktop",
+          "text": "What is the status of the topic?"
+        }
+      ],
+      "sha256": "72cfaed35326e6f691196b04a17eda691868d0e5439d84cb639dacaa2718e38f",
+      "durationMs": 10401,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "itp-level-1-v1-u3-l1-q4-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "Will your lab report be ready tonight?"
+        },
+        {
+          "speaker": "Speaker 2",
+          "voice": "Microsoft Zira Desktop",
+          "text": "Not unless we get the last measurement this afternoon."
+        },
+        {
+          "speaker": "Narrator",
+          "voice": "Microsoft David Desktop",
+          "text": "What does finishing the report tonight depend on?"
+        }
+      ],
+      "sha256": "8b9347689685ee50e07eb62cc09001dc62c811456620f046024a07d9a048af72",
+      "durationMs": 10291,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "itp-level-1-v1-u3-l1-q5-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft Zira Desktop",
+          "text": "Could you review my presentation this evening?"
+        },
+        {
+          "speaker": "Speaker 2",
+          "voice": "Microsoft David Desktop",
+          "text": "I've already agreed to help with the debate, but I can look at it first thing tomorrow."
+        },
+        {
+          "speaker": "Narrator",
+          "voice": "Microsoft Zira Desktop",
+          "text": "What does the second speaker offer to do?"
+        }
+      ],
+      "sha256": "5500dbe13577081e83bd46b5e9bb114cc85ca50e7f688356f2a5aab2a414d84a",
+      "durationMs": 12000,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "itp-level-1-v1-u3-l1-q6-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "The internship sounds easy. It's only two mornings a week."
+        },
+        {
+          "speaker": "Speaker 2",
+          "voice": "Microsoft Zira Desktop",
+          "text": "The hours may be short, but the project deadlines are anything but relaxed."
+        },
+        {
+          "speaker": "Narrator",
+          "voice": "Microsoft David Desktop",
+          "text": "What point does the second speaker make?"
+        }
+      ],
+      "sha256": "7d00b664d22aeebf7ee3bda35350a263097a6fa93046cda1bdd9b29d57395ade",
+      "durationMs": 13586,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "itp-level-1-v1-u3-l2-q1-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "In our memory exercise, everyone will see the same word list. Half the class will rehearse it aloud, and half will read it quietly. We will then compare how many words each group recalls. We are testing the practice method, not the length of the list."
+        },
+        {
+          "speaker": "Narrator",
+          "voice": "Microsoft Zira Desktop",
+          "text": "What is the main purpose of the talk?"
+        }
+      ],
+      "sha256": "84d244bd6e62fdc32f4b6845d94b66e1594ef31ba61834e376668c712deab277",
+      "durationMs": 20340,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "itp-level-1-v1-u3-l2-q2-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "The usual deadline for project proposals is Friday. Students joining the field trip may hand theirs in on Monday, but only if they register for the trip by Wednesday. Everyone else should follow the Friday deadline."
+        },
+        {
+          "speaker": "Narrator",
+          "voice": "Microsoft Zira Desktop",
+          "text": "Who may submit a project proposal on Monday?"
+        }
+      ],
+      "sha256": "9aa6be704fe7c238737f02e9309e4cfefa3bbc849bc008ac8277b03608c9bc38",
+      "durationMs": 17950,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "itp-level-1-v1-u3-l2-q3-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "The microscopes are being serviced on Tuesday. You may still enter the lab to write up your notes, but you cannot use the instruments until the technician finishes the work. The repair does not affect the computer room next door."
+        },
+        {
+          "speaker": "Narrator",
+          "voice": "Microsoft Zira Desktop",
+          "text": "Which activity is restricted while the servicing is in progress?"
+        }
+      ],
+      "sha256": "f44b6557db24e33d207db3af822fe5b47dce1d398213a4c6025f7abd3a35606d",
+      "durationMs": 18930,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "itp-level-1-v1-u3-l2-q4-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "Our library now provides access to the journal's recent issues online. Articles published before two thousand and ten remain in the bound volumes downstairs. If your search returns no result, check the publication year before concluding that we do not have the article."
+        },
+        {
+          "speaker": "Narrator",
+          "voice": "Microsoft Zira Desktop",
+          "text": "What should a student first check when an article does not appear online?"
+        }
+      ],
+      "sha256": "4eb6449682f1824e6958271745a80ec6cfce2f5244f742f21ac3d279386454bf",
+      "durationMs": 22129,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "itp-level-1-v1-u3-l2-q5-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft Zira Desktop",
+          "text": "We plan to collect rock samples on the hill if conditions are safe. If heavy rain makes the path unsafe, we'll examine stored samples in the laboratory instead. The decision will be made after the morning safety check, not the night before."
+        },
+        {
+          "speaker": "Narrator",
+          "voice": "Microsoft David Desktop",
+          "text": "What determines whether the group will go to the hill?"
+        }
+      ],
+      "sha256": "1439a0210e63f36767c3b7155597844b455e204ebe7cbc6fc8518109aafdc545",
+      "durationMs": 19165,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    },
+    {
+      "id": "itp-level-1-v1-u3-l2-q6-audio",
+      "transcript": [
+        {
+          "speaker": "Speaker 1",
+          "voice": "Microsoft David Desktop",
+          "text": "The newsletter contains a draft timetable for next month's workshops. It is intended to help students suggest changes, not to confirm room reservations. We'll publish the final schedule once room assignments have been approved. Please send your comments before then."
+        },
+        {
+          "speaker": "Narrator",
+          "voice": "Microsoft Zira Desktop",
+          "text": "Why was the draft timetable shared?"
+        }
+      ],
+      "sha256": "c1e1aa2f900d75cea2638114f65971a2401b3047946b9373f28fd4ec01662fb2",
+      "durationMs": 21109,
+      "provenance": "Original Luma English script; synthetic Windows System.Speech voices named in each turn, rate0, mono16-bit22050Hz. No official exam recording or voice-engine files included."
+    }
+  ]
+}
